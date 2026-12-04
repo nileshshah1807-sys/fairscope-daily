@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "BANKINDIA",
+ "company": "Bank of India",
+ "date": "2026-12-04",
+ "numbers": {
+  "price": 168.14999389648438,
+  "fair_value": 304.30301521194417,
+  "margin_price": 211.13947670859508,
+  "upside_pct": 80.97117232087301,
+  "confidence": 67,
+  "case": "below_buffer"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Bank of",
+   "name2": "India",
+   "size": 150,
+   "sub": "NSE: BANKINDIA • Financial Services",
+   "date": "Data as of 4 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹168"
+    ],
+    [
+     "Market cap",
+     "₹76,485 Cr"
+    ],
+    [
+     "P/E ratio",
+     "6.1×"
+    ],
+    [
+     "ROE",
+     "12%"
+    ]
+   ],
+   "note": "",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "Peer multiples",
+     "value": "₹472",
+     "weight": 0.5,
+     "why": "Weight 50% • compared with similar companies"
+    },
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹124",
+     "weight": 0.35,
+     "why": "Weight 35% • future cash flows, WACC 14.5%"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹164",
+     "weight": 0.15,
+     "why": "Weight 15% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹290",
+     "h": 0.909
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹304",
+     "h": 0.951
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹319",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 304.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is below even the safety-buffer price ✓"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹168",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹304",
+     "teal"
+    ],
+    [
+     "Upside",
+     "+81%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (31%)",
+     "₹211",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "67/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 168.14999389648438,
+   "p10": 261.06492490515996,
+   "p50": 303.7340881372884,
+   "p90": 353.0308083404889,
+   "labels": [
+    "₹261",
+    "₹304",
+    "₹353"
+   ],
+   "priceLabel": "Price ₹168",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "100%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 22.8% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "This is not investment advice.",
+    "Consult your financial advisor before investing."
+   ],
+   "bold": "For educational purposes only.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Bank of India.",
+  "The price today is 168 rupees, and the market cap is about 76485 crore rupees.",
+  "FairScope values it with 3 methods, and gives peer comparison the most weight.",
+  "Combining bear, base and bull scenarios, the fair value comes to about 304 rupees.",
+  "So the fair value is about 81 percent above the price, and the price is even below the safety-buffer price of 211 rupees.",
+  "Out of 2000 simulations, 100 percent put the value above today's price.",
+  "This is not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Bank of India: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: Bank of India (NSE: BANKINDIA)\nData as of 4 December 2026\n\n• Price: ₹168\n• Fair value (estimate): ₹304\n• Safety-buffer price: ₹211\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n#BANKINDIA #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "BANKINDIA",
+   "Bank of India"
+  ]
+ }
+}
