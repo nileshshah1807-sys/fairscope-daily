@@ -43,7 +43,8 @@ jobs:
       fail-fast: false
       matrix:
         task: ${{ fromJSON(needs.plan.outputs.tasks) }}
-    concurrency: draft-${{ matrix.task.id }}
+    # one queue per language: a shared queue silently cancels waiting runs (ok on gu, hi, en in a row)
+    concurrency: draft-${{ matrix.task.id }}-${{ matrix.task.lang }}
     env:
       GH_TOKEN: ${{ github.token }}
       ID: ${{ matrix.task.id }}
@@ -134,6 +135,8 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
+          # a second quick `ok` waits in the queue; by then the first one has uploaded and labelled it
+          if gh issue view "$ISSUE" --json labels -q '.labels[].name' | grep -qx scheduled; then echo "already uploaded"; exit 0; fi
           pip install -q -r pipeline/requirements.txt
           mkdir -p out && gh release download "draft-$DID" -p "*.mp4" -D out --clobber
           YT=$(python pipeline/youtube_upload.py out/*.mp4 "drafts/$DID/content.json" 2> >(tee /tmp/when.txt >&2))  # errors stay visible in the log

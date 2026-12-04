@@ -115,7 +115,8 @@ def value(market: str, symbol: str | None):
         candidates = [by_symbol.get(symbol, {"symbol": symbol, "name": symbol, "industry": ""})]
     else:
         used = used_symbols()
-        candidates = random.sample([r for r in rows if r["symbol"] not in used] or rows, 8)
+        pool = [r for r in rows if r["symbol"] not in used] or rows
+        candidates = random.sample(pool, min(8, len(pool)))  # near the end of the list fewer than 8 are left
     engine_market = "NSE" if market == "india" else "US"
     for row in candidates:
         try:
