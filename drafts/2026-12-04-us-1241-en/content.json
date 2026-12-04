@@ -1,0 +1,195 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "SHW",
+ "company": "Sherwin-Williams",
+ "date": "2026-12-04",
+ "numbers": {
+  "price": 360.5199890136719,
+  "fair_value": 152.67225985207074,
+  "margin_price": 92.89519810999072,
+  "upside_pct": -57.65220667243474,
+  "confidence": 68,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Sherwin-Williams",
+   "name2": "",
+   "size": 82,
+   "sub": "US: SHW • Materials",
+   "date": "Data as of 4 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$361"
+    ],
+    [
+     "Market cap",
+     "$87.1B"
+    ],
+    [
+     "P/E ratio",
+     "33.0×"
+    ],
+    [
+     "ROE",
+     "64%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $2.3B / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$111",
+     "weight": 0.4,
+     "why": "Weight 40% • future cash flows, WACC 9.4%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$239",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$65.50",
+     "weight": 0.25,
+     "why": "Weight 25% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$110",
+     "h": 0.52
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$144",
+     "h": 0.682
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$212",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 153.0,
+   "decimals": 0,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$361",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$153",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-58%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (39%)",
+     "$92.90",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "68/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 360.5199890136719,
+   "p10": 111.8268141320955,
+   "p50": 144.0818326754221,
+   "p90": 187.1681757138752,
+   "labels": [
+    "$112",
+    "$144",
+    "$187"
+   ],
+   "priceLabel": "Price $361",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "0%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 19.1% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "This is not investment advice.",
+    "Consult your financial advisor before investing."
+   ],
+   "bold": "For educational purposes only.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Sherwin-Williams.",
+  "The price today is 361 dollars, and the market cap is about 87.1 billion dollars.",
+  "FairScope values it with 3 methods, and gives D C F the most weight.",
+  "Combining bear, base and bull scenarios, the fair value comes to about 153 dollars.",
+  "So today's price is about 136 percent above the fair value. The safety-buffer price is 92.90 dollars.",
+  "Out of 2000 simulations, 0 percent put the value above today's price.",
+  "This is not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Sherwin-Williams: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: Sherwin-Williams (SHW)\nData as of 4 December 2026\n\n• Price: $361\n• Fair value (estimate): $150\n• Safety-buffer price: $91.54\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n#SHW #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "SHW",
+   "Sherwin-Williams"
+  ]
+ }
+}

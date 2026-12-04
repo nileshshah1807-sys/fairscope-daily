@@ -109,7 +109,7 @@ jobs:
             FILE="FairScope_${D}_${SYM}.mp4"
             mkdir -p out && bash pipeline/render.sh "$C" "out/$FILE"
             git add "drafts/$D" && git commit -qm "Draft $D ($ACTION)" || true
-            for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break || sleep $((i*5)); done
+            for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && break || sleep $((i*5)); done
             TAG="draft-$D"
             gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Draft $D" --notes "Review video for $D (not public)." --prerelease
             for a in $(gh release view "$TAG" --json assets -q '.assets[].name'); do gh release delete-asset "$TAG" "$a" -y; done
@@ -136,12 +136,12 @@ jobs:
         run: |
           pip install -q -r pipeline/requirements.txt
           mkdir -p out && gh release download "draft-$DID" -p "*.mp4" -D out --clobber
-          YT=$(python pipeline/youtube_upload.py out/*.mp4 "drafts/$DID/content.json" 2>/tmp/when.txt)
+          YT=$(python pipeline/youtube_upload.py out/*.mp4 "drafts/$DID/content.json" 2> >(tee /tmp/when.txt >&2))  # errors stay visible in the log
           SYM=$(python -c "import json;print(json.load(open('drafts/$DID/content.json',encoding='utf-8'))['symbol'])")
           echo "$(date +%F),$SYM,$MARKET,$YT" >> pipeline/history.csv
           git config user.name "fairscope-bot" && git config user.email "actions@users.noreply.github.com"
           git add pipeline/history.csv && git commit -qm "Scheduled $DID on YouTube"
-          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break || sleep $((i*5)); done
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && break || sleep $((i*5)); done
           gh issue comment "$ISSUE" --body "📺 Uploaded to YouTube: $YT — $(cat /tmp/when.txt)"
           gh issue edit "$ISSUE" --remove-label waiting --add-label scheduled
           gh issue close "$ISSUE"
