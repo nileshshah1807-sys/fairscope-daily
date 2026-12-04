@@ -1,0 +1,150 @@
+name: Daily stock videos
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # 6:00 AM IST: make today's India + US drafts
+  workflow_dispatch:
+    inputs:
+      market: { description: "india, us or both", default: "both" }
+      symbol: { description: "Stock symbol (optional, e.g. TCS or AAPL)", default: "" }
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    # comments: only the repo owner's replies on review issues count
+    if: github.event_name != 'issue_comment' || (contains(github.event.issue.labels.*.name, 'video') && github.event.comment.user.login == github.repository_owner)
+    outputs:
+      tasks: ${{ steps.p.outputs.tasks }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          EVENT: ${{ github.event_name }}
+          COMMENT: ${{ github.event.comment.body }}
+          BODY: ${{ github.event.issue.body }}
+          ISSUE: ${{ github.event.issue.number }}
+          LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
+          MARKET: ${{ inputs.market }}
+          SYMBOL: ${{ inputs.symbol }}
+        run: python pipeline/gh.py plan >> "$GITHUB_OUTPUT"
+
+  run:
+    needs: plan
+    if: needs.plan.outputs.tasks != '[]' && needs.plan.outputs.tasks != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        task: ${{ fromJSON(needs.plan.outputs.tasks) }}
+    concurrency: draft-${{ matrix.task.id }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ID: ${{ matrix.task.id }}
+      MARKET: ${{ matrix.task.market }}
+      ISSUE: ${{ matrix.task.issue }}
+      ACTION: ${{ matrix.task.action }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Help reply
+        if: env.ACTION == 'help'
+        run: gh issue comment "$ISSUE" --body "I didn't understand that. Reply \`ok\`, \`new\`, \`stock SYMBOL\`, \`change OLD => NEW\`, \`title ...\` or \`theme ...\` (see the table above)."
+
+      - name: Say we're working on it
+        if: env.ISSUE != '' && env.ACTION != 'help'
+        run: gh issue comment "$ISSUE" --body "👍 Working on it (\`$ACTION\`)… I'll reply here when done."
+
+      - uses: actions/setup-python@v5
+        if: env.ACTION != 'help'
+        with: { python-version: "3.12", cache: pip }
+
+      # ---------- make or remake a draft ----------
+      - name: Get the Stocks FairScope app (valuation engine)
+        if: env.ACTION == 'new'
+        uses: actions/checkout@v4
+        with: { repository: nileshshah1807-sys/stocks-fairscope, path: app }
+
+      - name: Install
+        if: env.ACTION == 'new' || env.ACTION == 'edit'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji >/dev/null
+          pip install -q -r pipeline/requirements.txt
+          if [ -d app ]; then grep -vi streamlit app/web/requirements.txt > /tmp/app-req.txt && pip install -q -r /tmp/app-req.txt; fi
+
+      - uses: actions/setup-node@v4
+        if: env.ACTION == 'new' || env.ACTION == 'edit'
+        with: { node-version: 22, cache: npm, cache-dependency-path: video/package-lock.json }
+
+      - name: Pick stock and value it
+        if: env.ACTION == 'new'
+        env: { APP_DIR: "${{ github.workspace }}/app", SYMBOL: "${{ matrix.task.symbol }}" }
+        run: |
+          python pipeline/build_content.py "$MARKET" $SYMBOL
+          mkdir -p "drafts/$ID" && cp video/src/content.json "drafts/$ID/content.json"
+
+      - name: Apply requested changes
+        if: env.ACTION == 'edit'
+        env: { COMMENT: "${{ github.event.comment.body }}" }
+        run: python pipeline/command.py apply "drafts/$ID/content.json" | tee /tmp/changes.txt
+
+      - name: Render video
+        if: env.ACTION == 'new' || env.ACTION == 'edit'
+        run: |
+          (cd video && npm ci --no-audit --no-fund)
+          SYM=$(python -c "import json;print(json.load(open('drafts/$ID/content.json',encoding='utf-8'))['symbol'])")
+          echo "FILE=FairScope_${ID}_${SYM}.mp4" >> "$GITHUB_ENV"
+          mkdir -p out && bash pipeline/render.sh "drafts/$ID/content.json" "out/FairScope_${ID}_${SYM}.mp4"
+
+      - name: Save draft and upload video
+        if: env.ACTION == 'new' || env.ACTION == 'edit'
+        run: |
+          git config user.name "fairscope-bot" && git config user.email "actions@users.noreply.github.com"
+          git add "drafts/$ID" && git commit -qm "Draft $ID ($ACTION)" || true
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break || sleep $((i*5)); done
+          TAG="draft-$ID"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Draft $ID" --notes "Review video for $ID (not public)." --prerelease
+          for a in $(gh release view "$TAG" --json assets -q '.assets[].name'); do gh release delete-asset "$TAG" "$a" -y; done
+          gh release upload "$TAG" "out/$FILE"
+          URL="https://github.com/${{ github.repository }}/releases/download/$TAG/$FILE"
+          python pipeline/gh.py body "$ID" "$URL" > /tmp/body.md
+          if [ -z "$ISSUE" ]; then
+            for l in video india us waiting scheduled; do gh label create "$l" >/dev/null 2>&1 || true; done
+            C=$(python -c "import json;c=json.load(open('drafts/$ID/content.json',encoding='utf-8'));print(c['company'],'('+c['symbol']+')')")
+            gh issue create --title "🎬 Review: ${MARKET^^} — $C — $ID" --body-file /tmp/body.md --label video --label "$MARKET" --label waiting
+          else
+            gh issue edit "$ISSUE" --body-file /tmp/body.md
+            { echo "✅ New version ready: **[download]($URL)**"; [ -f /tmp/changes.txt ] && cat /tmp/changes.txt; echo; echo "Reply \`ok\` to schedule it, or ask for more changes."; } > /tmp/reply.md
+            gh issue comment "$ISSUE" --body-file /tmp/reply.md
+          fi
+
+      # ---------- approved: upload to YouTube ----------
+      - name: Upload to YouTube
+        if: env.ACTION == 'ok'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          pip install -q -r pipeline/requirements.txt
+          mkdir -p out && gh release download "draft-$ID" -p "*.mp4" -D out --clobber
+          YT=$(python pipeline/youtube_upload.py out/*.mp4 "drafts/$ID/content.json" 2>/tmp/when.txt)
+          SYM=$(python -c "import json;print(json.load(open('drafts/$ID/content.json',encoding='utf-8'))['symbol'])")
+          echo "$(date +%F),$SYM,$MARKET,$YT" >> pipeline/history.csv
+          git config user.name "fairscope-bot" && git config user.email "actions@users.noreply.github.com"
+          git add pipeline/history.csv && git commit -qm "Scheduled $ID on YouTube"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break || sleep $((i*5)); done
+          gh issue comment "$ISSUE" --body "📺 Uploaded to YouTube: $YT — $(cat /tmp/when.txt)"
+          gh issue edit "$ISSUE" --remove-label waiting --add-label scheduled
+          gh issue close "$ISSUE"
+
+      - name: Report failure on the issue
+        if: failure() && env.ISSUE != ''
+        run: gh issue comment "$ISSUE" --body "❌ Something went wrong ([log](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})). Claude can look at it for you."

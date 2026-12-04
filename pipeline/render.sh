@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Render a draft: pipeline/render.sh <drafts/ID/content.json> <out.mp4>
+# Uses PYTHON (default python) with edge-tts, numpy, imageio-ffmpeg installed.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+PY="${PYTHON:-python}"
+cp "$1" "$ROOT/video/src/content.json"
+"$PY" "$ROOT/pipeline/make_audio.py"
+RAW="$ROOT/video/out/raw.mp4"
+(cd "$ROOT/video" && npx remotion render Daily "$RAW" --codec=h264 --crf=16 --log=error)
+FF="$("$PY" -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')"
+# same colour handling as the approved videos: bt709, tv range
+"$FF" -y -loglevel error -i "$RAW" -vf "scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709" \
+  -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv \
+  -c:a copy -movflags +faststart "$2"
+echo "rendered $2"

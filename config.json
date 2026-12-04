@@ -1,0 +1,6 @@
+{
+  "india": { "lang": "gu", "theme": "vibrant", "voice": "gu-IN-DhwaniNeural", "list": "pipeline/stocks_india.csv", "exchange": "NSE" },
+  "us": { "lang": "en", "theme": "liberty", "voice": "en-IN-NeerjaNeural", "list": "pipeline/stocks_us.csv", "exchange": "US" },
+  "publish_time_ist": "11:00",
+  "min_confidence": 55
+}

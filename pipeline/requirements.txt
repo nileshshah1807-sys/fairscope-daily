@@ -1,0 +1,5 @@
+edge-tts==7.4.2
+imageio-ffmpeg==0.8.2
+numpy==2.5.5
+google-api-python-client==2.203.0
+google-auth==2.63.3
