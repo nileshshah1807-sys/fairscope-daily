@@ -1,6 +1,7 @@
 {
-  "india": { "lang": "gu", "theme": "vibrant", "voice": "gu-IN-DhwaniNeural", "list": "pipeline/stocks_india.csv", "exchange": "NSE" },
-  "us": { "lang": "en", "theme": "liberty", "voice": "en-IN-NeerjaNeural", "list": "pipeline/stocks_us.csv", "exchange": "US" },
+  "india": { "langs": ["gu", "hi", "en"], "voices": { "gu": "gu-IN-DhwaniNeural", "hi": "hi-IN-SwaraNeural", "en": "en-IN-NeerjaNeural" },
+             "theme": "vibrant", "list": "pipeline/stocks_india.csv", "exchange": "NSE" },
+  "us": { "langs": ["en"], "voices": { "en": "en-IN-NeerjaNeural" }, "theme": "liberty", "list": "pipeline/stocks_us.csv", "exchange": "US" },
   "publish_time_ist": "11:00",
   "min_confidence": 55
 }

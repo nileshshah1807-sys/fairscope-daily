@@ -1,7 +1,9 @@
 import type {Caption, TikTokPage, TikTokToken} from '@remotion/captions';
 import {createTikTokStyleCaptions} from '@remotion/captions';
 // Edited for this video: Gujarati font + orange highlight (Montserrat has no Gujarati letters).
-import {loadFont} from '@remotion/google-fonts/NotoSansGujarati';
+import {loadFont as loadGujarati} from '@remotion/google-fonts/NotoSansGujarati';
+import {loadFont as loadDevanagari} from '@remotion/google-fonts/NotoSansDevanagari';
+import content from './content.json';
 import { C } from './theme';
 import {fitText} from '@remotion/layout-utils';
 import React, {useEffect, useMemo, useState} from 'react';
@@ -51,10 +53,10 @@ const poppingWordCaptionsSchema = {
 	},
 } as const satisfies InteractivitySchema;
 
-const {fontFamily, waitUntilDone} = loadFont('normal', {
-	weights: [fontWeight],
-	subsets: ['gujarati', 'latin'],
-});
+// One caption font per video language (both include Latin letters).
+const {fontFamily, waitUntilDone} = content.lang === 'hi'
+	? loadDevanagari('normal', {weights: [fontWeight], subsets: ['devanagari', 'latin']})
+	: loadGujarati('normal', {weights: [fontWeight], subsets: ['gujarati', 'latin']});
 
 const isTimeWithinHalfOpenInterval = (
 	timeMs: number,

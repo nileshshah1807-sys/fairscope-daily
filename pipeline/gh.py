@@ -13,7 +13,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 IST = timezone(timedelta(hours=5, minutes=30))
-MARKER = re.compile(r"<!-- draft: (\S+) market: (\S+) -->")
+MARKER = re.compile(r"<!-- draft: (\S+) market: (\S+)(?: lang: (\S+))? -->")
+LANG_NAMES = {"gu": "ગુજરાતી", "hi": "हिंदी", "en": "English"}
 
 
 def plan() -> list[dict]:
@@ -22,7 +23,8 @@ def plan() -> list[dict]:
         today = datetime.now(IST).strftime("%Y-%m-%d")
         markets = ["india", "us"] if env("MARKET", "both") in ("", "both") else [env("MARKET")]
         stamp = "" if env("EVENT") == "schedule" else datetime.now(IST).strftime("-%H%M")  # manual runs don't clash with the daily one
-        return [{"action": "new", "id": f"{today}-{m}{stamp}", "market": m, "symbol": env("SYMBOL", "") or "", "issue": ""} for m in markets]
+        # lang "" = every language in config.json; each language becomes draft <id>-<lang>
+        return [{"action": "new", "id": f"{today}-{m}{stamp}", "lang": "", "market": m, "symbol": env("SYMBOL", "") or "", "issue": ""} for m in markets]
     m = MARKER.search(env("BODY", ""))
     if not m:
         return []
@@ -32,7 +34,9 @@ def plan() -> list[dict]:
     symbol = ""
     if action == "stock":
         action, symbol = "new", env("COMMENT", "").strip().split()[1].upper()
-    return [{"action": action, "id": m.group(1), "market": m.group(2), "symbol": symbol, "issue": env("ISSUE", "")}]
+    draft, lang = m.group(1), m.group(3) or ""
+    base = draft[: -len(lang) - 1] if lang else draft  # shortcut: drafts made before 4 Dec 2026 have no lang in the marker
+    return [{"action": action, "id": base, "lang": lang, "market": m.group(2), "symbol": symbol, "issue": env("ISSUE", "")}]
 
 
 def body(draft_id: str, url: str) -> str:
@@ -41,7 +45,7 @@ def body(draft_id: str, url: str) -> str:
     money = {r[0]: r[1] for r in c["scenes"]["verdict"]["rows"]}
     narration = "\n".join(f"{i + 1}. {line}" for i, line in enumerate(c["narration"]))
     flag = "" if n["confidence"] >= 55 else "\n> ⚠️ Low confidence valuation — check the numbers carefully.\n"
-    return f"""## 🎬 {c['company']} ({c['symbol']}) — {'India' if c['market'] == 'india' else 'US'} video for {c['date']}
+    return f"""## 🎬 {c['company']} ({c['symbol']}) — {'India' if c['market'] == 'india' else 'US'} video in {LANG_NAMES[c['lang']]} for {c['date']}
 
 **⬇️ [Download the video]({url})** (opens on GitHub; you need to be signed in)
 {flag}
@@ -60,20 +64,26 @@ def body(draft_id: str, url: str) -> str:
 | Reply | What happens |
 |---|---|
 | `ok` | Uploads to YouTube, goes public at the next 11:00 AM |
-| `new` | Makes this video again with a different random stock |
-| `stock TCS` | Makes this video again for that stock |
+| `new` | Makes this video again with a different random stock (this language only) |
+| `stock TCS` | Makes this video again for that stock (this language only) |
 | `change OLD => NEW` | Replaces text everywhere (screen, voice, YouTube text). One per line, several lines allowed |
 | `title New title here` | Changes the YouTube title |
 | `theme sunny` | Changes the colours (vibrant, sunny, money, liberty) |
 
 A new version takes about 10–15 minutes; you'll get a reply here with the new download link.
 
-<!-- draft: {draft_id} market: {c['market']} -->
+<!-- draft: {draft_id} market: {c['market']} lang: {c['lang']} -->
 """
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "plan":
+    if sys.argv[1] == "test":
+        os.environ.update(EVENT="issue_comment", COMMENT="ok", LABELS="video", ISSUE="3", BODY="x <!-- draft: 2026-12-05-india-hi market: india lang: hi -->")
+        assert plan() == [{"action": "ok", "id": "2026-12-05-india", "lang": "hi", "market": "india", "symbol": "", "issue": "3"}]
+        os.environ["BODY"] = "<!-- draft: 2026-12-04-us-1241 market: us -->"
+        assert plan()[0]["id"] == "2026-12-04-us-1241" and plan()[0]["lang"] == ""
+        print("ok")
+    elif sys.argv[1] == "plan":
         print("tasks=" + json.dumps(plan()))
     else:
         print(body(sys.argv[2], sys.argv[3]))

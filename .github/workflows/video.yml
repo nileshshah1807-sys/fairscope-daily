@@ -38,7 +38,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.tasks != '[]' && needs.plan.outputs.tasks != ''
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120  # India makes 3 videos (Gujarati, Hindi, English)
     strategy:
       fail-fast: false
       matrix:
@@ -50,6 +50,8 @@ jobs:
       MARKET: ${{ matrix.task.market }}
       ISSUE: ${{ matrix.task.issue }}
       ACTION: ${{ matrix.task.action }}
+      # draft folder: <id>-<lang> (old drafts without a language: just <id>)
+      DID: ${{ matrix.task.lang && format('{0}-{1}', matrix.task.id, matrix.task.lang) || matrix.task.id }}
       PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
@@ -83,47 +85,46 @@ jobs:
         if: env.ACTION == 'new' || env.ACTION == 'edit'
         with: { node-version: 22, cache: npm, cache-dependency-path: video/package-lock.json }
 
-      - name: Pick stock and value it
+      - name: Pick stock and value it (one draft per language)
         if: env.ACTION == 'new'
-        env: { APP_DIR: "${{ github.workspace }}/app", SYMBOL: "${{ matrix.task.symbol }}" }
-        run: |
-          python pipeline/build_content.py "$MARKET" $SYMBOL
-          mkdir -p "drafts/$ID" && cp video/src/content.json "drafts/$ID/content.json"
+        env: { APP_DIR: "${{ github.workspace }}/app", SYMBOL: "${{ matrix.task.symbol }}", LANGS: "${{ matrix.task.lang }}" }
+        run: python pipeline/build_content.py "$MARKET" $SYMBOL > /tmp/dids && cat /tmp/dids
 
       - name: Apply requested changes
         if: env.ACTION == 'edit'
         env: { COMMENT: "${{ github.event.comment.body }}" }
-        run: python pipeline/command.py apply "drafts/$ID/content.json" | tee /tmp/changes.txt
+        run: |
+          python pipeline/command.py apply "drafts/$DID/content.json" | tee /tmp/changes.txt
+          echo "$DID" > /tmp/dids
 
-      - name: Render video
+      - name: Render videos, save drafts, open review issues
         if: env.ACTION == 'new' || env.ACTION == 'edit'
         run: |
           (cd video && npm ci --no-audit --no-fund)
-          SYM=$(python -c "import json;print(json.load(open('drafts/$ID/content.json',encoding='utf-8'))['symbol'])")
-          echo "FILE=FairScope_${ID}_${SYM}.mp4" >> "$GITHUB_ENV"
-          mkdir -p out && bash pipeline/render.sh "drafts/$ID/content.json" "out/FairScope_${ID}_${SYM}.mp4"
-
-      - name: Save draft and upload video
-        if: env.ACTION == 'new' || env.ACTION == 'edit'
-        run: |
           git config user.name "fairscope-bot" && git config user.email "actions@users.noreply.github.com"
-          git add "drafts/$ID" && git commit -qm "Draft $ID ($ACTION)" || true
-          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break || sleep $((i*5)); done
-          TAG="draft-$ID"
-          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Draft $ID" --notes "Review video for $ID (not public)." --prerelease
-          for a in $(gh release view "$TAG" --json assets -q '.assets[].name'); do gh release delete-asset "$TAG" "$a" -y; done
-          gh release upload "$TAG" "out/$FILE"
-          URL="https://github.com/${{ github.repository }}/releases/download/$TAG/$FILE"
-          python pipeline/gh.py body "$ID" "$URL" > /tmp/body.md
-          if [ -z "$ISSUE" ]; then
-            for l in video india us waiting scheduled; do gh label create "$l" >/dev/null 2>&1 || true; done
-            C=$(python -c "import json;c=json.load(open('drafts/$ID/content.json',encoding='utf-8'));print(c['company'],'('+c['symbol']+')')")
-            gh issue create --title "🎬 Review: ${MARKET^^} — $C — $ID" --body-file /tmp/body.md --label video --label "$MARKET" --label waiting
-          else
-            gh issue edit "$ISSUE" --body-file /tmp/body.md
-            { echo "✅ New version ready: **[download]($URL)**"; [ -f /tmp/changes.txt ] && cat /tmp/changes.txt; echo; echo "Reply \`ok\` to schedule it, or ask for more changes."; } > /tmp/reply.md
-            gh issue comment "$ISSUE" --body-file /tmp/reply.md
-          fi
+          for lbl in video india us waiting scheduled; do gh label create "$lbl" >/dev/null 2>&1 || true; done
+          for D in $(cat /tmp/dids); do
+            C="drafts/$D/content.json"
+            SYM=$(python -c "import json;print(json.load(open('$C',encoding='utf-8'))['symbol'])")
+            FILE="FairScope_${D}_${SYM}.mp4"
+            mkdir -p out && bash pipeline/render.sh "$C" "out/$FILE"
+            git add "drafts/$D" && git commit -qm "Draft $D ($ACTION)" || true
+            for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break || sleep $((i*5)); done
+            TAG="draft-$D"
+            gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Draft $D" --notes "Review video for $D (not public)." --prerelease
+            for a in $(gh release view "$TAG" --json assets -q '.assets[].name'); do gh release delete-asset "$TAG" "$a" -y; done
+            gh release upload "$TAG" "out/$FILE"
+            URL="https://github.com/${{ github.repository }}/releases/download/$TAG/$FILE"
+            python pipeline/gh.py body "$D" "$URL" > /tmp/body.md
+            if [ -z "$ISSUE" ]; then
+              T=$(python -c "import json,sys;sys.path.insert(0,'pipeline');from gh import LANG_NAMES;c=json.load(open('$C',encoding='utf-8'));print(LANG_NAMES[c['lang']],'—',c['company'],'('+c['symbol']+')')")
+              gh issue create --title "🎬 Review: ${MARKET^^} $T — $D" --body-file /tmp/body.md --label video --label "$MARKET" --label waiting
+            else
+              gh issue edit "$ISSUE" --body-file /tmp/body.md
+              { echo "✅ New version ready: **[download]($URL)**"; [ -f /tmp/changes.txt ] && cat /tmp/changes.txt; echo; echo "Reply \`ok\` to schedule it, or ask for more changes."; } > /tmp/reply.md
+              gh issue comment "$ISSUE" --body-file /tmp/reply.md
+            fi
+          done
 
       # ---------- approved: upload to YouTube ----------
       - name: Upload to YouTube
@@ -134,12 +135,12 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           pip install -q -r pipeline/requirements.txt
-          mkdir -p out && gh release download "draft-$ID" -p "*.mp4" -D out --clobber
-          YT=$(python pipeline/youtube_upload.py out/*.mp4 "drafts/$ID/content.json" 2>/tmp/when.txt)
-          SYM=$(python -c "import json;print(json.load(open('drafts/$ID/content.json',encoding='utf-8'))['symbol'])")
+          mkdir -p out && gh release download "draft-$DID" -p "*.mp4" -D out --clobber
+          YT=$(python pipeline/youtube_upload.py out/*.mp4 "drafts/$DID/content.json" 2>/tmp/when.txt)
+          SYM=$(python -c "import json;print(json.load(open('drafts/$DID/content.json',encoding='utf-8'))['symbol'])")
           echo "$(date +%F),$SYM,$MARKET,$YT" >> pipeline/history.csv
           git config user.name "fairscope-bot" && git config user.email "actions@users.noreply.github.com"
-          git add pipeline/history.csv && git commit -qm "Scheduled $ID on YouTube"
+          git add pipeline/history.csv && git commit -qm "Scheduled $DID on YouTube"
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break || sleep $((i*5)); done
           gh issue comment "$ISSUE" --body "📺 Uploaded to YouTube: $YT — $(cat /tmp/when.txt)"
           gh issue edit "$ISSUE" --remove-label waiting --add-label scheduled
