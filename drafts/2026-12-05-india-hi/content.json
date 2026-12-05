@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "vibrant",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "ABB",
+ "company": "ABB India",
+ "date": "2026-12-05",
+ "numbers": {
+  "price": 7439.0,
+  "fair_value": 3186.1001864019463,
+  "margin_price": 2271.0880737669713,
+  "upside_pct": -57.170316085469196,
+  "confidence": 74,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "आज का शेयर • फेयर वैल्यू विश्लेषण",
+   "name1": "ABB",
+   "name2": "India",
+   "size": 150,
+   "sub": "NSE: ABB • Capital Goods",
+   "date": "5 दिसंबर 2026 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹7,439"
+    ],
+    [
+     "मार्केट कैप",
+     "₹1.58 लाख Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "100.0×"
+    ],
+    [
+     "ROE",
+     "22%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹1,094 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹2,963",
+     "weight": 0.5,
+     "why": "वज़न 50% • भविष्य के कैश फ्लो, WACC 11.7%"
+    },
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹4,226",
+     "weight": 0.3,
+     "why": "वज़न 30% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹997",
+     "weight": 0.2,
+     "why": "वज़न 20% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹2,296",
+     "h": 0.504
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹2,949",
+     "h": 0.648
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹4,551",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 3186.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव फेयर वैल्यू से ऊपर है ⚠️"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹7,439",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹3,186",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "-57%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (29%)",
+     "₹2,271",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "74/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 7439.0,
+   "p10": 1610.7944408141332,
+   "p50": 2826.8082262640182,
+   "p90": 5380.779899746849,
+   "labels": [
+    "₹1,611",
+    "₹2,827",
+    "₹5,381"
+   ],
+   "priceLabel": "भाव ₹7,439",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "3%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव 27.7% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "यह निवेश की सलाह नहीं है।",
+    "निवेश से पहले अपने वित्तीय सलाहकार से संपर्क करें।"
+   ],
+   "bold": "केवल शैक्षिक उद्देश्य के लिए।",
+   "cta1": "अपने शेयर की फेयर वैल्यू की विस्तृत PDF रिपोर्ट चाहिए?",
+   "cta2": "मुझे मैसेज करें 📩"
+  }
+ },
+ "narration": [
+  "नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर है, ABB India।",
+  "आज का भाव 7439 रुपये है, और मार्केट कैप लगभग 1.58 लाख करोड़ रुपये।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और डीसीएफ को सबसे ज़्यादा वज़न देता है।",
+  "मंदी, सामान्य और तेजी के तीन परिदृश्यों को मिलाकर, फेयर वैल्यू लगभग 3186 रुपये आती है।",
+  "यानी आज का भाव फेयर वैल्यू से लगभग 133 प्रतिशत ऊपर है। सेफ्टी बफर भाव 2271 रुपये है।",
+  "2000 सिमुलेशन में से, 3 प्रतिशत में वैल्यू आज के भाव से ऊपर आई।",
+  "यह निवेश की सलाह नहीं है। अपने शेयर की विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।"
+ ],
+ "youtube": {
+  "title": "ABB India की फेयर वैल्यू कितनी? | Stocks FairScope #shorts",
+  "description": "शेयर की सही कीमत जानें! 📊\nआज का शेयर: ABB India (NSE: ABB)\n5 दिसंबर 2026 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹7,439\n• फेयर वैल्यू (अनुमान): ₹3,186\n• सेफ्टी बफर भाव: ₹2,271\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ यह निवेश की सलाह नहीं है। केवल शैक्षिक उद्देश्य के लिए। निवेश से पहले अपने वित्तीय सलाहकार से संपर्क करें।\n\n#ABB #ABBIndia #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "ABB",
+   "ABB India"
+  ]
+ }
+}
