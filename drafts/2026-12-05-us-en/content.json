@@ -1,0 +1,195 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "XYZ",
+ "company": "Block",
+ "date": "2026-12-05",
+ "numbers": {
+  "price": 76.94000244140625,
+  "fair_value": 38.532490690342456,
+  "margin_price": 24.917564397364483,
+  "upside_pct": -49.918781560103376,
+  "confidence": 57,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Block",
+   "name2": "",
+   "size": 150,
+   "sub": "US: XYZ • Financials",
+   "date": "Data as of 5 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$76.94"
+    ],
+    [
+     "Market cap",
+     "$46.5B"
+    ],
+    [
+     "P/E ratio",
+     "101.2×"
+    ],
+    [
+     "ROE",
+     "2%"
+    ]
+   ],
+   "note": "",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$27.16",
+     "weight": 0.55,
+     "why": "Weight 55% • future cash flows, WACC 13.6%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$59.70",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$21.71",
+     "weight": 0.1,
+     "why": "Weight 10% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$33.02",
+     "h": 0.732
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$38.00",
+     "h": 0.843
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$45.10",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 38.53,
+   "decimals": 2,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$76.94",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$38.53",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-50%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (35%)",
+     "$24.92",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "57/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 76.94000244140625,
+   "p10": 21.51503784756089,
+   "p50": 35.62773991545879,
+   "p90": 60.83461200166986,
+   "labels": [
+    "$21.52",
+    "$35.63",
+    "$60.83"
+   ],
+   "priceLabel": "Price $76.94",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "3%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 37.5% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "This is not investment advice.",
+    "Consult your financial advisor before investing."
+   ],
+   "bold": "For educational purposes only.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Block.",
+  "The price today is 76.94 dollars, and the market cap is about 46.5 billion dollars.",
+  "FairScope values it with 3 methods, and gives D C F the most weight.",
+  "Combining bear, base and bull scenarios, the fair value comes to about 38.53 dollars.",
+  "So today's price is about 100 percent above the fair value. The safety-buffer price is 24.92 dollars.",
+  "Out of 2000 simulations, 3 percent put the value above today's price.",
+  "This is not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Block: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: Block (XYZ)\nData as of 5 December 2026\n\n• Price: $76.94\n• Fair value (estimate): $38.53\n• Safety-buffer price: $24.92\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n#XYZ #Block #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "XYZ",
+   "Block"
+  ]
+ }
+}
