@@ -28,7 +28,7 @@ lines = CONTENT["narration"]
 
 async def speak(text: str, mp3: Path) -> list[tuple[str, float, float]]:
     words, audio = [], bytearray()
-    async for chunk in edge_tts.Communicate(text, VOICE, rate="+10%", boundary="WordBoundary").stream():
+    async for chunk in edge_tts.Communicate(text, VOICE, rate="+20%", boundary="WordBoundary").stream():
         if chunk["type"] == "audio":
             audio += chunk["data"]
         elif chunk["type"] == "WordBoundary":

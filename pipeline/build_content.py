@@ -10,6 +10,7 @@ import csv
 import json
 import os
 import random
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -257,6 +258,9 @@ def build(market: str, row: dict, r, lang: str) -> dict:
               f"{name} की फेयर वैल्यू कितनी? | Stocks FairScope #shorts")[:100]
     credits = (ROOT / "video" / "public" / "bg" / market / "CREDITS.txt").read_text(encoding="utf-8").strip()
     tag = "#" + ticker.replace(".", "").replace("-", "").replace("&", "")
+    name_tag = "#" + re.sub(r"[^0-9A-Za-z]", "", name)  # #CocaCola: people search the name more than the ticker
+    if name_tag.lower() != tag.lower() and len(name_tag) > 1:
+        tag += " " + name_tag
     if lang == "gu":
         desc = (f"શેરની સાચી કિંમત જાણો! 📊\nઆજનો શેર: {name} ({exch}: {ticker})\n{date_txt}\n\n"
                 f"• બજાર ભાવ: {f.money(price)}\n• ફેર વેલ્યુ (અંદાજ): {f.money(fv)}\n• સેફ્ટી બફર ભાવ: {f.money(mp)}\n\n"

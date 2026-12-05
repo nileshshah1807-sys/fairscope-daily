@@ -60,6 +60,13 @@ def body(draft_id: str, url: str) -> str:
 {narration}
 </details>
 
+<details><summary>YouTube description and hashtags</summary>
+
+```
+{c['youtube']['description']}
+```
+</details>
+
 ### What to do — reply to this issue with one of these
 | Reply | What happens |
 |---|---|
