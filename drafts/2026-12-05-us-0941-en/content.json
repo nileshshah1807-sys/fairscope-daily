@@ -1,0 +1,195 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "KO",
+ "company": "Coca-Cola",
+ "date": "2026-12-05",
+ "numbers": {
+  "price": 95.72000122070312,
+  "fair_value": 79.56982824014683,
+  "margin_price": 60.41668145257643,
+  "upside_pct": -16.872307537187115,
+  "confidence": 82,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Coca-Cola",
+   "name2": "",
+   "size": 124,
+   "sub": "US: KO • Consumer Staples",
+   "date": "Data as of 5 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$95.72"
+    ],
+    [
+     "Market cap",
+     "$411.8B"
+    ],
+    [
+     "P/E ratio",
+     "28.2×"
+    ],
+    [
+     "ROE",
+     "41%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $7.5B / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$69.91",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 7.2%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$73.82",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$38.24",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$43.19",
+     "h": 0.297
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$64.75",
+     "h": 0.445
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$146",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 79.57,
+   "decimals": 2,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$95.72",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$79.57",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-17%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (24%)",
+     "$60.42",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "82/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 95.72000122070312,
+   "p10": 50.42302063397639,
+   "p50": 65.50590358264444,
+   "p90": 89.0585946702095,
+   "labels": [
+    "$50.42",
+    "$65.51",
+    "$89.06"
+   ],
+   "priceLabel": "Price $95.72",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "5%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 10.1% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "This is not investment advice.",
+    "Consult your financial advisor before investing."
+   ],
+   "bold": "For educational purposes only.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Coca-Cola.",
+  "The price today is 95.72 dollars, and the market cap is about 411.8 billion dollars.",
+  "FairScope values it with 3 methods, and gives D C F the most weight.",
+  "Combining bear, base and bull scenarios, the fair value comes to about 79.57 dollars.",
+  "So today's price is about 20 percent above the fair value. The safety-buffer price is 60.42 dollars.",
+  "Out of 2000 simulations, 5 percent put the value above today's price.",
+  "This is not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Coca-Cola: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: Coca-Cola (KO)\nData as of 5 December 2026\n\n• Price: $95.72\n• Fair value (estimate): $79.57\n• Safety-buffer price: $60.42\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n#KO #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "KO",
+   "Coca-Cola"
+  ]
+ }
+}
