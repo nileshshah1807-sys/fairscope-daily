@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "POLYCAB",
+ "company": "Polycab India",
+ "date": "2026-12-05",
+ "numbers": {
+  "price": 7349.0,
+  "fair_value": 4966.891117884179,
+  "margin_price": 3415.6928149141963,
+  "upside_pct": -32.41405473011051,
+  "confidence": 72,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Polycab",
+   "name2": "India",
+   "size": 150,
+   "sub": "NSE: POLYCAB • Capital Goods",
+   "date": "Data as of 5 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹7,349"
+    ],
+    [
+     "Market cap",
+     "₹1.11 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "35.1×"
+    ],
+    [
+     "ROE",
+     "24%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹1,444 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹3,764",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 12.1%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹8,273",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹1,735",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹3,864",
+     "h": 0.587
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹4,711",
+     "h": 0.716
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹6,581",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 4967.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹7,349",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹4,967",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-32%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (31%)",
+     "₹3,416",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "72/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 7349.0,
+   "p10": 3479.267452920063,
+   "p50": 4710.131394810995,
+   "p90": 6664.248088687899,
+   "labels": [
+    "₹3,479",
+    "₹4,710",
+    "₹6,664"
+   ],
+   "priceLabel": "Price ₹7,349",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "6%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 26.5% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "This is not investment advice.",
+    "Consult your financial advisor before investing."
+   ],
+   "bold": "For educational purposes only.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Polycab India.",
+  "The price today is 7349 rupees, and the market cap is about 1.11 lakh crore rupees.",
+  "FairScope values it with 3 methods, and gives D C F the most weight.",
+  "Combining bear, base and bull scenarios, the fair value comes to about 4967 rupees.",
+  "So today's price is about 48 percent above the fair value. The safety-buffer price is 3416 rupees.",
+  "Out of 2000 simulations, 6 percent put the value above today's price.",
+  "This is not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Polycab India: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: Polycab India (NSE: POLYCAB)\nData as of 5 December 2026\n\n• Price: ₹7,349\n• Fair value (estimate): ₹4,967\n• Safety-buffer price: ₹3,416\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n#POLYCAB #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "POLYCAB",
+   "Polycab India"
+  ]
+ }
+}
