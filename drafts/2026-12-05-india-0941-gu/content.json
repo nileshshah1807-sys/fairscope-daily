@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "gu",
+ "theme": "vibrant",
+ "voice": "gu-IN-DhwaniNeural",
+ "digits": "gu",
+ "locale": "en-IN",
+ "symbol": "POLYCAB",
+ "company": "Polycab India",
+ "date": "2026-12-05",
+ "numbers": {
+  "price": 7349.0,
+  "fair_value": 4966.891117884179,
+  "margin_price": 3415.6928149141963,
+  "upside_pct": -32.41405473011051,
+  "confidence": 72,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "આજનો શેર • ફેર વેલ્યુ વિશ્લેષણ",
+   "name1": "Polycab",
+   "name2": "India",
+   "size": 150,
+   "sub": "NSE: POLYCAB • Capital Goods",
+   "date": "5 ડિસેમ્બર 2026ના ડેટા મુજબ"
+  },
+  "snapshot": {
+   "heading": [
+    "કંપનીની ",
+    "ઝલક"
+   ],
+   "stats": [
+    [
+     "બજાર ભાવ",
+     "₹7,349"
+    ],
+    [
+     "માર્કેટ કેપ",
+     "₹1.11 લાખ Cr"
+    ],
+    [
+     "P/E રેશિયો",
+     "35.1×"
+    ],
+    [
+     "ROE",
+     "24%"
+    ]
+   ],
+   "note": "💰 સરેરાશ ફ્રી કેશ ફ્લો આશરે ₹1,444 Cr / વર્ષ",
+   "chips": []
+  },
+  "methods": {
+   "pill": "મૂલ્યાંકન",
+   "heading": [
+    "3 પદ્ધતિઓ",
+    " + વજન"
+   ],
+   "items": [
+    {
+     "name": "DCF (કેશ ફ્લો)",
+     "value": "₹3,764",
+     "weight": 0.5,
+     "why": "વજન 50% • ભવિષ્યના કેશ ફ્લો, WACC 12.1%"
+    },
+    {
+     "name": "પીઅર મલ્ટિપલ",
+     "value": "₹8,273",
+     "weight": 0.3,
+     "why": "વજન 30% • સમાન કંપનીઓ સાથે સરખામણી"
+    },
+    {
+     "name": "અર્નિંગ પાવર",
+     "value": "₹1,735",
+     "weight": 0.2,
+     "why": "વજન 20% • ગ્રોથ વગરની વેલ્યુ"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "ત્રણ ",
+    "દૃશ્યો"
+   ],
+   "cases": [
+    {
+     "name": "🐻 મંદી",
+     "value": "₹3,864",
+     "h": 0.587
+    },
+    {
+     "name": "⚖️ સામાન્ય",
+     "value": "₹4,711",
+     "h": 0.716
+    },
+    {
+     "name": "🐂 તેજી",
+     "value": "₹6,581",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "વેઇટેડ ફેર વેલ્યુ",
+   "fv": 4967.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "પરિણામ",
+   "box": [
+    "ભાવ ફેર વેલ્યુથી ઉપર છે ⚠️"
+   ],
+   "rows": [
+    [
+     "બજાર ભાવ",
+     "₹7,349",
+     "orange"
+    ],
+    [
+     "ફેર વેલ્યુ",
+     "₹4,967",
+     "teal"
+    ],
+    [
+     "અપસાઇડ",
+     "-32%",
+     "num2"
+    ],
+    [
+     "સેફ્ટી બફર ભાવ (31%)",
+     "₹3,416",
+     "coral"
+    ],
+    [
+     "કોન્ફિડન્સ",
+     "72/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " સિમ્યુલેશન"
+   ],
+   "price": 7349.0,
+   "p10": 3479.267452920063,
+   "p50": 4710.131394810995,
+   "p90": 6664.248088687899,
+   "labels": [
+    "₹3,479",
+    "₹4,710",
+    "₹6,664"
+   ],
+   "priceLabel": "ભાવ ₹7,349",
+   "axis": "નીચું 10% • મધ્યમ • ઊંચું 10%",
+   "prob": "6%",
+   "note": [
+    " સિમ્યુલેશનમાં વેલ્યુ ભાવથી ઉપર",
+    "ભાવ 26.5% વાર્ષિક ગ્રોથ માની રહ્યો છે"
+   ]
+  },
+  "closing": {
+   "title": "ડિસ્ક્લેમર",
+   "lines": [
+    "આ રોકાણની સલાહ નથી.",
+    "રોકાણ કરતા પહેલા તમારા નાણાકીય સલાહકારનો સંપર્ક કરો."
+   ],
+   "bold": "ફક્ત શૈક્ષણિક હેતુ માટે.",
+   "cta1": "તમારા શેરની ફેર વેલ્યુનો વિગતવાર PDF રિપોર્ટ જોઈએ છે?",
+   "cta2": "મને મેસેજ કરો 📩"
+  }
+ },
+ "narration": [
+  "નમસ્તે! સ્ટોક્સ ફેરસ્કોપમાં આજનો શેર છે, Polycab India.",
+  "આજનો ભાવ 7349 રૂપિયા છે, અને માર્કેટ કેપ આશરે 1.11 લાખ કરોડ રૂપિયા.",
+  "ફેરસ્કોપ 3 પદ્ધતિથી વેલ્યુ કાઢે છે, અને ડીસીએફને સૌથી વધુ વજન આપે છે.",
+  "મંદી, સામાન્ય અને તેજીના ત્રણ દૃશ્યોને જોડીને, ફેર વેલ્યુ આશરે 4967 રૂપિયા આવે છે.",
+  "એટલે આજનો ભાવ ફેર વેલ્યુ કરતાં લગભગ 48 ટકા ઉપર છે. સેફ્ટી બફર ભાવ 3416 રૂપિયા છે.",
+  "2000 સિમ્યુલેશનમાંથી, 6 ટકામાં વેલ્યુ આજના ભાવથી ઉપર આવી.",
+  "આ રોકાણની સલાહ નથી. તમારા શેરના વિગતવાર પીડીએફ રિપોર્ટ માટે, મને મેસેજ કરો."
+ ],
+ "youtube": {
+  "title": "Polycab India ની ફેર વેલ્યુ કેટલી? | Stocks FairScope #shorts",
+  "description": "શેરની સાચી કિંમત જાણો! 📊\nઆજનો શેર: Polycab India (NSE: POLYCAB)\n5 ડિસેમ્બર 2026ના ડેટા મુજબ\n\n• બજાર ભાવ: ₹7,349\n• ફેર વેલ્યુ (અંદાજ): ₹4,967\n• સેફ્ટી બફર ભાવ: ₹3,416\n\nતમારા શેરનો વિગતવાર PDF રિપોર્ટ જોઈએ છે? મને મેસેજ કરો 📩\n\n⚠️ આ રોકાણની સલાહ નથી. ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણ પહેલા તમારા નાણાકીય સલાહકારનો સંપર્ક કરો.\n\n#POLYCAB #StockMarket #FairValue #ShareMarketGujarati #Investing #NSE #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "POLYCAB",
+   "Polycab India"
+  ]
+ }
+}
