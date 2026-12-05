@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "ABB",
+ "company": "ABB India",
+ "date": "2026-12-05",
+ "numbers": {
+  "price": 7439.0,
+  "fair_value": 3186.1001864019463,
+  "margin_price": 2271.0880737669713,
+  "upside_pct": -57.170316085469196,
+  "confidence": 74,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "ABB",
+   "name2": "India",
+   "size": 150,
+   "sub": "NSE: ABB • Capital Goods",
+   "date": "Data as of 5 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹7,439"
+    ],
+    [
+     "Market cap",
+     "₹1.58 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "100.0×"
+    ],
+    [
+     "ROE",
+     "22%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹1,094 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹2,963",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 11.7%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹4,226",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹997",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹2,296",
+     "h": 0.504
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹2,949",
+     "h": 0.648
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹4,551",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 3186.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹7,439",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹3,186",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-57%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (29%)",
+     "₹2,271",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "74/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 7439.0,
+   "p10": 1610.7944408141332,
+   "p50": 2826.8082262640182,
+   "p90": 5380.779899746849,
+   "labels": [
+    "₹1,611",
+    "₹2,827",
+    "₹5,381"
+   ],
+   "priceLabel": "Price ₹7,439",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "3%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 27.7% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "This is not investment advice.",
+    "Consult your financial advisor before investing."
+   ],
+   "bold": "For educational purposes only.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is ABB India.",
+  "The price today is 7439 rupees, and the market cap is about 1.58 lakh crore rupees.",
+  "FairScope values it with 3 methods, and gives D C F the most weight.",
+  "Combining bear, base and bull scenarios, the fair value comes to about 3186 rupees.",
+  "So today's price is about 133 percent above the fair value. The safety-buffer price is 2271 rupees.",
+  "Out of 2000 simulations, 3 percent put the value above today's price.",
+  "This is not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "ABB India: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: ABB India (NSE: ABB)\nData as of 5 December 2026\n\n• Price: ₹7,439\n• Fair value (estimate): ₹3,186\n• Safety-buffer price: ₹2,271\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n#ABB #ABBIndia #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "ABB",
+   "ABB India"
+  ]
+ }
+}
