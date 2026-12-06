@@ -205,7 +205,7 @@ def build(market: str, row: dict, r, lang: str) -> dict:
             f"મંદી, સામાન્ય અને તેજીના ત્રણ દૃશ્યોને જોડીને, ફેર વેલ્યુ આશરે {P(fv)} રૂપિયા આવે છે.",
             verdict_line,
             f"{n} સિમ્યુલેશનમાંથી, {prob} ટકામાં વેલ્યુ આજના ભાવથી ઉપર આવી.",
-            "આ રોકાણની સલાહ નથી. તમારા શેરના વિગતવાર પીડીએફ રિપોર્ટ માટે, મને મેસેજ કરો.",
+            "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. તમારા શેરના વિગતવાર પીડીએફ રિપોર્ટ માટે, મને મેસેજ કરો.",
         ]
     elif lang == "hi":
         verdict_line = {
@@ -220,7 +220,7 @@ def build(market: str, row: dict, r, lang: str) -> dict:
             f"मंदी, सामान्य और तेजी के तीन परिदृश्यों को मिलाकर, फेयर वैल्यू लगभग {P(fv)} रुपये आती है।",
             verdict_line,
             f"{n} सिमुलेशन में से, {prob} प्रतिशत में वैल्यू आज के भाव से ऊपर आई।",
-            "यह निवेश की सलाह नहीं है। अपने शेयर की विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।",
+            "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। अपने शेयर की विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।",
         ]
     else:
         verdict_line = {
@@ -235,7 +235,7 @@ def build(market: str, row: dict, r, lang: str) -> dict:
             f"Combining bear, base and bull scenarios, the fair value comes to about {P(fv)} {U}.",
             verdict_line,
             f"Out of {n} simulations, {prob} percent put the value above today's price.",
-            "This is not investment advice. For a detailed PDF report on your stock, message me.",
+            "This is for education only, not investment advice. For a detailed PDF report on your stock, message me.",
         ]
 
     date_txt = t(f"{today.day} {GU_MONTHS[today.month - 1]} {today.year}ના ડેટા મુજબ", f"Data as of {today.day} {today:%B %Y}",
@@ -261,23 +261,33 @@ def build(market: str, row: dict, r, lang: str) -> dict:
     name_tag = "#" + re.sub(r"[^0-9A-Za-z]", "", name)  # #CocaCola: people search the name more than the ticker
     if name_tag.lower() != tag.lower() and len(name_tag) > 1:
         tag += " " + name_tag
+    # disclaimer: card lines + bold last line, and the description's ⚠️ line (SEBI only means something in India)
+    gu_disc = ["ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી.",
+               "ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે.",
+               "રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો."]
+    hi_disc = ["केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+               "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।",
+               "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।"]
+    en_disc = ["For education only. Not investment advice or a buy/sell recommendation.",
+               "Fair values are model estimates from public data and can be wrong.",
+               f"Consult a {'SEBI-registered' if f.india else 'registered financial'} adviser before investing."]
     if lang == "gu":
         desc = (f"શેરની સાચી કિંમત જાણો! 📊\nઆજનો શેર: {name} ({exch}: {ticker})\n{date_txt}\n\n"
                 f"• બજાર ભાવ: {f.money(price)}\n• ફેર વેલ્યુ (અંદાજ): {f.money(fv)}\n• સેફ્ટી બફર ભાવ: {f.money(mp)}\n\n"
                 "તમારા શેરનો વિગતવાર PDF રિપોર્ટ જોઈએ છે? મને મેસેજ કરો 📩\n\n"
-                "⚠️ આ રોકાણની સલાહ નથી. ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણ પહેલા તમારા નાણાકીય સલાહકારનો સંપર્ક કરો.\n\n"
+                "⚠️ " + " ".join(gu_disc) + "\n\n"
                 f"{tag} #StockMarket #FairValue #ShareMarketGujarati #Investing #NSE #StocksFairScope")
     elif lang == "hi":
         desc = (f"शेयर की सही कीमत जानें! 📊\nआज का शेयर: {name} ({exch}: {ticker})\n{date_txt}\n\n"
                 f"• बाज़ार भाव: {f.money(price)}\n• फेयर वैल्यू (अनुमान): {f.money(fv)}\n• सेफ्टी बफर भाव: {f.money(mp)}\n\n"
                 "अपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n"
-                "⚠️ यह निवेश की सलाह नहीं है। केवल शैक्षिक उद्देश्य के लिए। निवेश से पहले अपने वित्तीय सलाहकार से संपर्क करें।\n\n"
+                "⚠️ " + " ".join(hi_disc) + "\n\n"
                 f"{tag} #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope")
     else:
         desc = (f"What is a stock really worth? 📊\nToday's stock: {name} ({exch + ': ' if f.india else ''}{ticker})\n{date_txt}\n\n"
                 f"• Price: {f.money(price)}\n• Fair value (estimate): {f.money(fv)}\n• Safety-buffer price: {f.money(mp)}\n\n"
                 "Want a detailed PDF fair-value report on your stock? Message me 📩\n\n"
-                "⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n"
+                "⚠️ " + " ".join(en_disc) + "\n\n"
                 f"{tag} #StockMarket #FairValue {'#IndianStocks #NSE' if f.india else '#USStocks'} #Investing #StocksFairScope")
     desc += "\n\n" + credits
 
@@ -311,10 +321,8 @@ def build(market: str, row: dict, r, lang: str) -> dict:
                                t(f"ભાવ {rdcf * 100:.1f}% વાર્ષિક ગ્રોથ માની રહ્યો છે", f"Today's price implies {rdcf * 100:.1f}% yearly growth",
                                  f"भाव {rdcf * 100:.1f}% सालाना ग्रोथ मान रहा है") if rdcf is not None else ""]},
             "closing": {"title": t("ડિસ્ક્લેમર", "Disclaimer", "डिस्क्लेमर"),
-                        "lines": t(["આ રોકાણની સલાહ નથી.", "રોકાણ કરતા પહેલા તમારા નાણાકીય સલાહકારનો સંપર્ક કરો."],
-                                   ["This is not investment advice.", "Consult your financial advisor before investing."],
-                                   ["यह निवेश की सलाह नहीं है।", "निवेश से पहले अपने वित्तीय सलाहकार से संपर्क करें।"]),
-                        "bold": t("ફક્ત શૈક્ષણિક હેતુ માટે.", "For educational purposes only.", "केवल शैक्षिक उद्देश्य के लिए।"),
+                        "lines": t(gu_disc[:2], en_disc[:2], hi_disc[:2]),
+                        "bold": t(gu_disc[2], en_disc[2], hi_disc[2]),
                         "cta1": t("તમારા શેરની ફેર વેલ્યુનો વિગતવાર PDF રિપોર્ટ જોઈએ છે?", "Want a detailed PDF fair-value report on your stock?",
                                   "अपने शेयर की फेयर वैल्यू की विस्तृत PDF रिपोर्ट चाहिए?"),
                         "cta2": t("મને મેસેજ કરો 📩", "Message me 📩", "मुझे मैसेज करें 📩")},
