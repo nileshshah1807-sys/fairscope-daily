@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "vibrant",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "ONGC",
+ "company": "Oil and Natural Gas",
+ "date": "2026-12-06",
+ "numbers": {
+  "price": 222.1300048828125,
+  "fair_value": 510.01071620218164,
+  "margin_price": 349.49433110775146,
+  "upside_pct": 129.60010128809222,
+  "confidence": 76,
+  "case": "below_buffer"
+ },
+ "scenes": {
+  "title": {
+   "pill": "आज का शेयर • फेयर वैल्यू विश्लेषण",
+   "name1": "Oil and",
+   "name2": "Natural Gas",
+   "size": 124,
+   "sub": "NSE: ONGC • Oil Gas & Consumable Fuels",
+   "date": "6 दिसंबर 2026 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹222"
+    ],
+    [
+     "मार्केट कैप",
+     "₹2.79 लाख Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "5.6×"
+    ],
+    [
+     "ROE",
+     "12%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹41,107 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹592",
+     "weight": 0.4,
+     "why": "वज़न 40% • भविष्य के कैश फ्लो, WACC 8.1%"
+    },
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹335",
+     "weight": 0.35,
+     "why": "वज़न 35% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹480",
+     "weight": 0.25,
+     "why": "वज़न 25% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹334",
+     "h": 0.44
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹474",
+     "h": 0.625
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹758",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 510.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव सेफ्टी बफर भाव से भी नीचे ✓"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹222",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹510",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "+130%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (31%)",
+     "₹349",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "76/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 222.1300048828125,
+   "p10": 289.5457682898334,
+   "p50": 487.3101830886216,
+   "p90": 890.651236652879,
+   "labels": [
+    "₹290",
+    "₹487",
+    "₹891"
+   ],
+   "priceLabel": "भाव ₹222",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "98%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव -9.0% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "यह निवेश की सलाह नहीं है।",
+    "निवेश से पहले अपने वित्तीय सलाहकार से संपर्क करें।"
+   ],
+   "bold": "केवल शैक्षिक उद्देश्य के लिए।",
+   "cta1": "अपने शेयर की फेयर वैल्यू की विस्तृत PDF रिपोर्ट चाहिए?",
+   "cta2": "मुझे मैसेज करें 📩"
+  }
+ },
+ "narration": [
+  "नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर है, Oil and Natural Gas।",
+  "आज का भाव 222 रुपये है, और मार्केट कैप लगभग 2.79 लाख करोड़ रुपये।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और डीसीएफ को सबसे ज़्यादा वज़न देता है।",
+  "मंदी, सामान्य और तेजी के तीन परिदृश्यों को मिलाकर, फेयर वैल्यू लगभग 510 रुपये आती है।",
+  "यानी फेयर वैल्यू भाव से लगभग 130 प्रतिशत ऊपर है, और भाव सेफ्टी बफर भाव 349 रुपये से भी नीचे है।",
+  "2000 सिमुलेशन में से, 98 प्रतिशत में वैल्यू आज के भाव से ऊपर आई।",
+  "यह निवेश की सलाह नहीं है। अपने शेयर की विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।"
+ ],
+ "youtube": {
+  "title": "Oil and Natural Gas की फेयर वैल्यू कितनी? | Stocks FairScope #shorts",
+  "description": "शेयर की सही कीमत जानें! 📊\nआज का शेयर: Oil and Natural Gas (NSE: ONGC)\n6 दिसंबर 2026 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹222\n• फेयर वैल्यू (अनुमान): ₹510\n• सेफ्टी बफर भाव: ₹349\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ यह निवेश की सलाह नहीं है। केवल शैक्षिक उद्देश्य के लिए। निवेश से पहले अपने वित्तीय सलाहकार से संपर्क करें।\n\n#ONGC #OilandNaturalGas #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "ONGC",
+   "Oil and Natural Gas"
+  ]
+ }
+}
