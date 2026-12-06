@@ -1,0 +1,195 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "COR",
+ "company": "Cencora",
+ "date": "2026-12-06",
+ "numbers": {
+  "price": 358.80999755859375,
+  "fair_value": 334.0666577225353,
+  "margin_price": 242.99171738491188,
+  "upside_pct": -6.895944930301967,
+  "confidence": 78,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Cencora",
+   "name2": "",
+   "size": 150,
+   "sub": "US: COR • Health Care",
+   "date": "Data as of 6 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$359"
+    ],
+    [
+     "Market cap",
+     "$68.3B"
+    ],
+    [
+     "P/E ratio",
+     "20.0×"
+    ],
+    [
+     "ROE",
+     "129%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $3.1B / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$331",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 7.6%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$331",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$101",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$187",
+     "h": 0.323
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$285",
+     "h": 0.491
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$580",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 334.0,
+   "decimals": 0,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$359",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$334",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-7%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (27%)",
+     "$243",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "78/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 358.80999755859375,
+   "p10": 203.64582231867246,
+   "p50": 287.1756191131773,
+   "p90": 411.44865410792727,
+   "labels": [
+    "$204",
+    "$287",
+    "$411"
+   ],
+   "priceLabel": "Price $359",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "21%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 8.6% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "This is not investment advice.",
+    "Consult your financial advisor before investing."
+   ],
+   "bold": "For educational purposes only.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Cencora.",
+  "The price today is 359 dollars, and the market cap is about 68.3 billion dollars.",
+  "FairScope values it with 3 methods, and gives D C F the most weight.",
+  "Combining bear, base and bull scenarios, the fair value comes to about 334 dollars.",
+  "So today's price is about 7 percent above the fair value. The safety-buffer price is 243 dollars.",
+  "Out of 2000 simulations, 21 percent put the value above today's price.",
+  "This is not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Cencora: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: Cencora (COR)\nData as of 6 December 2026\n\n• Price: $359\n• Fair value (estimate): $334\n• Safety-buffer price: $243\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n#COR #Cencora #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "COR",
+   "Cencora"
+  ]
+ }
+}
