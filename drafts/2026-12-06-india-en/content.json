@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "ONGC",
+ "company": "Oil and Natural Gas",
+ "date": "2026-12-06",
+ "numbers": {
+  "price": 222.1300048828125,
+  "fair_value": 510.01071620218164,
+  "margin_price": 349.49433110775146,
+  "upside_pct": 129.60010128809222,
+  "confidence": 76,
+  "case": "below_buffer"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Oil and",
+   "name2": "Natural Gas",
+   "size": 124,
+   "sub": "NSE: ONGC • Oil Gas & Consumable Fuels",
+   "date": "Data as of 6 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹222"
+    ],
+    [
+     "Market cap",
+     "₹2.79 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "5.6×"
+    ],
+    [
+     "ROE",
+     "12%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹41,107 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹592",
+     "weight": 0.4,
+     "why": "Weight 40% • future cash flows, WACC 8.1%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹335",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹480",
+     "weight": 0.25,
+     "why": "Weight 25% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹334",
+     "h": 0.44
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹474",
+     "h": 0.625
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹758",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 510.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is below even the safety-buffer price ✓"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹222",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹510",
+     "teal"
+    ],
+    [
+     "Upside",
+     "+130%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (31%)",
+     "₹349",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "76/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 222.1300048828125,
+   "p10": 289.5457682898334,
+   "p50": 487.3101830886216,
+   "p90": 890.651236652879,
+   "labels": [
+    "₹290",
+    "₹487",
+    "₹891"
+   ],
+   "priceLabel": "Price ₹222",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "98%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies -9.0% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "This is not investment advice.",
+    "Consult your financial advisor before investing."
+   ],
+   "bold": "For educational purposes only.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Oil and Natural Gas.",
+  "The price today is 222 rupees, and the market cap is about 2.79 lakh crore rupees.",
+  "FairScope values it with 3 methods, and gives D C F the most weight.",
+  "Combining bear, base and bull scenarios, the fair value comes to about 510 rupees.",
+  "So the fair value is about 130 percent above the price, and the price is even below the safety-buffer price of 349 rupees.",
+  "Out of 2000 simulations, 98 percent put the value above today's price.",
+  "This is not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Oil and Natural Gas: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: Oil and Natural Gas (NSE: ONGC)\nData as of 6 December 2026\n\n• Price: ₹222\n• Fair value (estimate): ₹510\n• Safety-buffer price: ₹349\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n#ONGC #OilandNaturalGas #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "ONGC",
+   "Oil and Natural Gas"
+  ]
+ }
+}
