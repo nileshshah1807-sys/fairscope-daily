@@ -1,6 +1,6 @@
 # Stocks FairScope — daily videos
 
-Every morning at 6:00 AM IST, GitHub makes four Shorts: one Indian stock in Gujarati, Hindi and English (₹), and one US stock in English ($).
+Every night from about 1:17 AM IST (GitHub may start it a few hours late), GitHub makes four Shorts: one Indian stock in Gujarati, Hindi and English (₹), and one US stock in English ($).
 Each gets a **review issue** with a download link. Nothing goes to YouTube until you reply `ok`.
 
 | Reply on the issue | What happens |
