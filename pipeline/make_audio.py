@@ -6,6 +6,7 @@ Writes video/public/audio.wav and video/src/generated.ts (scene timings + captio
 """
 import asyncio
 import json
+import math
 import subprocess
 import sys
 import tempfile
@@ -53,13 +54,23 @@ for i, text in enumerate(lines):
     lead, tail = loud[0] / SR, (loud[-1] + 1) / SR
     clips.append((x[loud[0]:loud[-1] + 1], words, lead, tail - lead))
 
-# scene i lasts its speech plus a pause (5 s minimum, 8.5 s for the closing card), in half-second steps
+# every video is exactly TARGET seconds: scene i gets its speech plus a pause, then spare time is shared out, in half-second steps
+TARGET = 60.0
+half = lambda x: round(x * 2) / 2  # noqa: E731
+begins = [.4 if i == 0 else .3 for i in range(len(clips))]
+last = len(clips) - 1
+roomy = [half(max(8.5 if i == last else 5.0, b + c[3] + (1.6 if i == last else .6))) for i, (b, c) in enumerate(zip(begins, clips))]
+tight = [math.ceil(max(6.0 if i == last else 3.5, b + c[3] + (.8 if i == last else .3)) * 2) / 2 for i, (b, c) in enumerate(zip(begins, clips))]
+lengths = roomy if sum(roomy) <= TARGET else tight
+if sum(lengths) > TARGET:
+    print(f"warning: narration needs {sum(lengths)} s, more than {TARGET} s", file=sys.stderr)
+else:
+    spare = int((TARGET - sum(lengths)) * 2)  # half-second steps
+    for j in range(spare):
+        lengths[j % len(lengths)] += .5
 scenes, start = [], 0.0
-for i, (_, _, _, speech) in enumerate(clips):
-    last = i == len(clips) - 1
-    begin = .4 if i == 0 else .3
-    length = round(max(8.5 if last else 5.0, begin + speech + (1.6 if last else .6)) * 2) / 2
-    scenes.append({"start": start, "duration": length, "speechAt": start + begin})
+for b, length in zip(begins, lengths):
+    scenes.append({"start": start, "duration": length, "speechAt": start + b})
     start += length
 total = start
 

@@ -194,47 +194,53 @@ def build(market: str, row: dict, r, lang: str) -> dict:
     over = (price / fv - 1) * 100
     if lang == "gu":
         verdict_line = {
-            "below_buffer": f"એટલે ફેર વેલ્યુ ભાવ કરતાં લગભગ {up:.0f} ટકા ઉપર છે, અને ભાવ સેફ્ટી બફર ભાવ {P(mp)} રૂપિયાથી પણ નીચે છે.",
-            "below_fv": f"એટલે ફેર વેલ્યુ ભાવ કરતાં લગભગ {up:.0f} ટકા ઉપર છે. પણ સેફ્ટી બફર સાથેનો ભાવ, {P(mp)} રૂપિયા, હજી આવ્યો નથી.",
-            "above_fv": f"એટલે આજનો ભાવ ફેર વેલ્યુ કરતાં લગભગ {over:.0f} ટકા ઉપર છે. સેફ્ટી બફર ભાવ {P(mp)} રૂપિયા છે.",
+            "below_buffer": f"એટલે ફેર વેલ્યુ ભાવથી {up:.0f} ટકા ઉપર, અને ભાવ સેફ્ટી બફર ભાવ {P(mp)} રૂપિયાથી પણ નીચે છે.",
+            "below_fv": f"એટલે ફેર વેલ્યુ ભાવથી {up:.0f} ટકા ઉપર. પણ સેફ્ટી બફર ભાવ, {P(mp)} રૂપિયા, હજી નથી આવ્યો.",
+            "above_fv": f"એટલે ભાવ ફેર વેલ્યુથી {over:.0f} ટકા ઉપર છે. સેફ્ટી બફર ભાવ {P(mp)} રૂપિયા છે.",
         }[case]
+        stats_sp = [f"માર્કેટ કેપ {mcap_sp}" if mcap_sp else "", f"P/E {d.trailing_pe:.0f}" if d.trailing_pe else "",
+                    f"ROE {d.return_on_equity * 100:.0f} ટકા" if d.return_on_equity is not None else ""]
         narration = [
-            f"નમસ્તે! સ્ટોક્સ ફેરસ્કોપમાં આજનો શેર છે, {name}.",
-            f"આજનો ભાવ {P(price)} રૂપિયા છે" + (f", અને માર્કેટ કેપ આશરે {mcap_sp}." if mcap_sp else "."),
-            f"ફેરસ્કોપ {len(items)} પદ્ધતિથી વેલ્યુ કાઢે છે, અને {methods[0][3]}ને સૌથી વધુ વજન આપે છે.",
-            f"મંદી, સામાન્ય અને તેજીના ત્રણ દૃશ્યોને જોડીને, ફેર વેલ્યુ આશરે {P(fv)} રૂપિયા આવે છે.",
+            f"નમસ્તે! સ્ટોક્સ ફેરસ્કોપમાં આજનો શેર, {name}.",
+            ", ".join([f"ભાવ {P(price)} રૂપિયા"] + [x for x in stats_sp if x]) + ".",
+            f"ફેરસ્કોપ {len(items)} પદ્ધતિથી વેલ્યુ કાઢે છે, અને {methods[0][3]}ને સૌથી વધુ, {methods[0][1] / wsum * 100:.0f} ટકા વજન આપે છે.",
+            f"મંદીમાં વેલ્યુ {P(sv[0])}, તેજીમાં {P(sv[2])}, અને વેઇટેડ ફેર વેલ્યુ {P(fv)} રૂપિયા.",
             verdict_line,
-            f"{n} સિમ્યુલેશનમાંથી, {prob} ટકામાં વેલ્યુ આજના ભાવથી ઉપર આવી.",
-            "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. તમારા શેરના વિગતવાર પીડીએફ રિપોર્ટ માટે, મને મેસેજ કરો.",
+            f"{n} સિમ્યુલેશનમાંથી {prob} ટકામાં વેલ્યુ ભાવથી ઉપર." + (f" ભાવ {rdcf * 100:.1f} ટકા વાર્ષિક ગ્રોથ માની રહ્યો છે." if rdcf is not None else ""),
+            "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. વિગતવાર પીડીએફ રિપોર્ટ માટે, મને મેસેજ કરો.",
         ]
     elif lang == "hi":
         verdict_line = {
-            "below_buffer": f"यानी फेयर वैल्यू भाव से लगभग {up:.0f} प्रतिशत ऊपर है, और भाव सेफ्टी बफर भाव {P(mp)} रुपये से भी नीचे है।",
-            "below_fv": f"यानी फेयर वैल्यू भाव से लगभग {up:.0f} प्रतिशत ऊपर है। पर सेफ्टी बफर वाला भाव, {P(mp)} रुपये, अभी नहीं आया है।",
-            "above_fv": f"यानी आज का भाव फेयर वैल्यू से लगभग {over:.0f} प्रतिशत ऊपर है। सेफ्टी बफर भाव {P(mp)} रुपये है।",
+            "below_buffer": f"यानी फेयर वैल्यू भाव से {up:.0f} प्रतिशत ऊपर, और भाव सेफ्टी बफर भाव {P(mp)} रुपये से भी नीचे है।",
+            "below_fv": f"यानी फेयर वैल्यू भाव से {up:.0f} प्रतिशत ऊपर। पर सेफ्टी बफर भाव, {P(mp)} रुपये, अभी नहीं आया।",
+            "above_fv": f"यानी भाव फेयर वैल्यू से {over:.0f} प्रतिशत ऊपर है। सेफ्टी बफर भाव {P(mp)} रुपये है।",
         }[case]
+        stats_sp = [f"मार्केट कैप {mcap_sp}" if mcap_sp else "", f"P/E {d.trailing_pe:.0f}" if d.trailing_pe else "",
+                    f"ROE {d.return_on_equity * 100:.0f} प्रतिशत" if d.return_on_equity is not None else ""]
         narration = [
-            f"नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर है, {name}।",
-            f"आज का भाव {P(price)} रुपये है" + (f", और मार्केट कैप लगभग {mcap_sp}।" if mcap_sp else "।"),
-            f"फेयरस्कोप {len(items)} तरीकों से वैल्यू निकालता है, और {methods[0][3]} को सबसे ज़्यादा वज़न देता है।",
-            f"मंदी, सामान्य और तेजी के तीन परिदृश्यों को मिलाकर, फेयर वैल्यू लगभग {P(fv)} रुपये आती है।",
+            f"नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर, {name}।",
+            ", ".join([f"भाव {P(price)} रुपये"] + [x for x in stats_sp if x]) + "।",
+            f"फेयरस्कोप {len(items)} तरीकों से वैल्यू निकालता है, और {methods[0][3]} को सबसे ज़्यादा, {methods[0][1] / wsum * 100:.0f} प्रतिशत वज़न देता है।",
+            f"मंदी में वैल्यू {P(sv[0])}, तेजी में {P(sv[2])}, और वेटेड फेयर वैल्यू {P(fv)} रुपये।",
             verdict_line,
-            f"{n} सिमुलेशन में से, {prob} प्रतिशत में वैल्यू आज के भाव से ऊपर आई।",
-            "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। अपने शेयर की विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।",
+            f"{n} सिमुलेशन में से {prob} प्रतिशत में वैल्यू भाव से ऊपर।" + (f" भाव {rdcf * 100:.1f} प्रतिशत सालाना ग्रोथ मान रहा है।" if rdcf is not None else ""),
+            "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।",
         ]
     else:
         verdict_line = {
-            "below_buffer": f"So the fair value is about {up:.0f} percent above the price, and the price is even below the safety-buffer price of {P(mp)} {U}.",
-            "below_fv": f"So the fair value is about {up:.0f} percent above the price. But the safety-buffer price, {P(mp)} {U}, has not come yet.",
-            "above_fv": f"So today's price is about {over:.0f} percent above the fair value. The safety-buffer price is {P(mp)} {U}.",
+            "below_buffer": f"So fair value is {up:.0f} percent above the price, and the price is even below the safety-buffer price of {P(mp)} {U}.",
+            "below_fv": f"So fair value is {up:.0f} percent above the price. But the safety-buffer price, {P(mp)} {U}, has not come yet.",
+            "above_fv": f"So the price is {over:.0f} percent above fair value. The safety-buffer price is {P(mp)} {U}.",
         }[case]
+        stats_sp = [f"market cap {mcap_sp}" if mcap_sp else "", f"P E ratio {d.trailing_pe:.0f}" if d.trailing_pe else "",
+                    f"R O E {d.return_on_equity * 100:.0f} percent" if d.return_on_equity is not None else ""]
         narration = [
             f"Hello! Today's stock on Stocks FairScope is {name}.",
-            f"The price today is {P(price)} {U}" + (f", and the market cap is about {mcap_sp}." if mcap_sp else "."),
-            f"FairScope values it with {len(items)} methods, and gives {methods[0][3]} the most weight.",
-            f"Combining bear, base and bull scenarios, the fair value comes to about {P(fv)} {U}.",
+            ", ".join([f"Price {P(price)} {U}"] + [x for x in stats_sp if x]) + ".",
+            f"FairScope uses {len(items)} valuation methods, and gives {methods[0][3]} the most weight, {methods[0][1] / wsum * 100:.0f} percent.",
+            f"Bear case value {P(sv[0])}, bull case {P(sv[2])}, and the weighted fair value is {P(fv)} {U}.",
             verdict_line,
-            f"Out of {n} simulations, {prob} percent put the value above today's price.",
+            f"Out of {n} simulations, {prob} percent put the value above the price." + (f" Today's price implies {rdcf * 100:.1f} percent yearly growth." if rdcf is not None else ""),
             "This is for education only, not investment advice. For a detailed PDF report on your stock, message me.",
         ]
 
