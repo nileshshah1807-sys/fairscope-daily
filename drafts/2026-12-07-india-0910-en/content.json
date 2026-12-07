@@ -1,0 +1,196 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "SUPREMEIND",
+ "company": "Supreme Industries",
+ "date": "2026-12-07",
+ "numbers": {
+  "price": 3179.699951171875,
+  "fair_value": 3885.6517298562194,
+  "margin_price": 2738.3649330061826,
+  "upside_pct": 22.201836321825485,
+  "confidence": 74,
+  "case": "below_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Supreme",
+   "name2": "Industries",
+   "size": 124,
+   "sub": "NSE: SUPREMEIND • Capital Goods",
+   "date": "Data as of 7 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹3,180"
+    ],
+    [
+     "Market cap",
+     "₹39,966 Cr"
+    ],
+    [
+     "P/E ratio",
+     "35.4×"
+    ],
+    [
+     "ROE",
+     "16%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹489 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹3,311",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 9.6%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹4,961",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹1,018",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹2,439",
+     "h": 0.381
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹3,347",
+     "h": 0.522
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹6,409",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 3886.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is below fair value ✓",
+    "but not yet at the safety-buffer price ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹3,180",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹3,886",
+     "teal"
+    ],
+    [
+     "Upside",
+     "+22%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (30%)",
+     "₹2,738",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "74/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 3179.699951171875,
+   "p10": 2250.9817136984593,
+   "p50": 3368.559928273191,
+   "p90": 5893.716912574634,
+   "labels": [
+    "₹2,251",
+    "₹3,369",
+    "₹5,894"
+   ],
+   "priceLabel": "Price ₹3,180",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "56%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 14.7% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Supreme Industries.",
+  "Price 3180 rupees, market cap 39966 crore rupees, P E ratio 35, R O E 16 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 50 percent.",
+  "Bear case value 2439, bull case 6409, and the weighted fair value is 3886 rupees.",
+  "So fair value is 22 percent above the price. But the safety-buffer price, 2738 rupees, has not come yet.",
+  "Out of 2000 simulations, 56 percent put the value above the price. Today's price implies 14.7 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Supreme Industries: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: Supreme Industries (NSE: SUPREMEIND)\nData as of 7 December 2026\n\n• Price: ₹3,180\n• Fair value (estimate): ₹3,886\n• Safety-buffer price: ₹2,738\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\n#SUPREMEIND #SupremeIndustries #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "SUPREMEIND",
+   "Supreme Industries"
+  ]
+ }
+}
