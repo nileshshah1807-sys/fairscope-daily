@@ -44,7 +44,7 @@ def main(video: str, content_path: str) -> None:
     resp = None
     while resp is None:
         _, resp = req.next_chunk()
-    print(f"https://www.youtube.com/shorts/{resp['id']}")
+    print(f"https://www.youtube.com/{'watch?v=' if content.get('format') == 'long' else 'shorts/'}{resp['id']}")
     print(f"goes public {when:%d %b %Y %H:%M} IST", file=sys.stderr)
 
 

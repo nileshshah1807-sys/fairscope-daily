@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 IST = timezone(timedelta(hours=5, minutes=30))
 MARKER = re.compile(r"<!-- draft: (\S+) market: (\S+)(?: lang: (\S+))? -->")
-LANG_NAMES = {"gu": "ગુજરાતી", "hi": "हिंदी", "en": "English"}
+LANG_NAMES = {"gu": "ગુજરાતી", "hi": "हिंदी", "en": "English", "long": "English (long video)"}
 
 
 def plan() -> list[dict]:
@@ -42,10 +42,11 @@ def plan() -> list[dict]:
 def body(draft_id: str, url: str) -> str:
     c = json.loads((ROOT / "drafts" / draft_id / "content.json").read_text(encoding="utf-8"))
     n = c["numbers"]
+    lang = "long" if c.get("format") == "long" else c["lang"]
     money = {r[0]: r[1] for r in c["scenes"]["verdict"]["rows"]}
     narration = "\n".join(f"{i + 1}. {line}" for i, line in enumerate(c["narration"]))
     flag = "" if n["confidence"] >= 55 else "\n> ⚠️ Low confidence valuation — check the numbers carefully.\n"
-    return f"""## 🎬 {c['company']} ({c['symbol']}) — {'India' if c['market'] == 'india' else 'US'} video in {LANG_NAMES[c['lang']]} for {c['date']}
+    return f"""## 🎬 {c['company']} ({c['symbol']}) — {'India' if c['market'] == 'india' else 'US'} video in {LANG_NAMES[lang]} for {c['date']}
 
 **⬇️ [Download the video]({url})** (opens on GitHub; you need to be signed in)
 {flag}
@@ -79,7 +80,7 @@ def body(draft_id: str, url: str) -> str:
 
 A new version takes about 10–15 minutes; you'll get a reply here with the new download link.
 
-<!-- draft: {draft_id} market: {c['market']} lang: {c['lang']} -->
+<!-- draft: {draft_id} market: {c['market']} lang: {lang} -->
 """
 
 

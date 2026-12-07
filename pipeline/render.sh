@@ -5,9 +5,10 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PY="${PYTHON:-python}"
 cp "$1" "$ROOT/video/src/content.json"
+COMP=Daily; grep -q '"format": "long"' "$1" && COMP=Long  # 16:9 long video
 "$PY" "$ROOT/pipeline/make_audio.py"
 RAW="$ROOT/video/out/raw.mp4"
-(cd "$ROOT/video" && npx remotion render Daily "$RAW" --codec=h264 --crf=16 --log=error)
+(cd "$ROOT/video" && npx remotion render $COMP "$RAW" --codec=h264 --crf=16 --log=error)
 FF="$("$PY" -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')"
 # same colour handling as the approved videos: bt709, tv range
 "$FF" -y -loglevel error -i "$RAW" -vf "scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709" \

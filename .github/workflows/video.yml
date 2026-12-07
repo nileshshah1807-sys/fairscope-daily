@@ -38,7 +38,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.tasks != '[]' && needs.plan.outputs.tasks != ''
     runs-on: ubuntu-latest
-    timeout-minutes: 120  # India makes 3 videos (Gujarati, Hindi, English)
+    timeout-minutes: 180  # India makes 4 videos (Gujarati, Hindi, English Short + English long video)
     strategy:
       fail-fast: false
       matrix:
@@ -118,7 +118,7 @@ jobs:
             URL="https://github.com/${{ github.repository }}/releases/download/$TAG/$FILE"
             python pipeline/gh.py body "$D" "$URL" > /tmp/body.md
             if [ -z "$ISSUE" ]; then
-              T=$(python -c "import json,sys;sys.path.insert(0,'pipeline');from gh import LANG_NAMES;c=json.load(open('$C',encoding='utf-8'));print(LANG_NAMES[c['lang']],'—',c['company'],'('+c['symbol']+')')")
+              T=$(python -c "import json,sys;sys.path.insert(0,'pipeline');from gh import LANG_NAMES;c=json.load(open('$C',encoding='utf-8'));print(LANG_NAMES['long' if c.get('format')=='long' else c['lang']],'—',c['company'],'('+c['symbol']+')')")
               gh issue create --title "🎬 Review: ${MARKET^^} $T — $D" --body-file /tmp/body.md --label video --label "$MARKET" --label waiting
             else
               gh issue edit "$ISSUE" --body-file /tmp/body.md

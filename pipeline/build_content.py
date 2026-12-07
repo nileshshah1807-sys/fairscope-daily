@@ -345,7 +345,11 @@ if __name__ == "__main__":
     langs = [x for x in os.environ.get("LANGS", "").split(",") if x] or CFG[market]["langs"]
     row, result = value(market, sys.argv[2] if len(sys.argv) > 2 else None)
     for lang in langs:
-        content = build(market, row, result, lang)
+        if lang == "long":  # 3-5 min English video, see build_long.py
+            from build_long import build_long
+            content = build_long(market, row, result)
+        else:
+            content = build(market, row, result, lang)
         out = ROOT / "drafts" / f"{draft_id}-{lang}" / "content.json"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps(content, ensure_ascii=False, indent=1), encoding="utf-8")
