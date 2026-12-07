@@ -1,0 +1,196 @@
+{
+ "market": "india",
+ "lang": "gu",
+ "theme": "vibrant",
+ "voice": "gu-IN-DhwaniNeural",
+ "digits": "gu",
+ "locale": "en-IN",
+ "symbol": "SUPREMEIND",
+ "company": "Supreme Industries",
+ "date": "2026-12-07",
+ "numbers": {
+  "price": 3179.699951171875,
+  "fair_value": 3885.6517298562194,
+  "margin_price": 2738.3649330061826,
+  "upside_pct": 22.201836321825485,
+  "confidence": 74,
+  "case": "below_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "આજનો શેર • ફેર વેલ્યુ વિશ્લેષણ",
+   "name1": "Supreme",
+   "name2": "Industries",
+   "size": 124,
+   "sub": "NSE: SUPREMEIND • Capital Goods",
+   "date": "7 ડિસેમ્બર 2026ના ડેટા મુજબ"
+  },
+  "snapshot": {
+   "heading": [
+    "કંપનીની ",
+    "ઝલક"
+   ],
+   "stats": [
+    [
+     "બજાર ભાવ",
+     "₹3,180"
+    ],
+    [
+     "માર્કેટ કેપ",
+     "₹39,966 Cr"
+    ],
+    [
+     "P/E રેશિયો",
+     "35.4×"
+    ],
+    [
+     "ROE",
+     "16%"
+    ]
+   ],
+   "note": "💰 સરેરાશ ફ્રી કેશ ફ્લો આશરે ₹489 Cr / વર્ષ",
+   "chips": []
+  },
+  "methods": {
+   "pill": "મૂલ્યાંકન",
+   "heading": [
+    "3 પદ્ધતિઓ",
+    " + વજન"
+   ],
+   "items": [
+    {
+     "name": "DCF (કેશ ફ્લો)",
+     "value": "₹3,311",
+     "weight": 0.5,
+     "why": "વજન 50% • ભવિષ્યના કેશ ફ્લો, WACC 9.6%"
+    },
+    {
+     "name": "પીઅર મલ્ટિપલ",
+     "value": "₹4,961",
+     "weight": 0.3,
+     "why": "વજન 30% • સમાન કંપનીઓ સાથે સરખામણી"
+    },
+    {
+     "name": "અર્નિંગ પાવર",
+     "value": "₹1,018",
+     "weight": 0.2,
+     "why": "વજન 20% • ગ્રોથ વગરની વેલ્યુ"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "ત્રણ ",
+    "દૃશ્યો"
+   ],
+   "cases": [
+    {
+     "name": "🐻 મંદી",
+     "value": "₹2,439",
+     "h": 0.381
+    },
+    {
+     "name": "⚖️ સામાન્ય",
+     "value": "₹3,347",
+     "h": 0.522
+    },
+    {
+     "name": "🐂 તેજી",
+     "value": "₹6,409",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "વેઇટેડ ફેર વેલ્યુ",
+   "fv": 3886.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "પરિણામ",
+   "box": [
+    "ભાવ ફેર વેલ્યુથી નીચે ✓",
+    "પણ સેફ્ટી બફર ભાવ હજી નથી ⚠️"
+   ],
+   "rows": [
+    [
+     "બજાર ભાવ",
+     "₹3,180",
+     "orange"
+    ],
+    [
+     "ફેર વેલ્યુ",
+     "₹3,886",
+     "teal"
+    ],
+    [
+     "અપસાઇડ",
+     "+22%",
+     "num2"
+    ],
+    [
+     "સેફ્ટી બફર ભાવ (30%)",
+     "₹2,738",
+     "coral"
+    ],
+    [
+     "કોન્ફિડન્સ",
+     "74/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " સિમ્યુલેશન"
+   ],
+   "price": 3179.699951171875,
+   "p10": 2250.9817136984593,
+   "p50": 3368.559928273191,
+   "p90": 5893.716912574634,
+   "labels": [
+    "₹2,251",
+    "₹3,369",
+    "₹5,894"
+   ],
+   "priceLabel": "ભાવ ₹3,180",
+   "axis": "નીચું 10% • મધ્યમ • ઊંચું 10%",
+   "prob": "56%",
+   "note": [
+    " સિમ્યુલેશનમાં વેલ્યુ ભાવથી ઉપર",
+    "ભાવ 14.7% વાર્ષિક ગ્રોથ માની રહ્યો છે"
+   ]
+  },
+  "closing": {
+   "title": "ડિસ્ક્લેમર",
+   "lines": [
+    "ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી.",
+    "ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે."
+   ],
+   "bold": "રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.",
+   "cta1": "તમારા શેરની ફેર વેલ્યુનો વિગતવાર PDF રિપોર્ટ જોઈએ છે?",
+   "cta2": "મને મેસેજ કરો 📩"
+  }
+ },
+ "narration": [
+  "નમસ્તે! સ્ટોક્સ ફેરસ્કોપમાં આજનો શેર, Supreme Industries.",
+  "ભાવ 3180 રૂપિયા, માર્કેટ કેપ 39966 કરોડ રૂપિયા, P/E 35, ROE 16 ટકા.",
+  "ફેરસ્કોપ 3 પદ્ધતિથી વેલ્યુ કાઢે છે, અને ડીસીએફને સૌથી વધુ, 50 ટકા વજન આપે છે.",
+  "મંદીમાં વેલ્યુ 2439, તેજીમાં 6409, અને વેઇટેડ ફેર વેલ્યુ 3886 રૂપિયા.",
+  "એટલે ફેર વેલ્યુ ભાવથી 22 ટકા ઉપર. પણ સેફ્ટી બફર ભાવ, 2738 રૂપિયા, હજી નથી આવ્યો.",
+  "2000 સિમ્યુલેશનમાંથી 56 ટકામાં વેલ્યુ ભાવથી ઉપર. ભાવ 14.7 ટકા વાર્ષિક ગ્રોથ માની રહ્યો છે.",
+  "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. વિગતવાર પીડીએફ રિપોર્ટ માટે, મને મેસેજ કરો."
+ ],
+ "youtube": {
+  "title": "Supreme Industries ની ફેર વેલ્યુ કેટલી? | Stocks FairScope #shorts",
+  "description": "શેરની સાચી કિંમત જાણો! 📊\nઆજનો શેર: Supreme Industries (NSE: SUPREMEIND)\n7 ડિસેમ્બર 2026ના ડેટા મુજબ\n\n• બજાર ભાવ: ₹3,180\n• ફેર વેલ્યુ (અંદાજ): ₹3,886\n• સેફ્ટી બફર ભાવ: ₹2,738\n\nતમારા શેરનો વિગતવાર PDF રિપોર્ટ જોઈએ છે? મને મેસેજ કરો 📩\n\n⚠️ ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી. ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે. રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.\n\n#SUPREMEIND #SupremeIndustries #StockMarket #FairValue #ShareMarketGujarati #Investing #NSE #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "SUPREMEIND",
+   "Supreme Industries"
+  ]
+ }
+}
