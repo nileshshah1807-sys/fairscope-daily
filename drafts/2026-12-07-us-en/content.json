@@ -1,0 +1,195 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "DECK",
+ "company": "Deckers Outdoor",
+ "date": "2026-12-07",
+ "numbers": {
+  "price": 80.30999755859375,
+  "fair_value": 224.3021465630032,
+  "margin_price": 157.14017505044524,
+  "upside_pct": 179.2954219670515,
+  "confidence": 75,
+  "case": "below_buffer"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Deckers",
+   "name2": "Outdoor",
+   "size": 150,
+   "sub": "US: DECK • Consumer Discretionary",
+   "date": "Data as of 7 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$80.31"
+    ],
+    [
+     "Market cap",
+     "$10.7B"
+    ],
+    [
+     "P/E ratio",
+     "10.6×"
+    ],
+    [
+     "ROE",
+     "44%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $1.0B / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$272",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 9.4%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$151",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$84.87",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$130",
+     "h": 0.353
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$198",
+     "h": 0.537
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$370",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 224.0,
+   "decimals": 0,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is below even the safety-buffer price ✓"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$80.31",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$224",
+     "teal"
+    ],
+    [
+     "Upside",
+     "+179%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (30%)",
+     "$157",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "75/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 80.30999755859375,
+   "p10": 131.1956818065172,
+   "p50": 200.3097151766674,
+   "p90": 331.418726086328,
+   "labels": [
+    "$131",
+    "$200",
+    "$331"
+   ],
+   "priceLabel": "Price $80.31",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "100%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies -2.2% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "This is not investment advice.",
+    "Consult your financial advisor before investing."
+   ],
+   "bold": "For educational purposes only.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Deckers Outdoor.",
+  "The price today is 80.31 dollars, and the market cap is about 10.7 billion dollars.",
+  "FairScope values it with 3 methods, and gives D C F the most weight.",
+  "Combining bear, base and bull scenarios, the fair value comes to about 224 dollars.",
+  "So the fair value is about 179 percent above the price, and the price is even below the safety-buffer price of 157 dollars.",
+  "Out of 2000 simulations, 100 percent put the value above today's price.",
+  "This is not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Deckers Outdoor: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: Deckers Outdoor (DECK)\nData as of 7 December 2026\n\n• Price: $80.31\n• Fair value (estimate): $224\n• Safety-buffer price: $157\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n#DECK #DeckersOutdoor #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "DECK",
+   "Deckers Outdoor"
+  ]
+ }
+}
