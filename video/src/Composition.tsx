@@ -1,9 +1,8 @@
-import { PoppingWordCaptions } from "./popping-word-captions.element";
 import type React from "react";
 import { useLayoutEffect, useRef } from "react";
 import { Audio } from "@remotion/media";
 import { AbsoluteFill, Composition, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { CAPTIONS, SCENES, TOTAL_SECONDS } from "./generated";
+import { SCENES, TOTAL_SECONDS } from "./generated";
 import content from "./content.json";
 import { ClosingScene, MethodsScene, RangeScene, ScenariosScene, SnapshotScene, TitleScene, VerdictScene } from "./scenes";
 import { C, FONT, a } from "./theme";
@@ -113,13 +112,6 @@ export const DailyVideo: React.FC = () => {
             <Sequence key={SCENE_NAMES[i]} name={SCENE_NAMES[i]} from={Math.round(scene.start * fps)} durationInFrames={Math.round(scene.duration * fps)}>
               <SceneShell seconds={scene.duration}>
                 <Scene />
-                <PoppingWordCaptions
-                  name={`${SCENE_NAMES[i]} captions`}
-                  captions={CAPTIONS[i]}
-                  combineTokensWithinMilliseconds={800}
-                  width={920}
-                  style={{ position: "absolute", top: 1470, height: 330, translate: "80px 0px" }}
-                />
               </SceneShell>
             </Sequence>
           );
