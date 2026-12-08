@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "vibrant",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "JSWSTEEL",
+ "company": "JSW Steel",
+ "date": "2026-12-08",
+ "numbers": {
+  "price": 1349.699951171875,
+  "fair_value": 1083.2576882605865,
+  "margin_price": 697.4512962108545,
+  "upside_pct": -19.74085148924769,
+  "confidence": 67,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "आज का शेयर • फेयर वैल्यू विश्लेषण",
+   "name1": "JSW",
+   "name2": "Steel",
+   "size": 150,
+   "sub": "NSE: JSWSTEEL • Metals & Mining",
+   "date": "8 दिसंबर 2026 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹1,350"
+    ],
+    [
+     "मार्केट कैप",
+     "₹3.30 लाख Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "21.0×"
+    ],
+    [
+     "ROE",
+     "10%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹9,018 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹816",
+     "weight": 0.4,
+     "why": "वज़न 40% • भविष्य के कैश फ्लो, WACC 11.0%"
+    },
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹1,691",
+     "weight": 0.35,
+     "why": "वज़न 35% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹516",
+     "weight": 0.25,
+     "why": "वज़न 25% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹867",
+     "h": 0.632
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹1,047",
+     "h": 0.764
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹1,371",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 1083.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव फेयर वैल्यू से ऊपर है ⚠️"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹1,350",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹1,083",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "-20%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (36%)",
+     "₹697",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "67/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 1349.699951171875,
+   "p10": 519.2304350596016,
+   "p50": 985.4152835218035,
+   "p90": 1937.2037255926025,
+   "labels": [
+    "₹519",
+    "₹985",
+    "₹1,937"
+   ],
+   "priceLabel": "भाव ₹1,350",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "27%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव 19.0% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+    "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।"
+   ],
+   "bold": "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।",
+   "cta1": "अपने शेयर की फेयर वैल्यू की विस्तृत PDF रिपोर्ट चाहिए?",
+   "cta2": "मुझे मैसेज करें 📩"
+  }
+ },
+ "narration": [
+  "नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर, JSW Steel।",
+  "भाव 1350 रुपये, मार्केट कैप 3.30 लाख करोड़ रुपये, P/E 21, ROE 10 प्रतिशत।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और डीसीएफ को सबसे ज़्यादा, 40 प्रतिशत वज़न देता है।",
+  "मंदी में वैल्यू 867, तेजी में 1371, और वेटेड फेयर वैल्यू 1083 रुपये।",
+  "यानी भाव फेयर वैल्यू से 25 प्रतिशत ऊपर है। सेफ्टी बफर भाव 697 रुपये है।",
+  "2000 सिमुलेशन में से 27 प्रतिशत में वैल्यू भाव से ऊपर। भाव 19.0 प्रतिशत सालाना ग्रोथ मान रहा है।",
+  "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।"
+ ],
+ "youtube": {
+  "title": "JSW Steel की फेयर वैल्यू कितनी? | Stocks FairScope #shorts",
+  "description": "शेयर की सही कीमत जानें! 📊\nआज का शेयर: JSW Steel (NSE: JSWSTEEL)\n8 दिसंबर 2026 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹1,350\n• फेयर वैल्यू (अनुमान): ₹1,083\n• सेफ्टी बफर भाव: ₹697\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं। फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है। निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।\n\n#JSWSTEEL #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "JSWSTEEL",
+   "JSW Steel"
+  ]
+ }
+}
