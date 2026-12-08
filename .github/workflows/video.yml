@@ -100,6 +100,10 @@ jobs:
 
       - name: Render videos, save drafts, open review issues
         if: env.ACTION == 'new' || env.ACTION == 'edit'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           (cd video && npm ci --no-audit --no-fund)
           git config user.name "fairscope-bot" && git config user.email "actions@users.noreply.github.com"
@@ -119,7 +123,11 @@ jobs:
             python pipeline/gh.py body "$D" "$URL" > /tmp/body.md
             if [ -z "$ISSUE" ]; then
               T=$(python -c "import json,sys;sys.path.insert(0,'pipeline');from gh import LANG_NAMES;c=json.load(open('$C',encoding='utf-8'));print(LANG_NAMES['long' if c.get('format')=='long' else c['lang']],'—',c['company'],'('+c['symbol']+')')")
-              gh issue create --title "🎬 Review: ${MARKET^^} $T — $D" --body-file /tmp/body.md --label video --label "$MARKET" --label waiting
+              NEW=$(gh issue create --title "🎬 Review: ${MARKET^^} $T — $D" --body-file /tmp/body.md --label video --label "$MARKET" --label waiting | grep -o '[0-9]*$')
+              # auto_approve (config.json): upload straight away, as if the owner had replied `ok`
+              if python -c "import json,sys;sys.exit(not json.load(open('config.json')).get('auto_approve'))"; then
+                bash pipeline/approve.sh "$D" "$NEW" "out/$FILE" || gh issue comment "$NEW" --body "❌ Automatic upload failed; reply \`ok\` to try again."
+              fi
             else
               gh issue edit "$ISSUE" --body-file /tmp/body.md
               { echo "✅ New version ready: **[download]($URL)**"; [ -f /tmp/changes.txt ] && cat /tmp/changes.txt; echo; echo "Reply \`ok\` to schedule it, or ask for more changes."; } > /tmp/reply.md
@@ -139,15 +147,7 @@ jobs:
           if gh issue view "$ISSUE" --json labels -q '.labels[].name' | grep -qx scheduled; then echo "already uploaded"; exit 0; fi
           pip install -q -r pipeline/requirements.txt
           mkdir -p out && gh release download "draft-$DID" -p "*.mp4" -D out --clobber
-          YT=$(python pipeline/youtube_upload.py out/*.mp4 "drafts/$DID/content.json" 2> >(tee /tmp/when.txt >&2))  # errors stay visible in the log
-          SYM=$(python -c "import json;print(json.load(open('drafts/$DID/content.json',encoding='utf-8'))['symbol'])")
-          echo "$(date +%F),$SYM,$MARKET,$YT" >> pipeline/history.csv
-          git config user.name "fairscope-bot" && git config user.email "actions@users.noreply.github.com"
-          git add pipeline/history.csv && git commit -qm "Scheduled $DID on YouTube"
-          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && break || sleep $((i*5)); done
-          gh issue comment "$ISSUE" --body "📺 Uploaded to YouTube: $YT — $(cat /tmp/when.txt)"
-          gh issue edit "$ISSUE" --remove-label waiting --add-label scheduled
-          gh issue close "$ISSUE"
+          bash pipeline/approve.sh "$DID" "$ISSUE" out/*.mp4
 
       - name: Report failure on the issue
         if: failure() && env.ISSUE != ''

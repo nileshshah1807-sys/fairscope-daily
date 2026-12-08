@@ -3,5 +3,6 @@
              "theme": "vibrant", "list": "pipeline/stocks_india.csv", "exchange": "NSE" },
   "us": { "langs": ["en", "long"], "voices": { "en": "en-IN-NeerjaNeural" }, "theme": "liberty", "list": "pipeline/stocks_us.csv", "exchange": "US" },
   "publish_time_ist": "11:00",
-  "min_confidence": 55
+  "min_confidence": 55,
+  "auto_approve": true
 }
