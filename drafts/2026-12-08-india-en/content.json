@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "JSWSTEEL",
+ "company": "JSW Steel",
+ "date": "2026-12-08",
+ "numbers": {
+  "price": 1349.699951171875,
+  "fair_value": 1083.2576882605865,
+  "margin_price": 697.4512962108545,
+  "upside_pct": -19.74085148924769,
+  "confidence": 67,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "JSW",
+   "name2": "Steel",
+   "size": 150,
+   "sub": "NSE: JSWSTEEL • Metals & Mining",
+   "date": "Data as of 8 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹1,350"
+    ],
+    [
+     "Market cap",
+     "₹3.30 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "21.0×"
+    ],
+    [
+     "ROE",
+     "10%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹9,018 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹816",
+     "weight": 0.4,
+     "why": "Weight 40% • future cash flows, WACC 11.0%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹1,691",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹516",
+     "weight": 0.25,
+     "why": "Weight 25% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹867",
+     "h": 0.632
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹1,047",
+     "h": 0.764
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹1,371",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 1083.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹1,350",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹1,083",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-20%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (36%)",
+     "₹697",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "67/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 1349.699951171875,
+   "p10": 519.2304350596016,
+   "p50": 985.4152835218035,
+   "p90": 1937.2037255926025,
+   "labels": [
+    "₹519",
+    "₹985",
+    "₹1,937"
+   ],
+   "priceLabel": "Price ₹1,350",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "27%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 19.0% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is JSW Steel.",
+  "Price 1350 rupees, market cap 3.30 lakh crore rupees, P E ratio 21, R O E 10 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 40 percent.",
+  "Bear case value 867, bull case 1371, and the weighted fair value is 1083 rupees.",
+  "So the price is 25 percent above fair value. The safety-buffer price is 697 rupees.",
+  "Out of 2000 simulations, 27 percent put the value above the price. Today's price implies 19.0 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "JSW Steel: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: JSW Steel (NSE: JSWSTEEL)\nData as of 8 December 2026\n\n• Price: ₹1,350\n• Fair value (estimate): ₹1,083\n• Safety-buffer price: ₹697\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\n#JSWSTEEL #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "JSWSTEEL",
+   "JSW Steel"
+  ]
+ }
+}
