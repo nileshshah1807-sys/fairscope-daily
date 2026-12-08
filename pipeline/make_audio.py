@@ -64,7 +64,7 @@ tight = [math.ceil(max(6.0 if i == last else 3.5, b + c[3] + (.8 if i == last el
 lengths = roomy if TARGET is None or sum(roomy) <= TARGET else tight
 if TARGET is not None and sum(lengths) > TARGET:
     print(f"warning: narration needs {sum(lengths)} s, more than {TARGET} s", file=sys.stderr)
-else:
+elif TARGET is not None:  # long videos (None) keep their natural length
     spare = int((TARGET - sum(lengths)) * 2)  # half-second steps
     for j in range(spare):
         lengths[j % len(lengths)] += .5
