@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "PIIND",
+ "company": "PI Industries",
+ "date": "2026-12-08",
+ "numbers": {
+  "price": 1623.0,
+  "fair_value": 1403.3758315841585,
+  "margin_price": 928.8077264504742,
+  "upside_pct": -13.531988195677236,
+  "confidence": 68,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "PI",
+   "name2": "Industries",
+   "size": 124,
+   "sub": "NSE: PIIND • Chemicals",
+   "date": "Data as of 8 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹1,623"
+    ],
+    [
+     "Market cap",
+     "₹24,624 Cr"
+    ],
+    [
+     "P/E ratio",
+     "31.0×"
+    ],
+    [
+     "ROE",
+     "11%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹844 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹1,166",
+     "weight": 0.4,
+     "why": "Weight 40% • future cash flows, WACC 12.0%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹1,947",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹886",
+     "weight": 0.25,
+     "why": "Weight 25% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹1,199",
+     "h": 0.715
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹1,370",
+     "h": 0.817
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹1,676",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 1403.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹1,623",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹1,403",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-14%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (34%)",
+     "₹929",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "68/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 1623.0,
+   "p10": 1104.1840654427842,
+   "p50": 1374.697643995973,
+   "p90": 1816.1768169534987,
+   "labels": [
+    "₹1,104",
+    "₹1,375",
+    "₹1,816"
+   ],
+   "priceLabel": "Price ₹1,623",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "22%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 13.8% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is PI Industries.",
+  "Price 1623 rupees, market cap 24624 crore rupees, P E ratio 31, R O E 11 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 40 percent.",
+  "Bear case value 1199, bull case 1676, and the weighted fair value is 1403 rupees.",
+  "So the price is 16 percent above fair value. The safety-buffer price is 929 rupees.",
+  "Out of 2000 simulations, 22 percent put the value above the price. Today's price implies 13.8 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "PI Industries: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: PI Industries (NSE: PIIND)\nData as of 8 December 2026\n\n• Price: ₹1,623\n• Fair value (estimate): ₹1,403\n• Safety-buffer price: ₹929\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\n#PIIND #PIIndustries #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "PIIND",
+   "PI Industries"
+  ]
+ }
+}
