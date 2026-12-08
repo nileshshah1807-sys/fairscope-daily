@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "vibrant",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "PIIND",
+ "company": "PI Industries",
+ "date": "2026-12-08",
+ "numbers": {
+  "price": 1623.0,
+  "fair_value": 1403.3758315841585,
+  "margin_price": 928.8077264504742,
+  "upside_pct": -13.531988195677236,
+  "confidence": 68,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "आज का शेयर • फेयर वैल्यू विश्लेषण",
+   "name1": "PI",
+   "name2": "Industries",
+   "size": 124,
+   "sub": "NSE: PIIND • Chemicals",
+   "date": "8 दिसंबर 2026 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹1,623"
+    ],
+    [
+     "मार्केट कैप",
+     "₹24,624 Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "31.0×"
+    ],
+    [
+     "ROE",
+     "11%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹844 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹1,166",
+     "weight": 0.4,
+     "why": "वज़न 40% • भविष्य के कैश फ्लो, WACC 12.0%"
+    },
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹1,947",
+     "weight": 0.35,
+     "why": "वज़न 35% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹886",
+     "weight": 0.25,
+     "why": "वज़न 25% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹1,199",
+     "h": 0.715
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹1,370",
+     "h": 0.817
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹1,676",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 1403.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव फेयर वैल्यू से ऊपर है ⚠️"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹1,623",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹1,403",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "-14%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (34%)",
+     "₹929",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "68/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 1623.0,
+   "p10": 1104.1840654427842,
+   "p50": 1374.697643995973,
+   "p90": 1816.1768169534987,
+   "labels": [
+    "₹1,104",
+    "₹1,375",
+    "₹1,816"
+   ],
+   "priceLabel": "भाव ₹1,623",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "22%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव 13.8% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+    "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।"
+   ],
+   "bold": "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।",
+   "cta1": "अपने शेयर की फेयर वैल्यू की विस्तृत PDF रिपोर्ट चाहिए?",
+   "cta2": "मुझे मैसेज करें 📩"
+  }
+ },
+ "narration": [
+  "नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर, PI Industries।",
+  "भाव 1623 रुपये, मार्केट कैप 24624 करोड़ रुपये, P/E 31, ROE 11 प्रतिशत।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और डीसीएफ को सबसे ज़्यादा, 40 प्रतिशत वज़न देता है।",
+  "मंदी में वैल्यू 1199, तेजी में 1676, और वेटेड फेयर वैल्यू 1403 रुपये।",
+  "यानी भाव फेयर वैल्यू से 16 प्रतिशत ऊपर है। सेफ्टी बफर भाव 929 रुपये है।",
+  "2000 सिमुलेशन में से 22 प्रतिशत में वैल्यू भाव से ऊपर। भाव 13.8 प्रतिशत सालाना ग्रोथ मान रहा है।",
+  "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।"
+ ],
+ "youtube": {
+  "title": "PI Industries की फेयर वैल्यू कितनी? | Stocks FairScope #shorts",
+  "description": "शेयर की सही कीमत जानें! 📊\nआज का शेयर: PI Industries (NSE: PIIND)\n8 दिसंबर 2026 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹1,623\n• फेयर वैल्यू (अनुमान): ₹1,403\n• सेफ्टी बफर भाव: ₹929\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं। फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है। निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।\n\n#PIIND #PIIndustries #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "PIIND",
+   "PI Industries"
+  ]
+ }
+}
