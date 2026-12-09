@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "gu",
+ "theme": "vibrant",
+ "voice": "gu-IN-DhwaniNeural",
+ "digits": "gu",
+ "locale": "en-IN",
+ "symbol": "MAZDOCK",
+ "company": "Mazagon Dock Shipbuilders",
+ "date": "2026-12-09",
+ "numbers": {
+  "price": 2010.300048828125,
+  "fair_value": 1036.949851469783,
+  "margin_price": 697.149361680454,
+  "upside_pct": -48.41815518662214,
+  "confidence": 61,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "આજનો શેર • ફેર વેલ્યુ વિશ્લેષણ",
+   "name1": "Mazagon Dock",
+   "name2": "Shipbuilders",
+   "size": 100,
+   "sub": "NSE: MAZDOCK • Capital Goods",
+   "date": "9 ડિસેમ્બર 2026ના ડેટા મુજબ"
+  },
+  "snapshot": {
+   "heading": [
+    "કંપનીની ",
+    "ઝલક"
+   ],
+   "stats": [
+    [
+     "બજાર ભાવ",
+     "₹2,010"
+    ],
+    [
+     "માર્કેટ કેપ",
+     "₹79,758 Cr"
+    ],
+    [
+     "P/E રેશિયો",
+     "32.6×"
+    ],
+    [
+     "ROE",
+     "29%"
+    ]
+   ],
+   "note": "💰 સરેરાશ ફ્રી કેશ ફ્લો આશરે ₹1,234 Cr / વર્ષ",
+   "chips": []
+  },
+  "methods": {
+   "pill": "મૂલ્યાંકન",
+   "heading": [
+    "3 પદ્ધતિઓ",
+    " + વજન"
+   ],
+   "items": [
+    {
+     "name": "DCF (કેશ ફ્લો)",
+     "value": "₹722",
+     "weight": 0.5,
+     "why": "વજન 50% • ભવિષ્યના કેશ ફ્લો, WACC 18.2%"
+    },
+    {
+     "name": "પીઅર મલ્ટિપલ",
+     "value": "₹1,893",
+     "weight": 0.3,
+     "why": "વજન 30% • સમાન કંપનીઓ સાથે સરખામણી"
+    },
+    {
+     "name": "અર્નિંગ પાવર",
+     "value": "₹511",
+     "weight": 0.2,
+     "why": "વજન 20% • ગ્રોથ વગરની વેલ્યુ"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "ત્રણ ",
+    "દૃશ્યો"
+   ],
+   "cases": [
+    {
+     "name": "🐻 મંદી",
+     "value": "₹964",
+     "h": 0.86
+    },
+    {
+     "name": "⚖️ સામાન્ય",
+     "value": "₹1,031",
+     "h": 0.92
+    },
+    {
+     "name": "🐂 તેજી",
+     "value": "₹1,121",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "વેઇટેડ ફેર વેલ્યુ",
+   "fv": 1037.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "પરિણામ",
+   "box": [
+    "ભાવ ફેર વેલ્યુથી ઉપર છે ⚠️"
+   ],
+   "rows": [
+    [
+     "બજાર ભાવ",
+     "₹2,010",
+     "orange"
+    ],
+    [
+     "ફેર વેલ્યુ",
+     "₹1,037",
+     "teal"
+    ],
+    [
+     "અપસાઇડ",
+     "-48%",
+     "num2"
+    ],
+    [
+     "સેફ્ટી બફર ભાવ (33%)",
+     "₹697",
+     "coral"
+    ],
+    [
+     "કોન્ફિડન્સ",
+     "61/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " સિમ્યુલેશન"
+   ],
+   "price": 2010.300048828125,
+   "p10": 679.5742332125301,
+   "p50": 995.0892840109584,
+   "p90": 1614.3640485585352,
+   "labels": [
+    "₹680",
+    "₹995",
+    "₹1,614"
+   ],
+   "priceLabel": "ભાવ ₹2,010",
+   "axis": "નીચું 10% • મધ્યમ • ઊંચું 10%",
+   "prob": "4%",
+   "note": [
+    " સિમ્યુલેશનમાં વેલ્યુ ભાવથી ઉપર",
+    "ભાવ 46.4% વાર્ષિક ગ્રોથ માની રહ્યો છે"
+   ]
+  },
+  "closing": {
+   "title": "ડિસ્ક્લેમર",
+   "lines": [
+    "ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી.",
+    "ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે."
+   ],
+   "bold": "રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.",
+   "cta1": "તમારા શેરની ફેર વેલ્યુનો વિગતવાર PDF રિપોર્ટ જોઈએ છે?",
+   "cta2": "મને મેસેજ કરો 📩"
+  }
+ },
+ "narration": [
+  "નમસ્તે! સ્ટોક્સ ફેરસ્કોપમાં આજનો શેર, Mazagon Dock Shipbuilders.",
+  "ભાવ 2010 રૂપિયા, માર્કેટ કેપ 79758 કરોડ રૂપિયા, P/E 33, ROE 29 ટકા.",
+  "ફેરસ્કોપ 3 પદ્ધતિથી વેલ્યુ કાઢે છે, અને ડીસીએફને સૌથી વધુ, 50 ટકા વજન આપે છે.",
+  "મંદીમાં વેલ્યુ 964, તેજીમાં 1121, અને વેઇટેડ ફેર વેલ્યુ 1037 રૂપિયા.",
+  "એટલે ભાવ ફેર વેલ્યુથી 94 ટકા ઉપર છે. સેફ્ટી બફર ભાવ 697 રૂપિયા છે.",
+  "2000 સિમ્યુલેશનમાંથી 4 ટકામાં વેલ્યુ ભાવથી ઉપર. ભાવ 46.4 ટકા વાર્ષિક ગ્રોથ માની રહ્યો છે.",
+  "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. વિગતવાર પીડીએફ રિપોર્ટ માટે, મને મેસેજ કરો."
+ ],
+ "youtube": {
+  "title": "Mazagon Dock Shipbuilders ની ફેર વેલ્યુ કેટલી? | Stocks FairScope #shorts",
+  "description": "શેરની સાચી કિંમત જાણો! 📊\nઆજનો શેર: Mazagon Dock Shipbuilders (NSE: MAZDOCK)\n9 ડિસેમ્બર 2026ના ડેટા મુજબ\n\n• બજાર ભાવ: ₹2,010\n• ફેર વેલ્યુ (અંદાજ): ₹1,037\n• સેફ્ટી બફર ભાવ: ₹697\n\nતમારા શેરનો વિગતવાર PDF રિપોર્ટ જોઈએ છે? મને મેસેજ કરો 📩\n\n⚠️ ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી. ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે. રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.\n\n#MAZDOCK #MazagonDockShipbuilders #StockMarket #FairValue #ShareMarketGujarati #Investing #NSE #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "MAZDOCK",
+   "Mazagon Dock Shipbuilders"
+  ]
+ }
+}
