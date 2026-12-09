@@ -280,7 +280,7 @@ export const LongVideo: React.FC = () => {
       <Background />
       {SCENES.map((scene, i) => (
         <Sequence key={`bg${i}`} from={Math.round(scene.start * fps)} durationInFrames={Math.round(scene.duration * fps) + 12}>
-          <Photo src={`bg/${content.market}/scene${(i % 7) + 1}.jpg`} frames={Math.round(scene.duration * fps) + 12} />
+          <Photo src={content.photos?.[i % 7]?.file ?? `bg/${content.market}/scene${(i % 7) + 1}.jpg`} frames={Math.round(scene.duration * fps) + 12} />
         </Sequence>
       ))}
       <div style={{ position: "absolute", top: 50, left: 0, right: 0, fontWeight: 700, letterSpacing: 6, fontSize: 28, color: C.dim }}>

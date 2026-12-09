@@ -5,6 +5,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PY="${PYTHON:-python}"
 cp "$1" "$ROOT/video/src/content.json"
+"$PY" "$ROOT/pipeline/company_photos.py" fetch "$ROOT/video/src/content.json" || true  # no photos: market photos
 COMP=Daily; grep -q '"format": "long"' "$1" && COMP=Long  # 16:9 long video
 "$PY" "$ROOT/pipeline/make_audio.py"
 RAW="$ROOT/video/out/raw.mp4"

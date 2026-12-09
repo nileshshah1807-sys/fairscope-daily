@@ -4,3 +4,4 @@ photo_candidates/
 __pycache__/
 pipeline/music.wav
 video/public/audio.wav
+video/public/company/

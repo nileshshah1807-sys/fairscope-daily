@@ -10,7 +10,7 @@ import sys
 
 import yfinance as yf
 
-from build_content import CFG, ROOT, Fmt, build, indian, value
+from build_content import CFG, ROOT, Fmt, build, indian, value, yt_title
 
 
 def amount(f: Fmt, x: float | None) -> tuple[str, str]:
@@ -147,8 +147,7 @@ def build_long(market: str, row: dict, r) -> dict:
     c["slides"] = slides
     c["narration"] = narration
     c["target_seconds"] = None  # natural length
-    c["youtube"]["title"] = f"{name} ({ticker}) fair value: business, financials & valuation explained | Stocks FairScope"[:100]
-    c["youtube"]["description"] = c["youtube"]["description"].replace(" #shorts", "")
+    c["youtube"]["title"] = yt_title(f"{name} fair value: business, financials & valuation explained", f"#{re.sub('[^0-9A-Za-z]', '', ticker)} #FairValue #StockMarket")
     return c
 
 

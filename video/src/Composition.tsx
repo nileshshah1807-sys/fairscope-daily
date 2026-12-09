@@ -100,7 +100,7 @@ export const DailyVideo: React.FC = () => {
         {SCENES.map((scene, i) => (
           // runs 12 frames into the next scene so the next photo cross-fades over it
           <Sequence key={`bg${i}`} name={`${SCENE_NAMES[i]} photo`} from={Math.round(scene.start * fps)} durationInFrames={Math.round(scene.duration * fps) + 12}>
-            <ScenePhoto src={`bg/${content.market}/scene${i + 1}.jpg`} frames={Math.round(scene.duration * fps) + 12} />
+            <ScenePhoto src={(content as { photos?: { file: string }[] }).photos?.[i]?.file ?? `bg/${content.market}/scene${i + 1}.jpg`} frames={Math.round(scene.duration * fps) + 12} />
           </Sequence>
         ))}
         <div style={{ position: "absolute", top: 72, left: 0, right: 0, textAlign: "center", fontWeight: 700, letterSpacing: 6, fontSize: 28, color: C.dim, textShadow: `0 2px 12px ${a(C.bgBottom, 0.7)}` }}>

@@ -260,13 +260,13 @@ def build(market: str, row: dict, r, lang: str) -> dict:
         fcf_note = t(f"💰 સરેરાશ ફ્રી કેશ ફ્લો આશરે {fcf_txt} / વર્ષ", f"💰 Normalised free cash flow ≈ {fcf_txt} / year", f"💰 औसत फ्री कैश फ्लो लगभग {fcf_txt} / वर्ष")
 
     exch = cfg["exchange"]
-    title = t(f"{name} ની ફેર વેલ્યુ કેટલી? | Stocks FairScope #shorts", f"{name}: what is its fair value? | Stocks FairScope #shorts",
-              f"{name} की फेयर वैल्यू कितनी? | Stocks FairScope #shorts")[:100]
     credits = (ROOT / "video" / "public" / "bg" / market / "CREDITS.txt").read_text(encoding="utf-8").strip()
     tag = "#" + ticker.replace(".", "").replace("-", "").replace("&", "")
     name_tag = "#" + re.sub(r"[^0-9A-Za-z]", "", name)  # #CocaCola: people search the name more than the ticker
     if name_tag.lower() != tag.lower() and len(name_tag) > 1:
         tag += " " + name_tag
+    title = yt_title(t(f"{name} ની ફેર વેલ્યુ કેટલી? | Stocks FairScope", f"{name}: what is its fair value? | Stocks FairScope",
+                       f"{name} की फेयर वैल्यू कितनी? | Stocks FairScope"), f"{tag.split()[0]} #FairValue #shorts")
     # disclaimer: card lines + bold last line, and the description's ⚠️ line (SEBI only means something in India)
     gu_disc = ["ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી.",
                "ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે.",
@@ -295,7 +295,8 @@ def build(market: str, row: dict, r, lang: str) -> dict:
                 "Want a detailed PDF fair-value report on your stock? Message me 📩\n\n"
                 "⚠️ " + " ".join(en_disc) + "\n\n"
                 f"{tag} #StockMarket #FairValue {'#IndianStocks #NSE' if f.india else '#USStocks'} #Investing #StocksFairScope")
-    desc += "\n\n" + credits
+    body, hashtags = desc.rsplit("\n\n", 1)
+    desc = hashtags + "\n\n" + body + "\n\n" + credits  # hashtags on top, where viewers see them
 
     return {
         "market": market, "lang": lang, "theme": cfg["theme"], "voice": cfg["voices"][lang],
@@ -338,18 +339,41 @@ def build(market: str, row: dict, r, lang: str) -> dict:
     }
 
 
+def yt_title(base, hashtags):
+    """YouTube title within 100 characters, with the hashtags always kept at the end."""
+    room = 100 - len(hashtags) - 1
+    if len(base) > room:
+        base = base[:room].rsplit(" ", 1)[0].rstrip(" |:,&")
+    return f"{base} {hashtags}"
+
+
+def add_photos(content, photos):
+    """Company photos go behind the first scenes; their credits join the market photo credits."""
+    content["photos"] = photos
+    if photos:
+        head = "Photo credits (Wikimedia Commons):\n"
+        yt = content["youtube"]
+        yt["description"] = yt["description"].replace(head, head + "".join(p["credit"] + "\n" for p in photos), 1)
+
+
 if __name__ == "__main__":
     assert indian(1234567) == "12,34,567" and indian(999) == "999" and short_name("Apple Inc.") == "Apple" and short_name("The Sherwin-Williams Company") == "Sherwin-Williams"
+    assert yt_title("A " * 60, "#X #shorts").endswith(" #X #shorts") and len(yt_title("A " * 60, "#X #shorts")) <= 100
     market = sys.argv[1]
     draft_id = os.environ.get("ID", "local")
     langs = [x for x in os.environ.get("LANGS", "").split(",") if x] or CFG[market]["langs"]
     row, result = value(market, sys.argv[2] if len(sys.argv) > 2 else None)
+    photos = None
     for lang in langs:
         if lang == "long":  # 3-5 min English video, see build_long.py
             from build_long import build_long
             content = build_long(market, row, result)
         else:
             content = build(market, row, result, lang)
+        if photos is None:  # looked up once per stock, shared by every language
+            from company_photos import find
+            photos = find(content["company"])
+        add_photos(content, photos)
         out = ROOT / "drafts" / f"{draft_id}-{lang}" / "content.json"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps(content, ensure_ascii=False, indent=1), encoding="utf-8")
