@@ -1,0 +1,195 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "MAZDOCK",
+ "company": "Mazagon Dock Shipbuilders",
+ "date": "2026-12-09",
+ "numbers": {
+  "price": 2010.300048828125,
+  "fair_value": 1036.949851469783,
+  "margin_price": 697.149361680454,
+  "upside_pct": -48.41815518662214,
+  "confidence": 61,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Mazagon Dock",
+   "name2": "Shipbuilders",
+   "size": 100,
+   "sub": "NSE: MAZDOCK • Capital Goods",
+   "date": "Data as of 9 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹2,010"
+    ],
+    [
+     "Market cap",
+     "₹79,758 Cr"
+    ],
+    [
+     "P/E ratio",
+     "32.6×"
+    ],
+    [
+     "ROE",
+     "29%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹1,234 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹722",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 18.2%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹1,893",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹511",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹964",
+     "h": 0.86
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹1,031",
+     "h": 0.92
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹1,121",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 1037.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹2,010",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹1,037",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-48%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (33%)",
+     "₹697",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "61/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 2010.300048828125,
+   "p10": 679.5742332125301,
+   "p50": 995.0892840109584,
+   "p90": 1614.3640485585352,
+   "labels": [
+    "₹680",
+    "₹995",
+    "₹1,614"
+   ],
+   "priceLabel": "Price ₹2,010",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "4%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 46.4% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Mazagon Dock Shipbuilders.",
+  "Price 2010 rupees, market cap 79758 crore rupees, P E ratio 33, R O E 29 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 50 percent.",
+  "Bear case value 964, bull case 1121, and the weighted fair value is 1037 rupees.",
+  "So the price is 94 percent above fair value. The safety-buffer price is 697 rupees.",
+  "Out of 2000 simulations, 4 percent put the value above the price. Today's price implies 46.4 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Mazagon Dock Shipbuilders: what is its fair value? | Stocks FairScope #shorts",
+  "description": "What is a stock really worth? 📊\nToday's stock: Mazagon Dock Shipbuilders (NSE: MAZDOCK)\nData as of 9 December 2026\n\n• Price: ₹2,010\n• Fair value (estimate): ₹1,037\n• Safety-buffer price: ₹697\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\n#MAZDOCK #MazagonDockShipbuilders #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "MAZDOCK",
+   "Mazagon Dock Shipbuilders"
+  ]
+ }
+}
