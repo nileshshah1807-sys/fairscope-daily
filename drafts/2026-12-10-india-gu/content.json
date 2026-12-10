@@ -1,0 +1,197 @@
+{
+ "market": "india",
+ "lang": "gu",
+ "theme": "vibrant",
+ "voice": "gu-IN-DhwaniNeural",
+ "digits": "gu",
+ "locale": "en-IN",
+ "symbol": "HINDZINC",
+ "company": "Hindustan Zinc",
+ "date": "2026-12-10",
+ "numbers": {
+  "price": 541.4500122070312,
+  "fair_value": 566.2088702483211,
+  "margin_price": 372.1819181158827,
+  "upside_pct": 4.572695074909872,
+  "confidence": 73,
+  "case": "below_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "આજનો શેર • ફેર વેલ્યુ વિશ્લેષણ",
+   "name1": "Hindustan",
+   "name2": "Zinc",
+   "size": 124,
+   "sub": "NSE: HINDZINC • Metals & Mining",
+   "date": "10 ડિસેમ્બર 2026ના ડેટા મુજબ"
+  },
+  "snapshot": {
+   "heading": [
+    "કંપનીની ",
+    "ઝલક"
+   ],
+   "stats": [
+    [
+     "બજાર ભાવ",
+     "₹541"
+    ],
+    [
+     "માર્કેટ કેપ",
+     "₹2.29 લાખ Cr"
+    ],
+    [
+     "P/E રેશિયો",
+     "11.0×"
+    ],
+    [
+     "ROE",
+     "77%"
+    ]
+   ],
+   "note": "💰 સરેરાશ ફ્રી કેશ ફ્લો આશરે ₹12,637 Cr / વર્ષ",
+   "chips": []
+  },
+  "methods": {
+   "pill": "મૂલ્યાંકન",
+   "heading": [
+    "3 પદ્ધતિઓ",
+    " + વજન"
+   ],
+   "items": [
+    {
+     "name": "DCF (કેશ ફ્લો)",
+     "value": "₹477",
+     "weight": 0.4,
+     "why": "વજન 40% • ભવિષ્યના કેશ ફ્લો, WACC 11.8%"
+    },
+    {
+     "name": "પીઅર મલ્ટિપલ",
+     "value": "₹782",
+     "weight": 0.35,
+     "why": "વજન 35% • સમાન કંપનીઓ સાથે સરખામણી"
+    },
+    {
+     "name": "અર્નિંગ પાવર",
+     "value": "₹299",
+     "weight": 0.25,
+     "why": "વજન 25% • ગ્રોથ વગરની વેલ્યુ"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "ત્રણ ",
+    "દૃશ્યો"
+   ],
+   "cases": [
+    {
+     "name": "🐻 મંદી",
+     "value": "₹453",
+     "h": 0.617
+    },
+    {
+     "name": "⚖️ સામાન્ય",
+     "value": "₹539",
+     "h": 0.735
+    },
+    {
+     "name": "🐂 તેજી",
+     "value": "₹734",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "વેઇટેડ ફેર વેલ્યુ",
+   "fv": 566.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "પરિણામ",
+   "box": [
+    "ભાવ ફેર વેલ્યુથી નીચે ✓",
+    "પણ સેફ્ટી બફર ભાવ હજી નથી ⚠️"
+   ],
+   "rows": [
+    [
+     "બજાર ભાવ",
+     "₹541",
+     "orange"
+    ],
+    [
+     "ફેર વેલ્યુ",
+     "₹566",
+     "teal"
+    ],
+    [
+     "અપસાઇડ",
+     "+5%",
+     "num2"
+    ],
+    [
+     "સેફ્ટી બફર ભાવ (34%)",
+     "₹372",
+     "coral"
+    ],
+    [
+     "કોન્ફિડન્સ",
+     "73/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " સિમ્યુલેશન"
+   ],
+   "price": 541.4500122070312,
+   "p10": 405.2564361430645,
+   "p50": 541.3134053222353,
+   "p90": 820.368514037267,
+   "labels": [
+    "₹405",
+    "₹541",
+    "₹820"
+   ],
+   "priceLabel": "ભાવ ₹541",
+   "axis": "નીચું 10% • મધ્યમ • ઊંચું 10%",
+   "prob": "50%",
+   "note": [
+    " સિમ્યુલેશનમાં વેલ્યુ ભાવથી ઉપર",
+    "ભાવ 6.8% વાર્ષિક ગ્રોથ માની રહ્યો છે"
+   ]
+  },
+  "closing": {
+   "title": "ડિસ્ક્લેમર",
+   "lines": [
+    "ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી.",
+    "ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે."
+   ],
+   "bold": "રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.",
+   "cta1": "તમારા શેરની ફેર વેલ્યુનો વિગતવાર PDF રિપોર્ટ જોઈએ છે?",
+   "cta2": "મને મેસેજ કરો 📩"
+  }
+ },
+ "narration": [
+  "નમસ્તે! સ્ટોક્સ ફેરસ્કોપમાં આજનો શેર, Hindustan Zinc.",
+  "ભાવ 541 રૂપિયા, માર્કેટ કેપ 2.29 લાખ કરોડ રૂપિયા, P/E 11, ROE 77 ટકા.",
+  "ફેરસ્કોપ 3 પદ્ધતિથી વેલ્યુ કાઢે છે, અને ડીસીએફને સૌથી વધુ, 40 ટકા વજન આપે છે.",
+  "મંદીમાં વેલ્યુ 453, તેજીમાં 734, અને વેઇટેડ ફેર વેલ્યુ 566 રૂપિયા.",
+  "એટલે ફેર વેલ્યુ ભાવથી 5 ટકા ઉપર. પણ સેફ્ટી બફર ભાવ, 372 રૂપિયા, હજી નથી આવ્યો.",
+  "2000 સિમ્યુલેશનમાંથી 50 ટકામાં વેલ્યુ ભાવથી ઉપર. ભાવ 6.8 ટકા વાર્ષિક ગ્રોથ માની રહ્યો છે.",
+  "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. વિગતવાર પીડીએફ રિપોર્ટ માટે, મને મેસેજ કરો."
+ ],
+ "youtube": {
+  "title": "Hindustan Zinc ની ફેર વેલ્યુ કેટલી? | Stocks FairScope #HINDZINC #FairValue #shorts",
+  "description": "#HINDZINC #HindustanZinc #StockMarket #FairValue #ShareMarketGujarati #Investing #NSE #StocksFairScope\n\nશેરની સાચી કિંમત જાણો! 📊\nઆજનો શેર: Hindustan Zinc (NSE: HINDZINC)\n10 ડિસેમ્બર 2026ના ડેટા મુજબ\n\n• બજાર ભાવ: ₹541\n• ફેર વેલ્યુ (અંદાજ): ₹566\n• સેફ્ટી બફર ભાવ: ₹372\n\nતમારા શેરનો વિગતવાર PDF રિપોર્ટ જોઈએ છે? મને મેસેજ કરો 📩\n\n⚠️ ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી. ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે. રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "HINDZINC",
+   "Hindustan Zinc"
+  ]
+ },
+ "photos": []
+}
