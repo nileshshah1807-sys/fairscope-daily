@@ -1,0 +1,196 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "BSE",
+ "company": "BSE",
+ "date": "2026-12-10",
+ "numbers": {
+  "price": 4015.10009765625,
+  "fair_value": 1233.385639800022,
+  "margin_price": 852.7980709474438,
+  "upside_pct": -69.28132276154233,
+  "confidence": 67,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "BSE",
+   "name2": "",
+   "size": 150,
+   "sub": "NSE: BSE • Financial Services",
+   "date": "Data as of 10 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹4,015"
+    ],
+    [
+     "Market cap",
+     "₹1.64 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "53.1×"
+    ],
+    [
+     "ROE",
+     "46%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹1,505 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "Peer multiples",
+     "value": "₹1,921",
+     "weight": 0.5,
+     "why": "Weight 50% • compared with similar companies"
+    },
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹417",
+     "weight": 0.35,
+     "why": "Weight 35% • future cash flows, WACC 13.2%"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹780",
+     "weight": 0.15,
+     "why": "Weight 15% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹1,171",
+     "h": 0.889
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹1,223",
+     "h": 0.929
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹1,316",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 1233.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹4,015",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹1,233",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-69%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (31%)",
+     "₹853",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "67/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 4015.10009765625,
+   "p10": 1033.0528300910523,
+   "p50": 1237.8662806400039,
+   "p90": 1554.6477609121912,
+   "labels": [
+    "₹1,033",
+    "₹1,238",
+    "₹1,555"
+   ],
+   "priceLabel": "Price ₹4,015",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "0%",
+   "note": [
+    " of simulations put value above the price",
+    ""
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is BSE.",
+  "Price 4015 rupees, market cap 1.64 lakh crore rupees, P E ratio 53, R O E 46 percent.",
+  "FairScope uses 3 valuation methods, and gives peer comparison the most weight, 50 percent.",
+  "Bear case value 1171, bull case 1316, and the weighted fair value is 1233 rupees.",
+  "So the price is 226 percent above fair value. The safety-buffer price is 853 rupees.",
+  "Out of 2000 simulations, 0 percent put the value above the price.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "BSE: what is its fair value? | Stocks FairScope #BSE #FairValue #shorts",
+  "description": "#BSE #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: BSE (NSE: BSE)\nData as of 10 December 2026\n\n• Price: ₹4,015\n• Fair value (estimate): ₹1,233\n• Safety-buffer price: ₹853\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "BSE",
+   "BSE"
+  ]
+ },
+ "photos": []
+}
