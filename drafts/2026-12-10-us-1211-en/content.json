@@ -1,0 +1,232 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "PSX",
+ "company": "Phillips 66",
+ "date": "2026-12-10",
+ "numbers": {
+  "price": 249.6699981689453,
+  "fair_value": 169.11727579504745,
+  "margin_price": 115.2509206697768,
+  "upside_pct": -32.263677239821945,
+  "confidence": 77,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Phillips",
+   "name2": "66",
+   "size": 150,
+   "sub": "US: PSX • Energy",
+   "date": "Data as of 10 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$250"
+    ],
+    [
+     "Market cap",
+     "$97.4B"
+    ],
+    [
+     "P/E ratio",
+     "8.1×"
+    ],
+    [
+     "ROE",
+     "40%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $3.6B / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$116",
+     "weight": 0.4,
+     "why": "Weight 40% • future cash flows, WACC 8.8%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$209",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$176",
+     "weight": 0.25,
+     "why": "Weight 25% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$139",
+     "h": 0.663
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$164",
+     "h": 0.782
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$210",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 169.0,
+   "decimals": 0,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$250",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$169",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-32%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (32%)",
+     "$115",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "77/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 249.6699981689453,
+   "p10": 91.61005956755223,
+   "p50": 152.64519225282265,
+   "p90": 260.6065608869102,
+   "labels": [
+    "$91.61",
+    "$153",
+    "$261"
+   ],
+   "priceLabel": "Price $250",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "12%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 5.9% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a registered financial adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Phillips 66.",
+  "Price 250 dollars, market cap 97.4 billion dollars, P E ratio 8, R O E 40 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 40 percent.",
+  "Bear case value 139, bull case 210, and the weighted fair value is 169 dollars.",
+  "So the price is 48 percent above fair value. The safety-buffer price is 115 dollars.",
+  "Out of 2000 simulations, 12 percent put the value above the price. Today's price implies 5.9 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Phillips 66: what is its fair value? | Stocks FairScope #PSX #FairValue #shorts",
+  "description": "#PSX #Phillips66 #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: Phillips 66 (PSX)\nData as of 10 December 2026\n\n• Price: $250\n• Fair value (estimate): $169\n• Safety-buffer price: $115\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a registered financial adviser before investing.\n\nPhoto credits (Wikimedia Commons):\n1928 Phillips 66.jpg - Turkey1928 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:1928_Phillips_66.jpg\nPhillips 66 station, Bassett, Nebraska, USA.jpg - Bkell - Public domain - https://commons.wikimedia.org/wiki/File:Phillips_66_station,_Bassett,_Nebraska,_USA.jpg\nPhillips 66 gas station Bristow OK 2026-09-15 12-59-16.jpg - G. Edward Johnson - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Phillips_66_gas_station_Bristow_OK_2026-09-15_12-59-16.jpg\nFuel pump at KBTP.jpg - Designism - CC0 - https://commons.wikimedia.org/wiki/File:Fuel_pump_at_KBTP.jpg\nJet, Hunslet Road, Hunslet, Leeds (18th May 2024).jpg - Mtaylor848 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Jet,_Hunslet_Road,_Hunslet,_Leeds_(18th_May_2024).jpg\n1960 Phillips 66 Gas Station on Route 66 in Eureka, MO.jpg - EagleScout2017 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:1960_Phillips_66_Gas_Station_on_Route_66_in_Eureka,_MO.jpg\nPhillips 66 gas pump in Stanhope, NJ.jpg - Magpieturtle - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Phillips_66_gas_pump_in_Stanhope,_NJ.jpg\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "PSX",
+   "Phillips 66"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1928_Phillips_66.jpg/1920px-1928_Phillips_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "1928 Phillips 66.jpg - Turkey1928 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:1928_Phillips_66.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Phillips_66_station%2C_Bassett%2C_Nebraska%2C_USA.jpg/1920px-Phillips_66_station%2C_Bassett%2C_Nebraska%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Phillips 66 station, Bassett, Nebraska, USA.jpg - Bkell - Public domain - https://commons.wikimedia.org/wiki/File:Phillips_66_station,_Bassett,_Nebraska,_USA.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Phillips_66_gas_station_Bristow_OK_2026-09-15_12-59-16.jpg/1920px-Phillips_66_gas_station_Bristow_OK_2026-09-15_12-59-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Phillips 66 gas station Bristow OK 2026-09-15 12-59-16.jpg - G. Edward Johnson - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Phillips_66_gas_station_Bristow_OK_2026-09-15_12-59-16.jpg",
+   "file": "company/p3.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Fuel_pump_at_KBTP.jpg/1920px-Fuel_pump_at_KBTP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Fuel pump at KBTP.jpg - Designism - CC0 - https://commons.wikimedia.org/wiki/File:Fuel_pump_at_KBTP.jpg",
+   "file": "company/p4.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Jet%2C_Hunslet_Road%2C_Hunslet%2C_Leeds_%2818th_May_2024%29.jpg/1920px-Jet%2C_Hunslet_Road%2C_Hunslet%2C_Leeds_%2818th_May_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Jet, Hunslet Road, Hunslet, Leeds (18th May 2024).jpg - Mtaylor848 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Jet,_Hunslet_Road,_Hunslet,_Leeds_(18th_May_2024).jpg",
+   "file": "company/p5.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/1960_Phillips_66_Gas_Station_on_Route_66_in_Eureka%2C_MO.jpg/1920px-1960_Phillips_66_Gas_Station_on_Route_66_in_Eureka%2C_MO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "1960 Phillips 66 Gas Station on Route 66 in Eureka, MO.jpg - EagleScout2017 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:1960_Phillips_66_Gas_Station_on_Route_66_in_Eureka,_MO.jpg",
+   "file": "company/p6.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Phillips_66_gas_pump_in_Stanhope%2C_NJ.jpg/1920px-Phillips_66_gas_pump_in_Stanhope%2C_NJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Phillips 66 gas pump in Stanhope, NJ.jpg - Magpieturtle - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Phillips_66_gas_pump_in_Stanhope,_NJ.jpg",
+   "file": "company/p7.jpg"
+  }
+ ]
+}
