@@ -1,0 +1,197 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "HINDZINC",
+ "company": "Hindustan Zinc",
+ "date": "2026-12-10",
+ "numbers": {
+  "price": 541.4500122070312,
+  "fair_value": 566.2088702483211,
+  "margin_price": 372.1819181158827,
+  "upside_pct": 4.572695074909872,
+  "confidence": 73,
+  "case": "below_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Hindustan",
+   "name2": "Zinc",
+   "size": 124,
+   "sub": "NSE: HINDZINC • Metals & Mining",
+   "date": "Data as of 10 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹541"
+    ],
+    [
+     "Market cap",
+     "₹2.29 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "11.0×"
+    ],
+    [
+     "ROE",
+     "77%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹12,637 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹477",
+     "weight": 0.4,
+     "why": "Weight 40% • future cash flows, WACC 11.8%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹782",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹299",
+     "weight": 0.25,
+     "why": "Weight 25% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹453",
+     "h": 0.617
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹539",
+     "h": 0.735
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹734",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 566.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is below fair value ✓",
+    "but not yet at the safety-buffer price ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹541",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹566",
+     "teal"
+    ],
+    [
+     "Upside",
+     "+5%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (34%)",
+     "₹372",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "73/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 541.4500122070312,
+   "p10": 405.2564361430645,
+   "p50": 541.3134053222353,
+   "p90": 820.368514037267,
+   "labels": [
+    "₹405",
+    "₹541",
+    "₹820"
+   ],
+   "priceLabel": "Price ₹541",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "50%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 6.8% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Hindustan Zinc.",
+  "Price 541 rupees, market cap 2.29 lakh crore rupees, P E ratio 11, R O E 77 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 40 percent.",
+  "Bear case value 453, bull case 734, and the weighted fair value is 566 rupees.",
+  "So fair value is 5 percent above the price. But the safety-buffer price, 372 rupees, has not come yet.",
+  "Out of 2000 simulations, 50 percent put the value above the price. Today's price implies 6.8 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Hindustan Zinc: what is its fair value? | Stocks FairScope #HINDZINC #FairValue #shorts",
+  "description": "#HINDZINC #HindustanZinc #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: Hindustan Zinc (NSE: HINDZINC)\nData as of 10 December 2026\n\n• Price: ₹541\n• Fair value (estimate): ₹566\n• Safety-buffer price: ₹372\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "HINDZINC",
+   "Hindustan Zinc"
+  ]
+ },
+ "photos": []
+}
