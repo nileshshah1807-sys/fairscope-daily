@@ -1,0 +1,396 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "GPC",
+ "company": "Genuine Parts",
+ "date": "2026-12-10",
+ "numbers": {
+  "price": 126.62000274658203,
+  "fair_value": 105.36985630279837,
+  "margin_price": 66.29917674992426,
+  "upside_pct": -16.782614107435943,
+  "confidence": 57,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Genuine",
+   "name2": "Parts",
+   "size": 150,
+   "sub": "US: GPC • Consumer Discretionary",
+   "date": "Data as of 10 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$127"
+    ],
+    [
+     "Market cap",
+     "$17.5B"
+    ],
+    [
+     "P/E ratio",
+     "487.0×"
+    ],
+    [
+     "ROE",
+     "1%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $788M / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$73.78",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 8.6%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$169",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$55.15",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$71.04",
+     "h": 0.464
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$98.66",
+     "h": 0.644
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$153",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 105.0,
+   "decimals": 0,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$127",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$105",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-17%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (37%)",
+     "$66.30",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "57/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 126.62000274658203,
+   "p10": 44.740634124295916,
+   "p50": 88.85248363095113,
+   "p90": 177.8568784174577,
+   "labels": [
+    "$44.74",
+    "$88.85",
+    "$178"
+   ],
+   "priceLabel": "Price $127",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "26%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 11.0% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a registered financial adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello and welcome to Stocks FairScope. Today we take a detailed look at Genuine Parts, listed on the US as GPC. First, let's understand the business, and then we'll work out its fair value.",
+  "Genuine Parts Company distributes automotive and industrial replacement parts. The company operates in three segments: North America Automotive Parts Group, International Automotive Parts Group, and Industrial Parts Group. It distributes automotive replacement parts, accessories, tools, equipment, and related solutions for hybrid and electric vehicles, trucks, buses, motorcycles, farm equipment, and heavy-duty equipment.",
+  "Genuine Parts is in the Consumer Cyclical sector, in the Consumer Discretionary industry. It is headquartered in Atlanta, United States, and employs about 65,000 people. Its market capitalisation is about 17.5 billion dollars.",
+  "Over the last 4 years, revenue moved from 22.1 billion dollars to 24.3 billion dollars, a compound growth of about 3.2 percent a year. Net profit moved from 1.2 billion dollars to 66 million dollars.",
+  "The share trades at 127 dollars, between a 52 week low of 90.78 and a high of 152. The P E ratio is 487.0, and price to book is 3.8. Return on equity is 1 percent, with an operating margin of 6 percent and a net margin of 0 percent. Total debt is 6.8 billion dollars, against cash of 763 million dollars.",
+  "Now, the fair value. FairScope uses 3 valuation methods. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 8.6 percent. It gives 73.78 dollars, with a weight of 50 percent. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 169 dollars, with a weight of 30 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 55.15 dollars, with a weight of 20 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 71.04 dollars. The base case gives 98.66, and the bull case 153. Weighting all three, the fair value comes to about 105 dollars.",
+  "So the market price is about 20 percent above our fair value estimate. The safety-buffer price, which includes a margin of safety, is 66.30 dollars. The confidence score of this valuation is 57 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 88.85 dollars, with most results between 44.74 and 178. In 26% of the runs, value came out above today's price. And a reverse D C F shows that today's price implies about 11.0 percent yearly growth.",
+  "To sum up: Genuine Parts trades at 127 dollars, against a fair value estimate of about 105 dollars, and a safety-buffer price of 66.30 dollars. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a registered financial adviser before investing. For a detailed PDF report on your stock, message me. And if you found this useful, like and subscribe to Stocks FairScope."
+ ],
+ "youtube": {
+  "title": "Genuine Parts fair value: business, financials & valuation explained #GPC #FairValue #StockMarket",
+  "description": "#GPC #GenuineParts #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: Genuine Parts (GPC)\nData as of 10 December 2026\n\n• Price: $127\n• Fair value (estimate): $105\n• Safety-buffer price: $66.30\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a registered financial adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nMotion Industries Branch Office Livonia Michigan.JPG - Dwight Burdette - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Motion_Industries_Branch_Office_Livonia_Michigan.JPG\nThe Dalles Garage - The Dalles Oregon.jpg - Ian Poellet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:The_Dalles_Garage_-_The_Dalles_Oregon.jpg\nRichard Childress Racing Museum October 2022 10 (Dale Earnhardt's 1996 No. 3 ACDelco Chevrolet Monte Carlo).jpg - Michael Barera - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Richard_Childress_Racing_Museum_October_2022_10_(Dale_Earnhardt%27s_1996_No._3_ACDelco_Chevrolet_Monte_Carlo).jpg\nRichard Childress Racing Museum October 2022 45 (Clint Bowyer's No. 2 ACDelco Chevrolet Monte Carlo).jpg - Michael Barera - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Richard_Childress_Racing_Museum_October_2022_45_(Clint_Bowyer%27s_No._2_ACDelco_Chevrolet_Monte_Carlo).jpg\nBrad Keselowski Richmond 2017.jpg - Zach Catanzareti - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Brad_Keselowski_Richmond_2017.jpg\nGenuine parts band.jpg - Analisasix - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Genuine_parts_band.jpg\nWW1 Aircraft parts - Oslo Gardermoen. 26-5-19 (49527150987).jpg - Alan Wilson from Peterborough, Cambs, UK - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:WW1_Aircraft_parts_-_Oslo_Gardermoen._26-5-19_(49527150987).jpg\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "GPC",
+   "Genuine Parts"
+  ]
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does Genuine Parts do?",
+   "text": "Genuine Parts Company distributes automotive and industrial replacement parts. The company operates in three segments: North America Automotive Parts Group, International Automotive Parts Group, and Industrial Parts Group. It distributes automotive replacement parts, accessories, tools, equipment, and related solutions for hybrid and electric vehicles, trucks, buses, motorcycles, farm equipment, and heavy-duty equipment."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Consumer Cyclical"
+    ],
+    [
+     "Industry",
+     "Consumer Discretionary"
+    ],
+    [
+     "Headquarters",
+     "Atlanta, United States"
+    ],
+    [
+     "Employees",
+     "65,000"
+    ],
+    [
+     "Market cap",
+     "$17.5B"
+    ],
+    [
+     "US",
+     "GPC"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2022",
+     "rev": "$22.1B",
+     "net": "$1.2B",
+     "hr": 0.909,
+     "hn": 0.049
+    },
+    {
+     "year": "2023",
+     "rev": "$23.1B",
+     "net": "$1.3B",
+     "hr": 0.95,
+     "hn": 0.054
+    },
+    {
+     "year": "2024",
+     "rev": "$23.5B",
+     "net": "$904M",
+     "hr": 0.967,
+     "hn": 0.037
+    },
+    {
+     "year": "2025",
+     "rev": "$24.3B",
+     "net": "$66M",
+     "hr": 1.0,
+     "hn": 0.003
+    }
+   ],
+   "note": "Revenue growth: 3.2% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "$127"
+    ],
+    [
+     "P/E ratio",
+     "487.0×"
+    ],
+    [
+     "Price / book",
+     "3.8×"
+    ],
+    [
+     "ROE",
+     "1%"
+    ],
+    [
+     "Operating margin",
+     "6%"
+    ],
+    [
+     "Net margin",
+     "0%"
+    ],
+    [
+     "Total debt",
+     "$6.8B"
+    ],
+    [
+     "Cash",
+     "$763M"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "$127"
+    ],
+    [
+     "Fair value",
+     "$105"
+    ],
+    [
+     "Upside",
+     "-17%"
+    ],
+    [
+     "Safety-buffer price",
+     "$66.30"
+    ]
+   ],
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Motion_Industries_Branch_Office_Livonia_Michigan.JPG/1920px-Motion_Industries_Branch_Office_Livonia_Michigan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Motion Industries Branch Office Livonia Michigan.JPG - Dwight Burdette - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Motion_Industries_Branch_Office_Livonia_Michigan.JPG",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Dalles_Garage_-_The_Dalles_Oregon.jpg/1920px-The_Dalles_Garage_-_The_Dalles_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "The Dalles Garage - The Dalles Oregon.jpg - Ian Poellet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:The_Dalles_Garage_-_The_Dalles_Oregon.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Richard_Childress_Racing_Museum_October_2022_10_%28Dale_Earnhardt%27s_1996_No._3_ACDelco_Chevrolet_Monte_Carlo%29.jpg/1920px-Richard_Childress_Racing_Museum_October_2022_10_%28Dale_Earnhardt%27s_1996_No._3_ACDelco_Chevrolet_Monte_Carlo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Richard Childress Racing Museum October 2022 10 (Dale Earnhardt's 1996 No. 3 ACDelco Chevrolet Monte Carlo).jpg - Michael Barera - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Richard_Childress_Racing_Museum_October_2022_10_(Dale_Earnhardt%27s_1996_No._3_ACDelco_Chevrolet_Monte_Carlo).jpg",
+   "file": "company/p3.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Richard_Childress_Racing_Museum_October_2022_45_%28Clint_Bowyer%27s_No._2_ACDelco_Chevrolet_Monte_Carlo%29.jpg/1920px-Richard_Childress_Racing_Museum_October_2022_45_%28Clint_Bowyer%27s_No._2_ACDelco_Chevrolet_Monte_Carlo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Richard Childress Racing Museum October 2022 45 (Clint Bowyer's No. 2 ACDelco Chevrolet Monte Carlo).jpg - Michael Barera - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Richard_Childress_Racing_Museum_October_2022_45_(Clint_Bowyer%27s_No._2_ACDelco_Chevrolet_Monte_Carlo).jpg",
+   "file": "company/p4.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Brad_Keselowski_Richmond_2017.jpg/1920px-Brad_Keselowski_Richmond_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Brad Keselowski Richmond 2017.jpg - Zach Catanzareti - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Brad_Keselowski_Richmond_2017.jpg",
+   "file": "company/p5.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Genuine_parts_band.jpg/1920px-Genuine_parts_band.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Genuine parts band.jpg - Analisasix - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Genuine_parts_band.jpg",
+   "file": "company/p6.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/WW1_Aircraft_parts_-_Oslo_Gardermoen._26-5-19_%2849527150987%29.jpg/1920px-WW1_Aircraft_parts_-_Oslo_Gardermoen._26-5-19_%2849527150987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "WW1 Aircraft parts - Oslo Gardermoen. 26-5-19 (49527150987).jpg - Alan Wilson from Peterborough, Cambs, UK - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:WW1_Aircraft_parts_-_Oslo_Gardermoen._26-5-19_(49527150987).jpg",
+   "file": "company/p7.jpg"
+  }
+ ]
+}
