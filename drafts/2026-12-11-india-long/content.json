@@ -1,0 +1,376 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "VMM",
+ "company": "Vishal Mega Mart",
+ "date": "2026-12-11",
+ "numbers": {
+  "price": 83.05999755859375,
+  "fair_value": 50.17864987092722,
+  "margin_price": 34.35307568086556,
+  "upside_pct": -39.587465271077996,
+  "confidence": 65,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Vishal Mega",
+   "name2": "Mart",
+   "size": 124,
+   "sub": "NSE: VMM • Consumer Services",
+   "date": "Data as of 11 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹83.1"
+    ],
+    [
+     "Market cap",
+     "₹38,912 Cr"
+    ],
+    [
+     "P/E ratio",
+     "43.4×"
+    ],
+    [
+     "ROE",
+     "12%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹1,041 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹42.5",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 12.7%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹85.1",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹14.0",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹42.8",
+     "h": 0.729
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹49.6",
+     "h": 0.843
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹58.8",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 50.2,
+   "decimals": 1,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹83.1",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹50.2",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-40%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (32%)",
+     "₹34.4",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "65/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 83.05999755859375,
+   "p10": 34.700422676514144,
+   "p50": 49.48764189503707,
+   "p90": 73.82734185827844,
+   "labels": [
+    "₹34.7",
+    "₹49.5",
+    "₹73.8"
+   ],
+   "priceLabel": "Price ₹83.1",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "5%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 36.4% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello and welcome to Stocks FairScope. Today we take a detailed look at Vishal Mega Mart, listed on the NSE as VMM. First, let's understand the business, and then we'll work out its fair value.",
+  "Vishal Mega Mart Limited engages in the wholesale, trading, and retail of apparel, fast moving consumer goods, and general merchandise in India. The company offers apparel, including t-shirts, classics, fashion, lingerie, men's formal and casual, kids' wear, women's casual and ethnic, denims, athleisure, infant wear, and girl's wear products; and general merchandise, such as home appliances and furnishings, crockery, utensils, and travel products, as well as footwear and lifestyle products.",
+  "Vishal Mega Mart is in the Consumer Cyclical sector, in the Consumer Services industry. It is headquartered in Gurugram, India, and employs about 21,913 people. Its market capitalisation is about 38912 crore rupees.",
+  "Over the last 4 years, revenue moved from 7563 crore rupees to 12871 crore rupees, a compound growth of about 19.4 percent a year. Net profit moved from 321 crore rupees to 839 crore rupees.",
+  "The share trades at 83.1 rupees, between a 52 week low of 82.1 and a high of 140. The P E ratio is 43.4, and price to book is 4.9. Return on equity is 12 percent, with an operating margin of 9 percent and a net margin of 6 percent. Total debt is 2123 crore rupees, against cash of 2328 crore rupees.",
+  "Now, the fair value. FairScope uses 3 valuation methods. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 12.7 percent. It gives 42.5 rupees, with a weight of 50 percent. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 85.1 rupees, with a weight of 30 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 14.0 rupees, with a weight of 20 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 42.8 rupees. The base case gives 49.6, and the bull case 58.8. Weighting all three, the fair value comes to about 50.2 rupees.",
+  "So the market price is about 66 percent above our fair value estimate. The safety-buffer price, which includes a margin of safety, is 34.4 rupees. The confidence score of this valuation is 65 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 49.5 rupees, with most results between 34.7 and 73.8. In 5% of the runs, value came out above today's price. And a reverse D C F shows that today's price implies about 36.4 percent yearly growth.",
+  "To sum up: Vishal Mega Mart trades at 83.1 rupees, against a fair value estimate of about 50.2 rupees, and a safety-buffer price of 34.4 rupees. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a SEBI registered adviser before investing. For a detailed PDF report on your stock, message me. And if you found this useful, like and subscribe to Stocks FairScope."
+ ],
+ "youtube": {
+  "title": "Vishal Mega Mart fair value: business, financials & valuation explained #VMM #FairValue #StockMarket",
+  "description": "#VMM #VishalMegaMart #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: Vishal Mega Mart (NSE: VMM)\nData as of 11 December 2026\n\n• Price: ₹83.1\n• Fair value (estimate): ₹50.2\n• Safety-buffer price: ₹34.4\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nVishal mega mart rohtak.jpg - Madansahil - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Vishal_mega_mart_rohtak.jpg\nVishal Mega Mart – Golaghat.png - OmerMarcel - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Vishal_Mega_Mart_%E2%80%93_Golaghat.png\nVishal Mega Mart Fatima Nagar Pune.jpg - Sbzp - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Vishal_Mega_Mart_Fatima_Nagar_Pune.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "VMM",
+   "Vishal Mega Mart"
+  ]
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does Vishal Mega Mart do?",
+   "text": "Vishal Mega Mart Limited engages in the wholesale, trading, and retail of apparel, fast moving consumer goods, and general merchandise in India. The company offers apparel, including t-shirts, classics, fashion, lingerie, men's formal and casual, kids' wear, women's casual and ethnic, denims, athleisure, infant wear, and girl's wear products; and general merchandise, such as home appliances and furnishings, crockery, utensils, and travel products, as well as footwear and lifestyle products."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Consumer Cyclical"
+    ],
+    [
+     "Industry",
+     "Consumer Services"
+    ],
+    [
+     "Headquarters",
+     "Gurugram, India"
+    ],
+    [
+     "Employees",
+     "21,913"
+    ],
+    [
+     "Market cap",
+     "₹38,912 Cr"
+    ],
+    [
+     "NSE",
+     "VMM"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2023",
+     "rev": "₹7,563 Cr",
+     "net": "₹321 Cr",
+     "hr": 0.588,
+     "hn": 0.025
+    },
+    {
+     "year": "2024",
+     "rev": "₹8,892 Cr",
+     "net": "₹462 Cr",
+     "hr": 0.691,
+     "hn": 0.036
+    },
+    {
+     "year": "2025",
+     "rev": "₹10,701 Cr",
+     "net": "₹632 Cr",
+     "hr": 0.831,
+     "hn": 0.049
+    },
+    {
+     "year": "2026",
+     "rev": "₹12,871 Cr",
+     "net": "₹839 Cr",
+     "hr": 1.0,
+     "hn": 0.065
+    }
+   ],
+   "note": "Revenue growth: 19.4% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "₹83.1"
+    ],
+    [
+     "P/E ratio",
+     "43.4×"
+    ],
+    [
+     "Price / book",
+     "4.9×"
+    ],
+    [
+     "ROE",
+     "12%"
+    ],
+    [
+     "Operating margin",
+     "9%"
+    ],
+    [
+     "Net margin",
+     "6%"
+    ],
+    [
+     "Total debt",
+     "₹2,123 Cr"
+    ],
+    [
+     "Cash",
+     "₹2,328 Cr"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "₹83.1"
+    ],
+    [
+     "Fair value",
+     "₹50.2"
+    ],
+    [
+     "Upside",
+     "-40%"
+    ],
+    [
+     "Safety-buffer price",
+     "₹34.4"
+    ]
+   ],
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Vishal_mega_mart_rohtak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Vishal mega mart rohtak.jpg - Madansahil - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Vishal_mega_mart_rohtak.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Vishal_Mega_Mart_%E2%80%93_Golaghat.png/1920px-Vishal_Mega_Mart_%E2%80%93_Golaghat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Vishal Mega Mart – Golaghat.png - OmerMarcel - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Vishal_Mega_Mart_%E2%80%93_Golaghat.png",
+   "file": "company/p2.png"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Vishal_Mega_Mart_Fatima_Nagar_Pune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Vishal Mega Mart Fatima Nagar Pune.jpg - Sbzp - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Vishal_Mega_Mart_Fatima_Nagar_Pune.jpg",
+   "file": "company/p3.jpg"
+  }
+ ]
+}
