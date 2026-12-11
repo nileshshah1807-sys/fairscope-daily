@@ -1,0 +1,207 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "VRT",
+ "company": "Vertiv Holdings Co",
+ "date": "2026-12-11",
+ "numbers": {
+  "price": 170.4600067138672,
+  "fair_value": 68.38019262409378,
+  "margin_price": 46.477490925114815,
+  "upside_pct": -59.8849055902736,
+  "confidence": 71,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Vertiv Holdings",
+   "name2": "Co",
+   "size": 100,
+   "sub": "US: VRT • Industrials",
+   "date": "Data as of 11 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$170"
+    ],
+    [
+     "Market cap",
+     "$65.6B"
+    ],
+    [
+     "P/E ratio",
+     "31.9×"
+    ],
+    [
+     "ROE",
+     "47%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $1.3B / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$40.87",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 13.4%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$146",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$17.29",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$60.99",
+     "h": 0.788
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$67.57",
+     "h": 0.873
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$77.40",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 68.38,
+   "decimals": 2,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$170",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$68.38",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-60%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (32%)",
+     "$46.48",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "71/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 170.4600067138672,
+   "p10": 37.46354116607459,
+   "p50": 63.23908224751772,
+   "p90": 103.88475032398948,
+   "labels": [
+    "$37.46",
+    "$63.24",
+    "$104"
+   ],
+   "priceLabel": "Price $170",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "1%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 44.1% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a registered financial adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Vertiv Holdings Co.",
+  "Price 170 dollars, market cap 65.6 billion dollars, P E ratio 32, R O E 47 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 50 percent.",
+  "Bear case value 60.99, bull case 77.40, and the weighted fair value is 68.38 dollars.",
+  "So the price is 149 percent above fair value. The safety-buffer price is 46.48 dollars.",
+  "Out of 2000 simulations, 1 percent put the value above the price. Today's price implies 44.1 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Vertiv Holdings Co: what is its fair value? | Stocks FairScope #VRT #FairValue #shorts",
+  "description": "#VRT #VertivHoldingsCo #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: Vertiv Holdings Co (VRT)\nData as of 11 December 2026\n\n• Price: $170\n• Fair value (estimate): $68.38\n• Safety-buffer price: $46.48\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a registered financial adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nVertiv onecore.jpg - Vertiv - CC0 - https://commons.wikimedia.org/wiki/File:Vertiv_onecore.jpg\nVertiv-smartrun-kdc 0900.webp - Vertiv - CC0 - https://commons.wikimedia.org/wiki/File:Vertiv-smartrun-kdc_0900.webp\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "VRT",
+   "Vertiv Holdings Co"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Vertiv_onecore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Vertiv onecore.jpg - Vertiv - CC0 - https://commons.wikimedia.org/wiki/File:Vertiv_onecore.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Vertiv-smartrun-kdc_0900.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Vertiv-smartrun-kdc 0900.webp - Vertiv - CC0 - https://commons.wikimedia.org/wiki/File:Vertiv-smartrun-kdc_0900.webp",
+   "file": "company/p2.webp"
+  }
+ ]
+}
