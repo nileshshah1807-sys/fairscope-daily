@@ -1,0 +1,212 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "vibrant",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "VMM",
+ "company": "Vishal Mega Mart",
+ "date": "2026-12-11",
+ "numbers": {
+  "price": 83.05999755859375,
+  "fair_value": 50.17864987092722,
+  "margin_price": 34.35307568086556,
+  "upside_pct": -39.587465271077996,
+  "confidence": 65,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "आज का शेयर • फेयर वैल्यू विश्लेषण",
+   "name1": "Vishal Mega",
+   "name2": "Mart",
+   "size": 124,
+   "sub": "NSE: VMM • Consumer Services",
+   "date": "11 दिसंबर 2026 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹83.1"
+    ],
+    [
+     "मार्केट कैप",
+     "₹38,912 Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "43.4×"
+    ],
+    [
+     "ROE",
+     "12%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹1,041 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹42.5",
+     "weight": 0.5,
+     "why": "वज़न 50% • भविष्य के कैश फ्लो, WACC 12.7%"
+    },
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹85.1",
+     "weight": 0.3,
+     "why": "वज़न 30% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹14.0",
+     "weight": 0.2,
+     "why": "वज़न 20% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹42.8",
+     "h": 0.729
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹49.6",
+     "h": 0.843
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹58.8",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 50.2,
+   "decimals": 1,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव फेयर वैल्यू से ऊपर है ⚠️"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹83.1",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹50.2",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "-40%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (32%)",
+     "₹34.4",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "65/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 83.05999755859375,
+   "p10": 34.700422676514144,
+   "p50": 49.48764189503707,
+   "p90": 73.82734185827844,
+   "labels": [
+    "₹34.7",
+    "₹49.5",
+    "₹73.8"
+   ],
+   "priceLabel": "भाव ₹83.1",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "5%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव 36.4% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+    "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।"
+   ],
+   "bold": "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।",
+   "cta1": "अपने शेयर की फेयर वैल्यू की विस्तृत PDF रिपोर्ट चाहिए?",
+   "cta2": "मुझे मैसेज करें 📩"
+  }
+ },
+ "narration": [
+  "नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर, Vishal Mega Mart।",
+  "भाव 83.1 रुपये, मार्केट कैप 38912 करोड़ रुपये, P/E 43, ROE 12 प्रतिशत।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और डीसीएफ को सबसे ज़्यादा, 50 प्रतिशत वज़न देता है।",
+  "मंदी में वैल्यू 42.8, तेजी में 58.8, और वेटेड फेयर वैल्यू 50.2 रुपये।",
+  "यानी भाव फेयर वैल्यू से 66 प्रतिशत ऊपर है। सेफ्टी बफर भाव 34.4 रुपये है।",
+  "2000 सिमुलेशन में से 5 प्रतिशत में वैल्यू भाव से ऊपर। भाव 36.4 प्रतिशत सालाना ग्रोथ मान रहा है।",
+  "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।"
+ ],
+ "youtube": {
+  "title": "Vishal Mega Mart की फेयर वैल्यू कितनी? | Stocks FairScope #VMM #FairValue #shorts",
+  "description": "#VMM #VishalMegaMart #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\nशेयर की सही कीमत जानें! 📊\nआज का शेयर: Vishal Mega Mart (NSE: VMM)\n11 दिसंबर 2026 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹83.1\n• फेयर वैल्यू (अनुमान): ₹50.2\n• सेफ्टी बफर भाव: ₹34.4\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं। फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है। निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।\n\nPhoto credits (Wikimedia Commons):\nVishal mega mart rohtak.jpg - Madansahil - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Vishal_mega_mart_rohtak.jpg\nVishal Mega Mart – Golaghat.png - OmerMarcel - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Vishal_Mega_Mart_%E2%80%93_Golaghat.png\nVishal Mega Mart Fatima Nagar Pune.jpg - Sbzp - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Vishal_Mega_Mart_Fatima_Nagar_Pune.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "VMM",
+   "Vishal Mega Mart"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Vishal_mega_mart_rohtak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Vishal mega mart rohtak.jpg - Madansahil - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Vishal_mega_mart_rohtak.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Vishal_Mega_Mart_%E2%80%93_Golaghat.png/1920px-Vishal_Mega_Mart_%E2%80%93_Golaghat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Vishal Mega Mart – Golaghat.png - OmerMarcel - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Vishal_Mega_Mart_%E2%80%93_Golaghat.png",
+   "file": "company/p2.png"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Vishal_Mega_Mart_Fatima_Nagar_Pune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Vishal Mega Mart Fatima Nagar Pune.jpg - Sbzp - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Vishal_Mega_Mart_Fatima_Nagar_Pune.jpg",
+   "file": "company/p3.jpg"
+  }
+ ]
+}
