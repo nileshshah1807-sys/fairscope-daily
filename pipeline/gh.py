@@ -23,6 +23,8 @@ def plan() -> list[dict]:
         today = datetime.now(IST).strftime("%Y-%m-%d")
         markets = ["india", "us"] if env("MARKET", "both") in ("", "both") else [env("MARKET")]
         stamp = "" if env("EVENT") == "schedule" else datetime.now(IST).strftime("-%H%M")  # manual runs don't clash with the daily one
+        if env("EVENT") == "schedule":  # GitHub's late timed run: skip a market already made by hand today
+            markets = [m for m in markets if not any((ROOT / "drafts").glob(f"{today}-{m}*"))]
         # lang "" = every language in config.json; each language becomes draft <id>-<lang>
         return [{"action": "new", "id": f"{today}-{m}{stamp}", "lang": "", "market": m, "symbol": env("SYMBOL", "") or "", "issue": ""} for m in markets]
     m = MARKER.search(env("BODY", ""))
