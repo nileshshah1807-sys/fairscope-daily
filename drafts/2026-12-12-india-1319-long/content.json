@@ -1,0 +1,398 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "TCS",
+ "company": "Tata Consultancy Services",
+ "date": "2026-12-12",
+ "numbers": {
+  "price": 2670.10009765625,
+  "fair_value": 2901.2128350975913,
+  "margin_price": 2095.0282836390634,
+  "upside_pct": 8.655583273608602,
+  "confidence": 75,
+  "case": "below_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Tata Consultancy",
+   "name2": "Services",
+   "size": 82,
+   "sub": "NSE: TCS • Information Technology",
+   "date": "Data as of 12 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹2,670"
+    ],
+    [
+     "Market cap",
+     "₹9.58 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "17.5×"
+    ],
+    [
+     "ROE",
+     "52%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹46,607 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹2,336",
+     "weight": 0.55,
+     "why": "Weight 55% • future cash flows, WACC 11.4%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹3,638",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹1,364",
+     "weight": 0.1,
+     "why": "Weight 10% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹2,135",
+     "h": 0.523
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹2,694",
+     "h": 0.66
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹4,081",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 2901.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is below fair value ✓",
+    "but not yet at the safety-buffer price ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹2,670",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹2,901",
+     "teal"
+    ],
+    [
+     "Upside",
+     "+9%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (28%)",
+     "₹2,095",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "75/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 2670.10009765625,
+   "p10": 2271.4115283393567,
+   "p50": 2705.4777172869935,
+   "p90": 3328.798117626132,
+   "labels": [
+    "₹2,271",
+    "₹2,705",
+    "₹3,329"
+   ],
+   "priceLabel": "Price ₹2,670",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "54%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 7.6% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello and welcome to Stocks FairScope. Today we take a detailed look at Tata Consultancy Services, listed on the NSE as TCS. First, let's understand the business, and then we'll work out its fair value.",
+  "Tata Consultancy Services Limited provides information technology (IT) and IT enabled services.",
+  "Tata Consultancy Services is in the Technology sector, in the Information Technology industry. It is headquartered in Mumbai, India, and employs about 584,519 people. Its market capitalisation is about 9.58 lakh crore rupees.",
+  "Over the last 4 years, revenue moved from 2.25 lakh crore rupees to 2.67 lakh crore rupees, a compound growth of about 5.8 percent a year. Net profit moved from 42147 crore rupees to 49210 crore rupees.",
+  "The share trades at 2670 rupees, between a 52 week low of 1976 and a high of 3350. The P E ratio is 17.5, and price to book is 8.1. Return on equity is 52 percent, with an operating margin of 25 percent and a net margin of 18 percent. Total debt is 11808 crore rupees, against cash of 51024 crore rupees.",
+  "Now, the fair value. FairScope uses 3 valuation methods. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 11.4 percent. It gives 2,336 rupees, with a weight of 55 percent. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 3,638 rupees, with a weight of 35 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 1,364 rupees, with a weight of 10 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 2135 rupees. The base case gives 2694, and the bull case 4081. Weighting all three, the fair value comes to about 2901 rupees.",
+  "So fair value is about 9 percent above the market price. But the safety-buffer price, 2095 rupees, has not come yet. The safety buffer is a margin of safety, a discount to fair value that protects against errors in the estimates. The confidence score of this valuation is 75 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 2705 rupees, with most results between 2271 and 3329. In 54% of the runs, value came out above today's price. And a reverse D C F shows that today's price implies about 7.6 percent yearly growth.",
+  "To sum up: Tata Consultancy Services trades at 2670 rupees, against a fair value estimate of about 2901 rupees, and a safety-buffer price of 2095 rupees. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a SEBI registered adviser before investing. For a detailed PDF report on your stock, message me. And if you found this useful, like and subscribe to Stocks FairScope."
+ ],
+ "youtube": {
+  "title": "Tata Consultancy Services fair value: business, financials & valuation #TCS #FairValue #StockMarket",
+  "description": "#TCS #TataConsultancyServices #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: Tata Consultancy Services (NSE: TCS)\nData as of 12 December 2026\n\n• Price: ₹2,670\n• Fair value (estimate): ₹2,901\n• Safety-buffer price: ₹2,095\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nCornell Tech td (2019-11-03) 005 - Tata Innovation Center.jpg - Tdorante10 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Cornell_Tech_td_(2019-11-03)_005_-_Tata_Innovation_Center.jpg\nTCS SIPCOT Building.jpg - Naveen.kumar.kotta - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:TCS_SIPCOT_Building.jpg\nTata Consultancy Services Madhapur Hyderabad.jpg - Veera.sj - Public domain - https://commons.wikimedia.org/wiki/File:Tata_Consultancy_Services_Madhapur_Hyderabad.jpg\nTata Consulting Services - 33 Grosvenor Place (2947092703).jpg - Cristian Bortes from Cluj-Napoca, Romania - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Tata_Consulting_Services_-_33_Grosvenor_Place_(2947092703).jpg\nTCS building in Varanasi.jpg - Aashijo - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:TCS_building_in_Varanasi.jpg\nCandor Tech Space, Kolkata.jpg - Sr sudiptaroy - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Candor_Tech_Space,_Kolkata.jpg\nTCS Gachibowli.jpg - Srinivasrjy - CC0 - https://commons.wikimedia.org/wiki/File:TCS_Gachibowli.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "TCS",
+   "Tata Consultancy Services"
+  ]
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does Tata Consultancy Services do?",
+   "text": "Tata Consultancy Services Limited provides information technology (IT) and IT enabled services."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Technology"
+    ],
+    [
+     "Industry",
+     "Information Technology"
+    ],
+    [
+     "Headquarters",
+     "Mumbai, India"
+    ],
+    [
+     "Employees",
+     "584,519"
+    ],
+    [
+     "Market cap",
+     "₹9.58 lakh Cr"
+    ],
+    [
+     "NSE",
+     "TCS"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2023",
+     "rev": "₹2.25 lakh Cr",
+     "net": "₹42,147 Cr",
+     "hr": 0.844,
+     "hn": 0.158
+    },
+    {
+     "year": "2024",
+     "rev": "₹2.41 lakh Cr",
+     "net": "₹45,908 Cr",
+     "hr": 0.902,
+     "hn": 0.172
+    },
+    {
+     "year": "2025",
+     "rev": "₹2.55 lakh Cr",
+     "net": "₹48,553 Cr",
+     "hr": 0.956,
+     "hn": 0.182
+    },
+    {
+     "year": "2026",
+     "rev": "₹2.67 lakh Cr",
+     "net": "₹49,210 Cr",
+     "hr": 1.0,
+     "hn": 0.184
+    }
+   ],
+   "note": "Revenue growth: 5.8% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "₹2,670"
+    ],
+    [
+     "P/E ratio",
+     "17.5×"
+    ],
+    [
+     "Price / book",
+     "8.1×"
+    ],
+    [
+     "ROE",
+     "52%"
+    ],
+    [
+     "Operating margin",
+     "25%"
+    ],
+    [
+     "Net margin",
+     "18%"
+    ],
+    [
+     "Total debt",
+     "₹11,808 Cr"
+    ],
+    [
+     "Cash",
+     "₹51,024 Cr"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "₹2,670"
+    ],
+    [
+     "Fair value",
+     "₹2,901"
+    ],
+    [
+     "Upside",
+     "+9%"
+    ],
+    [
+     "Safety-buffer price",
+     "₹2,095"
+    ]
+   ],
+   "box": [
+    "Price is below fair value ✓",
+    "but not yet at the safety-buffer price ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Cornell_Tech_td_%282019-11-03%29_005_-_Tata_Innovation_Center.jpg/1920px-Cornell_Tech_td_%282019-11-03%29_005_-_Tata_Innovation_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Cornell Tech td (2019-11-03) 005 - Tata Innovation Center.jpg - Tdorante10 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Cornell_Tech_td_(2019-11-03)_005_-_Tata_Innovation_Center.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/TCS_SIPCOT_Building.jpg/1920px-TCS_SIPCOT_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "TCS SIPCOT Building.jpg - Naveen.kumar.kotta - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:TCS_SIPCOT_Building.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tata_Consultancy_Services_Madhapur_Hyderabad.jpg/1920px-Tata_Consultancy_Services_Madhapur_Hyderabad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Tata Consultancy Services Madhapur Hyderabad.jpg - Veera.sj - Public domain - https://commons.wikimedia.org/wiki/File:Tata_Consultancy_Services_Madhapur_Hyderabad.jpg",
+   "file": "company/p3.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tata_Consulting_Services_-_33_Grosvenor_Place_%282947092703%29.jpg/1920px-Tata_Consulting_Services_-_33_Grosvenor_Place_%282947092703%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Tata Consulting Services - 33 Grosvenor Place (2947092703).jpg - Cristian Bortes from Cluj-Napoca, Romania - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Tata_Consulting_Services_-_33_Grosvenor_Place_(2947092703).jpg",
+   "file": "company/p4.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/TCS_building_in_Varanasi.jpg/1920px-TCS_building_in_Varanasi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "TCS building in Varanasi.jpg - Aashijo - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:TCS_building_in_Varanasi.jpg",
+   "file": "company/p5.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Candor_Tech_Space%2C_Kolkata.jpg/1920px-Candor_Tech_Space%2C_Kolkata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Candor Tech Space, Kolkata.jpg - Sr sudiptaroy - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Candor_Tech_Space,_Kolkata.jpg",
+   "file": "company/p6.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/TCS_Gachibowli.jpg/1920px-TCS_Gachibowli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "TCS Gachibowli.jpg - Srinivasrjy - CC0 - https://commons.wikimedia.org/wiki/File:TCS_Gachibowli.jpg",
+   "file": "company/p7.jpg"
+  }
+ ]
+}
