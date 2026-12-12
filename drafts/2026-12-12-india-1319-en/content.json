@@ -1,0 +1,233 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "TCS",
+ "company": "Tata Consultancy Services",
+ "date": "2026-12-12",
+ "numbers": {
+  "price": 2670.10009765625,
+  "fair_value": 2901.2128350975913,
+  "margin_price": 2095.0282836390634,
+  "upside_pct": 8.655583273608602,
+  "confidence": 75,
+  "case": "below_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Tata Consultancy",
+   "name2": "Services",
+   "size": 82,
+   "sub": "NSE: TCS • Information Technology",
+   "date": "Data as of 12 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹2,670"
+    ],
+    [
+     "Market cap",
+     "₹9.58 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "17.5×"
+    ],
+    [
+     "ROE",
+     "52%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹46,607 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹2,336",
+     "weight": 0.55,
+     "why": "Weight 55% • future cash flows, WACC 11.4%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹3,638",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹1,364",
+     "weight": 0.1,
+     "why": "Weight 10% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹2,135",
+     "h": 0.523
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹2,694",
+     "h": 0.66
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹4,081",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 2901.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is below fair value ✓",
+    "but not yet at the safety-buffer price ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹2,670",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹2,901",
+     "teal"
+    ],
+    [
+     "Upside",
+     "+9%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (28%)",
+     "₹2,095",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "75/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 2670.10009765625,
+   "p10": 2271.4115283393567,
+   "p50": 2705.4777172869935,
+   "p90": 3328.798117626132,
+   "labels": [
+    "₹2,271",
+    "₹2,705",
+    "₹3,329"
+   ],
+   "priceLabel": "Price ₹2,670",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "54%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 7.6% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Tata Consultancy Services.",
+  "Price 2670 rupees, market cap 9.58 lakh crore rupees, P E ratio 18, R O E 52 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 55 percent.",
+  "Bear case value 2135, bull case 4081, and the weighted fair value is 2901 rupees.",
+  "So fair value is 9 percent above the price. But the safety-buffer price, 2095 rupees, has not come yet.",
+  "Out of 2000 simulations, 54 percent put the value above the price. Today's price implies 7.6 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Tata Consultancy Services: what is its fair value? | Stocks FairScope #TCS #FairValue #shorts",
+  "description": "#TCS #TataConsultancyServices #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: Tata Consultancy Services (NSE: TCS)\nData as of 12 December 2026\n\n• Price: ₹2,670\n• Fair value (estimate): ₹2,901\n• Safety-buffer price: ₹2,095\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nCornell Tech td (2019-11-03) 005 - Tata Innovation Center.jpg - Tdorante10 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Cornell_Tech_td_(2019-11-03)_005_-_Tata_Innovation_Center.jpg\nTCS SIPCOT Building.jpg - Naveen.kumar.kotta - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:TCS_SIPCOT_Building.jpg\nTata Consultancy Services Madhapur Hyderabad.jpg - Veera.sj - Public domain - https://commons.wikimedia.org/wiki/File:Tata_Consultancy_Services_Madhapur_Hyderabad.jpg\nTata Consulting Services - 33 Grosvenor Place (2947092703).jpg - Cristian Bortes from Cluj-Napoca, Romania - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Tata_Consulting_Services_-_33_Grosvenor_Place_(2947092703).jpg\nTCS building in Varanasi.jpg - Aashijo - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:TCS_building_in_Varanasi.jpg\nCandor Tech Space, Kolkata.jpg - Sr sudiptaroy - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Candor_Tech_Space,_Kolkata.jpg\nTCS Gachibowli.jpg - Srinivasrjy - CC0 - https://commons.wikimedia.org/wiki/File:TCS_Gachibowli.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "TCS",
+   "Tata Consultancy Services"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Cornell_Tech_td_%282019-11-03%29_005_-_Tata_Innovation_Center.jpg/1920px-Cornell_Tech_td_%282019-11-03%29_005_-_Tata_Innovation_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Cornell Tech td (2019-11-03) 005 - Tata Innovation Center.jpg - Tdorante10 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Cornell_Tech_td_(2019-11-03)_005_-_Tata_Innovation_Center.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/TCS_SIPCOT_Building.jpg/1920px-TCS_SIPCOT_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "TCS SIPCOT Building.jpg - Naveen.kumar.kotta - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:TCS_SIPCOT_Building.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tata_Consultancy_Services_Madhapur_Hyderabad.jpg/1920px-Tata_Consultancy_Services_Madhapur_Hyderabad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Tata Consultancy Services Madhapur Hyderabad.jpg - Veera.sj - Public domain - https://commons.wikimedia.org/wiki/File:Tata_Consultancy_Services_Madhapur_Hyderabad.jpg",
+   "file": "company/p3.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tata_Consulting_Services_-_33_Grosvenor_Place_%282947092703%29.jpg/1920px-Tata_Consulting_Services_-_33_Grosvenor_Place_%282947092703%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Tata Consulting Services - 33 Grosvenor Place (2947092703).jpg - Cristian Bortes from Cluj-Napoca, Romania - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Tata_Consulting_Services_-_33_Grosvenor_Place_(2947092703).jpg",
+   "file": "company/p4.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/TCS_building_in_Varanasi.jpg/1920px-TCS_building_in_Varanasi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "TCS building in Varanasi.jpg - Aashijo - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:TCS_building_in_Varanasi.jpg",
+   "file": "company/p5.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Candor_Tech_Space%2C_Kolkata.jpg/1920px-Candor_Tech_Space%2C_Kolkata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Candor Tech Space, Kolkata.jpg - Sr sudiptaroy - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Candor_Tech_Space,_Kolkata.jpg",
+   "file": "company/p6.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/TCS_Gachibowli.jpg/1920px-TCS_Gachibowli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "TCS Gachibowli.jpg - Srinivasrjy - CC0 - https://commons.wikimedia.org/wiki/File:TCS_Gachibowli.jpg",
+   "file": "company/p7.jpg"
+  }
+ ]
+}
