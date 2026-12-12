@@ -1,0 +1,233 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "TMUS",
+ "company": "T-Mobile US",
+ "date": "2026-12-12",
+ "numbers": {
+  "price": 158.27000427246094,
+  "fair_value": 181.30208290790932,
+  "margin_price": 122.49913730434409,
+  "upside_pct": 14.552396546220336,
+  "confidence": 69,
+  "case": "below_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "T-Mobile",
+   "name2": "US",
+   "size": 150,
+   "sub": "US: TMUS • Communication Services",
+   "date": "Data as of 12 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$158"
+    ],
+    [
+     "Market cap",
+     "$167.7B"
+    ],
+    [
+     "P/E ratio",
+     "15.5×"
+    ],
+    [
+     "ROE",
+     "19%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $9.1B / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$183",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 7.2%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$179",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$64.94",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$88.36",
+     "h": 0.275
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$158",
+     "h": 0.492
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$321",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 181.0,
+   "decimals": 0,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is below fair value ✓",
+    "but not yet at the safety-buffer price ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$158",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$181",
+     "teal"
+    ],
+    [
+     "Upside",
+     "+15%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (32%)",
+     "$122",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "69/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 158.27000427246094,
+   "p10": 64.61144688069712,
+   "p50": 150.8276877539273,
+   "p90": 312.54739998098637,
+   "labels": [
+    "$64.61",
+    "$151",
+    "$313"
+   ],
+   "priceLabel": "Price $158",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "47%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 11.3% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a registered financial adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is T-Mobile US.",
+  "Price 158 dollars, market cap 167.7 billion dollars, P E ratio 15, R O E 19 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 50 percent.",
+  "Bear case value 88.36, bull case 321, and the weighted fair value is 181 dollars.",
+  "So fair value is 15 percent above the price. But the safety-buffer price, 122 dollars, has not come yet.",
+  "Out of 2000 simulations, 47 percent put the value above the price. Today's price implies 11.3 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "T-Mobile US: what is its fair value? | Stocks FairScope #TMUS #FairValue #shorts",
+  "description": "#TMUS #TMobileUS #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: T-Mobile US (TMUS)\nData as of 12 December 2026\n\n• Price: $158\n• Fair value (estimate): $181\n• Safety-buffer price: $122\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a registered financial adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nHarmon Corner 2.jpg - Mx._Granger - CC0 - https://commons.wikimedia.org/wiki/File:Harmon_Corner_2.jpg\nT-Mobile Headquarters in Bellevue, WA.jpg - FMM134 - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:T-Mobile_Headquarters_in_Bellevue,_WA.jpg\nT-Mobile Store in Hartford, CT.jpg - Mike Mozart - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:T-Mobile_Store_in_Hartford,_CT.jpg\nT Mobile Arena Sign.jpg - Noah Wulf - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_Sign.jpg\nTimes Square, NYC at night - August 2025.jpg - Nielsoncaetanosalmeron - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Times_Square,_NYC_at_night_-_August_2025.jpg\nT-Mobile store at Plaza Venezia shopping center - Orlando, Florida.jpg - Nielsoncaetanosalmeron - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:T-Mobile_store_at_Plaza_Venezia_shopping_center_-_Orlando,_Florida.jpg\n15th St 9th Av td (2022-02-09) 33 - T-Mobile (66 Ninth Avenue).jpg - Tdorante10 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:15th_St_9th_Av_td_(2022-02-09)_33_-_T-Mobile_(66_Ninth_Avenue).jpg\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "TMUS",
+   "T-Mobile US"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Harmon_Corner_2.jpg/1920px-Harmon_Corner_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Harmon Corner 2.jpg - Mx._Granger - CC0 - https://commons.wikimedia.org/wiki/File:Harmon_Corner_2.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/T-Mobile_Headquarters_in_Bellevue%2C_WA.jpg/1920px-T-Mobile_Headquarters_in_Bellevue%2C_WA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "T-Mobile Headquarters in Bellevue, WA.jpg - FMM134 - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:T-Mobile_Headquarters_in_Bellevue,_WA.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/T-Mobile_Store_in_Hartford%2C_CT.jpg/1920px-T-Mobile_Store_in_Hartford%2C_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "T-Mobile Store in Hartford, CT.jpg - Mike Mozart - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:T-Mobile_Store_in_Hartford,_CT.jpg",
+   "file": "company/p3.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/T_Mobile_Arena_Sign.jpg/1920px-T_Mobile_Arena_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "T Mobile Arena Sign.jpg - Noah Wulf - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_Sign.jpg",
+   "file": "company/p4.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Times_Square%2C_NYC_at_night_-_August_2025.jpg/1920px-Times_Square%2C_NYC_at_night_-_August_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Times Square, NYC at night - August 2025.jpg - Nielsoncaetanosalmeron - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Times_Square,_NYC_at_night_-_August_2025.jpg",
+   "file": "company/p5.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/T-Mobile_store_at_Plaza_Venezia_shopping_center_-_Orlando%2C_Florida.jpg/1920px-T-Mobile_store_at_Plaza_Venezia_shopping_center_-_Orlando%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "T-Mobile store at Plaza Venezia shopping center - Orlando, Florida.jpg - Nielsoncaetanosalmeron - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:T-Mobile_store_at_Plaza_Venezia_shopping_center_-_Orlando,_Florida.jpg",
+   "file": "company/p6.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/15th_St_9th_Av_td_%282022-02-09%29_33_-_T-Mobile_%2866_Ninth_Avenue%29.jpg/1920px-15th_St_9th_Av_td_%282022-02-09%29_33_-_T-Mobile_%2866_Ninth_Avenue%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "15th St 9th Av td (2022-02-09) 33 - T-Mobile (66 Ninth Avenue).jpg - Tdorante10 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:15th_St_9th_Av_td_(2022-02-09)_33_-_T-Mobile_(66_Ninth_Avenue).jpg",
+   "file": "company/p7.jpg"
+  }
+ ]
+}
