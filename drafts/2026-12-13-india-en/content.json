@@ -1,0 +1,196 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "ULTRACEMCO",
+ "company": "UltraTech Cement",
+ "date": "2026-12-13",
+ "numbers": {
+  "price": 12200.0,
+  "fair_value": 4361.954908733949,
+  "margin_price": 2835.270690677067,
+  "upside_pct": -64.24627123988567,
+  "confidence": 67,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "UltraTech",
+   "name2": "Cement",
+   "size": 124,
+   "sub": "NSE: ULTRACEMCO • Construction Materials",
+   "date": "Data as of 13 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹12,200"
+    ],
+    [
+     "Market cap",
+     "₹3.60 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "40.4×"
+    ],
+    [
+     "ROE",
+     "11%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹3,143 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹1,861",
+     "weight": 0.4,
+     "why": "Weight 40% • future cash flows, WACC 12.3%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹8,953",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹1,717",
+     "weight": 0.25,
+     "why": "Weight 25% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹3,788",
+     "h": 0.751
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹4,307",
+     "h": 0.854
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹5,045",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 4362.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹12,200",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹4,362",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-64%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (35%)",
+     "₹2,835",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "67/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 12200.0,
+   "p10": 3174.774825980864,
+   "p50": 4275.694548748808,
+   "p90": 5708.444072133099,
+   "labels": [
+    "₹3,175",
+    "₹4,276",
+    "₹5,708"
+   ],
+   "priceLabel": "Price ₹12,200",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "0%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 43.7% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is UltraTech Cement.",
+  "Price 12200 rupees, market cap 3.60 lakh crore rupees, P E ratio 40, R O E 11 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 40 percent.",
+  "Bear case value 3788, bull case 5045, and the weighted fair value is 4362 rupees.",
+  "So the price is 180 percent above fair value. The safety-buffer price is 2835 rupees.",
+  "Out of 2000 simulations, 0 percent put the value above the price. Today's price implies 43.7 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "UltraTech Cement: what is its fair value? | Stocks FairScope #ULTRACEMCO #FairValue #shorts",
+  "description": "#ULTRACEMCO #UltraTechCement #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: UltraTech Cement (NSE: ULTRACEMCO)\nData as of 13 December 2026\n\n• Price: ₹12,200\n• Fair value (estimate): ₹4,362\n• Safety-buffer price: ₹2,835\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "ULTRACEMCO",
+   "UltraTech Cement"
+  ]
+ },
+ "photos": []
+}
