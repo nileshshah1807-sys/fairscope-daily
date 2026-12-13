@@ -1,0 +1,196 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "vibrant",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "ULTRACEMCO",
+ "company": "UltraTech Cement",
+ "date": "2026-12-13",
+ "numbers": {
+  "price": 12200.0,
+  "fair_value": 4361.954908733949,
+  "margin_price": 2835.270690677067,
+  "upside_pct": -64.24627123988567,
+  "confidence": 67,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "आज का शेयर • फेयर वैल्यू विश्लेषण",
+   "name1": "UltraTech",
+   "name2": "Cement",
+   "size": 124,
+   "sub": "NSE: ULTRACEMCO • Construction Materials",
+   "date": "13 दिसंबर 2026 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹12,200"
+    ],
+    [
+     "मार्केट कैप",
+     "₹3.60 लाख Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "40.4×"
+    ],
+    [
+     "ROE",
+     "11%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹3,143 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹1,861",
+     "weight": 0.4,
+     "why": "वज़न 40% • भविष्य के कैश फ्लो, WACC 12.3%"
+    },
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹8,953",
+     "weight": 0.35,
+     "why": "वज़न 35% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹1,717",
+     "weight": 0.25,
+     "why": "वज़न 25% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹3,788",
+     "h": 0.751
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹4,307",
+     "h": 0.854
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹5,045",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 4362.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव फेयर वैल्यू से ऊपर है ⚠️"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹12,200",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹4,362",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "-64%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (35%)",
+     "₹2,835",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "67/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 12200.0,
+   "p10": 3174.774825980864,
+   "p50": 4275.694548748808,
+   "p90": 5708.444072133099,
+   "labels": [
+    "₹3,175",
+    "₹4,276",
+    "₹5,708"
+   ],
+   "priceLabel": "भाव ₹12,200",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "0%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव 43.7% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+    "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।"
+   ],
+   "bold": "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।",
+   "cta1": "अपने शेयर की फेयर वैल्यू की विस्तृत PDF रिपोर्ट चाहिए?",
+   "cta2": "मुझे मैसेज करें 📩"
+  }
+ },
+ "narration": [
+  "नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर, UltraTech Cement।",
+  "भाव 12200 रुपये, मार्केट कैप 3.60 लाख करोड़ रुपये, P/E 40, ROE 11 प्रतिशत।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और डीसीएफ को सबसे ज़्यादा, 40 प्रतिशत वज़न देता है।",
+  "मंदी में वैल्यू 3788, तेजी में 5045, और वेटेड फेयर वैल्यू 4362 रुपये।",
+  "यानी भाव फेयर वैल्यू से 180 प्रतिशत ऊपर है। सेफ्टी बफर भाव 2835 रुपये है।",
+  "2000 सिमुलेशन में से 0 प्रतिशत में वैल्यू भाव से ऊपर। भाव 43.7 प्रतिशत सालाना ग्रोथ मान रहा है।",
+  "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।"
+ ],
+ "youtube": {
+  "title": "UltraTech Cement की फेयर वैल्यू कितनी? | Stocks FairScope #ULTRACEMCO #FairValue #shorts",
+  "description": "#ULTRACEMCO #UltraTechCement #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\nशेयर की सही कीमत जानें! 📊\nआज का शेयर: UltraTech Cement (NSE: ULTRACEMCO)\n13 दिसंबर 2026 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹12,200\n• फेयर वैल्यू (अनुमान): ₹4,362\n• सेफ्टी बफर भाव: ₹2,835\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं। फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है। निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "ULTRACEMCO",
+   "UltraTech Cement"
+  ]
+ },
+ "photos": []
+}
