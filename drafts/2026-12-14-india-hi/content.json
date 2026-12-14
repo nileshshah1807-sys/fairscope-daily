@@ -1,0 +1,207 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "vibrant",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "MPHASIS",
+ "company": "Mphasis",
+ "date": "2026-12-14",
+ "numbers": {
+  "price": 2441.60009765625,
+  "fair_value": 1933.7942949756707,
+  "margin_price": 1363.6084150359377,
+  "upside_pct": -20.798074310696258,
+  "confidence": 73,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "आज का शेयर • फेयर वैल्यू विश्लेषण",
+   "name1": "Mphasis",
+   "name2": "",
+   "size": 150,
+   "sub": "NSE: MPHASIS • Information Technology",
+   "date": "14 दिसंबर 2026 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹2,442"
+    ],
+    [
+     "मार्केट कैप",
+     "₹46,756 Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "23.0×"
+    ],
+    [
+     "ROE",
+     "18%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹1,698 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹1,572",
+     "weight": 0.55,
+     "why": "वज़न 55% • भविष्य के कैश फ्लो, WACC 11.9%"
+    },
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹2,586",
+     "weight": 0.35,
+     "why": "वज़न 35% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹842",
+     "weight": 0.1,
+     "why": "वज़न 10% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹1,499",
+     "h": 0.593
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹1,854",
+     "h": 0.733
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹2,528",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 1934.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव फेयर वैल्यू से ऊपर है ⚠️"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹2,442",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹1,934",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "-21%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (29%)",
+     "₹1,364",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "73/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 2441.60009765625,
+   "p10": 1543.6253913602661,
+   "p50": 1843.3198589248323,
+   "p90": 2304.6214597997696,
+   "labels": [
+    "₹1,544",
+    "₹1,843",
+    "₹2,305"
+   ],
+   "priceLabel": "भाव ₹2,442",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "6%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव 15.3% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+    "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।"
+   ],
+   "bold": "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।",
+   "cta1": "अपने शेयर की फेयर वैल्यू की विस्तृत PDF रिपोर्ट चाहिए?",
+   "cta2": "मुझे मैसेज करें 📩"
+  }
+ },
+ "narration": [
+  "नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर, Mphasis।",
+  "भाव 2442 रुपये, मार्केट कैप 46756 करोड़ रुपये, P/E 23, ROE 18 प्रतिशत।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और डीसीएफ को सबसे ज़्यादा, 55 प्रतिशत वज़न देता है।",
+  "मंदी में वैल्यू 1499, तेजी में 2528, और वेटेड फेयर वैल्यू 1934 रुपये।",
+  "यानी भाव फेयर वैल्यू से 26 प्रतिशत ऊपर है। सेफ्टी बफर भाव 1364 रुपये है।",
+  "2000 सिमुलेशन में से 6 प्रतिशत में वैल्यू भाव से ऊपर। भाव 15.3 प्रतिशत सालाना ग्रोथ मान रहा है।",
+  "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।"
+ ],
+ "youtube": {
+  "title": "Mphasis की फेयर वैल्यू कितनी? | Stocks FairScope #MPHASIS #FairValue #shorts",
+  "description": "#MPHASIS #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\nशेयर की सही कीमत जानें! 📊\nआज का शेयर: Mphasis (NSE: MPHASIS)\n14 दिसंबर 2026 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹2,442\n• फेयर वैल्यू (अनुमान): ₹1,934\n• सेफ्टी बफर भाव: ₹1,364\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं। फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है। निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।\n\nPhoto credits (Wikimedia Commons):\nBagmane Tech Park, Bangalore (2024) 18.jpg - Gpkp - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bagmane_Tech_Park,_Bangalore_(2024)_18.jpg\nMphasis-cv-raman-nagar-bangalore.jpg - unknown - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Mphasis-cv-raman-nagar-bangalore.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "MPHASIS",
+   "Mphasis"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bagmane_Tech_Park%2C_Bangalore_%282024%29_18.jpg/1920px-Bagmane_Tech_Park%2C_Bangalore_%282024%29_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bagmane Tech Park, Bangalore (2024) 18.jpg - Gpkp - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bagmane_Tech_Park,_Bangalore_(2024)_18.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mphasis-cv-raman-nagar-bangalore.jpg/1920px-Mphasis-cv-raman-nagar-bangalore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Mphasis-cv-raman-nagar-bangalore.jpg - unknown - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Mphasis-cv-raman-nagar-bangalore.jpg",
+   "file": "company/p2.jpg"
+  }
+ ]
+}
