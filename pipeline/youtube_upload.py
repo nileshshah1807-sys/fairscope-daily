@@ -44,6 +44,12 @@ def main(video: str, content_path: str) -> None:
     resp = None
     while resp is None:
         _, resp = req.next_chunk()
+    cover = Path(video).with_suffix(".jpg")  # long videos only: Shorts can't take a custom cover
+    if cover.exists():
+        try:
+            api.thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
+        except Exception as e:  # the video is up; a missing cover isn't worth failing for
+            print(f"cover not set: {e}", file=sys.stderr)
     print(f"https://www.youtube.com/{'watch?v=' if content.get('format') == 'long' else 'shorts/'}{resp['id']}")
     print(f"goes public {when:%d %b %Y %H:%M} IST", file=sys.stderr)
 

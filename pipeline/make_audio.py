@@ -29,7 +29,7 @@ lines = CONTENT["narration"]
 
 async def speak(text: str, mp3: Path) -> list[tuple[str, float, float]]:
     words, audio = [], bytearray()
-    async for chunk in edge_tts.Communicate(text, VOICE, rate="+20%", boundary="WordBoundary").stream():
+    async for chunk in edge_tts.Communicate(text, VOICE, rate="+14%", boundary="WordBoundary").stream():
         if chunk["type"] == "audio":
             audio += chunk["data"]
         elif chunk["type"] == "WordBoundary":
@@ -95,7 +95,7 @@ for (clip, words, lead, _), scene in zip(clips, scenes):
 # duck the beat under the voice (as voice.py does)
 gate = np.convolve((np.abs(voice) > .005).astype(float), np.ones(int(.3 * SR)), "same") > 0
 duck = 1 - .65 * np.convolve(gate.astype(float), np.ones(int(.15 * SR)) / int(.15 * SR), "same")
-mix = music * duck[:, None] * .9 + voice[:, None] * .9
+mix = music * duck[:, None] * .855 + voice[:, None] * .9
 mix = np.clip(mix / max(1.0, np.abs(mix).max() / .95), -1, 1)
 (VIDEO / "public").mkdir(exist_ok=True)
 with wave.open(str(VIDEO / "public" / "audio.wav"), "wb") as out:
