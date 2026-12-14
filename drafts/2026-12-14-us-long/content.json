@@ -1,0 +1,360 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "MTD",
+ "company": "Mettler-Toledo International",
+ "date": "2026-12-14",
+ "numbers": {
+  "price": 1669.489990234375,
+  "fair_value": 844.7426899631254,
+  "margin_price": 624.6364789185825,
+  "upside_pct": -49.40115275297132,
+  "confidence": 82,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Mettler-Toledo",
+   "name2": "International",
+   "size": 100,
+   "sub": "US: MTD • Health Care",
+   "date": "Data as of 14 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$1,669"
+    ],
+    [
+     "Market cap",
+     "$33.2B"
+    ],
+    [
+     "P/E ratio",
+     "35.9×"
+    ],
+    [
+     "ROE",
+     "—"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $852M / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$765",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 9.2%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$1,001",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$421",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$551",
+     "h": 0.426
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$767",
+     "h": 0.593
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$1,294",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 845.0,
+   "decimals": 0,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$1,669",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$845",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-49%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (26%)",
+     "$625",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "82/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 1669.489990234375,
+   "p10": 609.3893372565742,
+   "p50": 764.1097179275254,
+   "p90": 995.1149345029044,
+   "labels": [
+    "$609",
+    "$764",
+    "$995"
+   ],
+   "priceLabel": "Price $1,669",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "0%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 13.5% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a registered financial adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello and welcome to Stocks FairScope. Today we take a detailed look at Mettler-Toledo International, listed on the US as MTD. First, let's understand the business, and then we'll work out its fair value.",
+  "Mettler-Toledo International Inc. manufactures and supplies precision instruments and services in the Americas, Europe, Asia, and internationally. It operates through five segments: U.S. Operations, Swiss Operations, Western European Operations, Chinese Operations, and Other Operations.",
+  "Mettler-Toledo International is in the Healthcare sector, in the Health Care industry. It is headquartered in Greifensee, Switzerland, and employs about 16,600 people. Its market capitalisation is about 33.2 billion dollars.",
+  "Over the last 4 years, revenue moved from 3.9 billion dollars to 4.0 billion dollars, a compound growth of about 0.9 percent a year. Net profit moved from 873 million dollars to 869 million dollars.",
+  "The share trades at 1669 dollars, between a 52 week low of 1023 and a high of 1807. The P E ratio is 35.9, and price to book is 427.6., with an operating margin of 28 percent and a net margin of 22 percent. Total debt is 2.0 billion dollars, against cash of 52 million dollars.",
+  "Now, the fair value. FairScope uses 3 valuation methods. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 9.2 percent. It gives 765 dollars, with a weight of 50 percent. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 1,001 dollars, with a weight of 30 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 421 dollars, with a weight of 20 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 551 dollars. The base case gives 767, and the bull case 1294. Weighting all three, the fair value comes to about 845 dollars.",
+  "So the market price is about 98 percent above our fair value estimate. The safety-buffer price, which includes a margin of safety, is 625 dollars. The confidence score of this valuation is 82 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 764 dollars, with most results between 609 and 995. In 0% of the runs, value came out above today's price. And a reverse D C F shows that today's price implies about 13.5 percent yearly growth.",
+  "To sum up: Mettler-Toledo International trades at 1669 dollars, against a fair value estimate of about 845 dollars, and a safety-buffer price of 625 dollars. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a registered financial adviser before investing. For a detailed PDF report on your stock, message me. And if you found this useful, like and subscribe to Stocks FairScope."
+ ],
+ "youtube": {
+  "title": "Mettler-Toledo International fair value: business, financials #MTD #FairValue #StockMarket",
+  "description": "#MTD #MettlerToledoInternational #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: Mettler-Toledo International (MTD)\nData as of 14 December 2026\n\n• Price: $1,669\n• Fair value (estimate): $845\n• Safety-buffer price: $625\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a registered financial adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "MTD",
+   "Mettler-Toledo International"
+  ]
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does Mettler-Toledo International do?",
+   "text": "Mettler-Toledo International Inc. manufactures and supplies precision instruments and services in the Americas, Europe, Asia, and internationally. It operates through five segments: U.S. Operations, Swiss Operations, Western European Operations, Chinese Operations, and Other Operations."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Healthcare"
+    ],
+    [
+     "Industry",
+     "Health Care"
+    ],
+    [
+     "Headquarters",
+     "Greifensee, Switzerland"
+    ],
+    [
+     "Employees",
+     "16,600"
+    ],
+    [
+     "Market cap",
+     "$33.2B"
+    ],
+    [
+     "US",
+     "MTD"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2022",
+     "rev": "$3.9B",
+     "net": "$873M",
+     "hr": 0.974,
+     "hn": 0.217
+    },
+    {
+     "year": "2023",
+     "rev": "$3.8B",
+     "net": "$789M",
+     "hr": 0.941,
+     "hn": 0.196
+    },
+    {
+     "year": "2024",
+     "rev": "$3.9B",
+     "net": "$863M",
+     "hr": 0.962,
+     "hn": 0.214
+    },
+    {
+     "year": "2025",
+     "rev": "$4.0B",
+     "net": "$869M",
+     "hr": 1.0,
+     "hn": 0.216
+    }
+   ],
+   "note": "Revenue growth: 0.9% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "$1,669"
+    ],
+    [
+     "P/E ratio",
+     "35.9×"
+    ],
+    [
+     "Price / book",
+     "427.6×"
+    ],
+    [
+     "ROE",
+     "—"
+    ],
+    [
+     "Operating margin",
+     "28%"
+    ],
+    [
+     "Net margin",
+     "22%"
+    ],
+    [
+     "Total debt",
+     "$2.0B"
+    ],
+    [
+     "Cash",
+     "$52M"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "$1,669"
+    ],
+    [
+     "Fair value",
+     "$845"
+    ],
+    [
+     "Upside",
+     "-49%"
+    ],
+    [
+     "Safety-buffer price",
+     "$625"
+    ]
+   ],
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": []
+}
