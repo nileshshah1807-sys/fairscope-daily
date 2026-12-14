@@ -1,0 +1,207 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "MPHASIS",
+ "company": "Mphasis",
+ "date": "2026-12-14",
+ "numbers": {
+  "price": 2441.60009765625,
+  "fair_value": 1933.7942949756707,
+  "margin_price": 1363.6084150359377,
+  "upside_pct": -20.798074310696258,
+  "confidence": 73,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Mphasis",
+   "name2": "",
+   "size": 150,
+   "sub": "NSE: MPHASIS • Information Technology",
+   "date": "Data as of 14 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹2,442"
+    ],
+    [
+     "Market cap",
+     "₹46,756 Cr"
+    ],
+    [
+     "P/E ratio",
+     "23.0×"
+    ],
+    [
+     "ROE",
+     "18%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹1,698 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹1,572",
+     "weight": 0.55,
+     "why": "Weight 55% • future cash flows, WACC 11.9%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹2,586",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹842",
+     "weight": 0.1,
+     "why": "Weight 10% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹1,499",
+     "h": 0.593
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹1,854",
+     "h": 0.733
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹2,528",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 1934.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹2,442",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹1,934",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-21%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (29%)",
+     "₹1,364",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "73/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 2441.60009765625,
+   "p10": 1543.6253913602661,
+   "p50": 1843.3198589248323,
+   "p90": 2304.6214597997696,
+   "labels": [
+    "₹1,544",
+    "₹1,843",
+    "₹2,305"
+   ],
+   "priceLabel": "Price ₹2,442",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "6%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 15.3% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is Mphasis.",
+  "Price 2442 rupees, market cap 46756 crore rupees, P E ratio 23, R O E 18 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 55 percent.",
+  "Bear case value 1499, bull case 2528, and the weighted fair value is 1934 rupees.",
+  "So the price is 26 percent above fair value. The safety-buffer price is 1364 rupees.",
+  "Out of 2000 simulations, 6 percent put the value above the price. Today's price implies 15.3 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "Mphasis: what is its fair value? | Stocks FairScope #MPHASIS #FairValue #shorts",
+  "description": "#MPHASIS #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: Mphasis (NSE: MPHASIS)\nData as of 14 December 2026\n\n• Price: ₹2,442\n• Fair value (estimate): ₹1,934\n• Safety-buffer price: ₹1,364\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nBagmane Tech Park, Bangalore (2024) 18.jpg - Gpkp - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bagmane_Tech_Park,_Bangalore_(2024)_18.jpg\nMphasis-cv-raman-nagar-bangalore.jpg - unknown - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Mphasis-cv-raman-nagar-bangalore.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "MPHASIS",
+   "Mphasis"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bagmane_Tech_Park%2C_Bangalore_%282024%29_18.jpg/1920px-Bagmane_Tech_Park%2C_Bangalore_%282024%29_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bagmane Tech Park, Bangalore (2024) 18.jpg - Gpkp - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bagmane_Tech_Park,_Bangalore_(2024)_18.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mphasis-cv-raman-nagar-bangalore.jpg/1920px-Mphasis-cv-raman-nagar-bangalore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Mphasis-cv-raman-nagar-bangalore.jpg - unknown - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Mphasis-cv-raman-nagar-bangalore.jpg",
+   "file": "company/p2.jpg"
+  }
+ ]
+}
