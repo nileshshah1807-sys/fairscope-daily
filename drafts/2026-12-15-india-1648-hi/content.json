@@ -1,0 +1,202 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "vibrant",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "AUBANK",
+ "company": "AU Small Finance Bank",
+ "date": "2026-12-15",
+ "numbers": {
+  "price": 956.7000122070312,
+  "fair_value": 812.8903088924326,
+  "margin_price": 566.5220152742645,
+  "upside_pct": -15.031849219155024,
+  "confidence": 72,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "आज का शेयर • फेयर वैल्यू विश्लेषण",
+   "name1": "AU Small",
+   "name2": "Finance Bank",
+   "size": 100,
+   "sub": "NSE: AUBANK • Financial Services",
+   "date": "15 दिसंबर 2026 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹957"
+    ],
+    [
+     "मार्केट कैप",
+     "₹77,789 Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "228.0×"
+    ],
+    [
+     "ROE",
+     "22%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹4,918 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹1,209",
+     "weight": 0.5,
+     "why": "वज़न 50% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹306",
+     "weight": 0.35,
+     "why": "वज़न 35% • भविष्य के कैश फ्लो, WACC 13.0%"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹615",
+     "weight": 0.15,
+     "why": "वज़न 15% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹755",
+     "h": 0.848
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹804",
+     "h": 0.903
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹890",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 813.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव फेयर वैल्यू से ऊपर है ⚠️"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹957",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹813",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "-15%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (30%)",
+     "₹567",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "72/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 956.7000122070312,
+   "p10": 688.175207963388,
+   "p50": 805.1413721592955,
+   "p90": 944.940264043088,
+   "labels": [
+    "₹688",
+    "₹805",
+    "₹945"
+   ],
+   "priceLabel": "भाव ₹957",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "8%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव 40.3% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+    "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।"
+   ],
+   "bold": "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।",
+   "cta1": "अपने शेयर की फेयर वैल्यू की विस्तृत PDF रिपोर्ट चाहिए?",
+   "cta2": "मुझे मैसेज करें 📩"
+  }
+ },
+ "narration": [
+  "नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर, AU Small Finance Bank।",
+  "भाव 957 रुपये, मार्केट कैप 77789 करोड़ रुपये, P/E 228, ROE 22 प्रतिशत।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और पीयर तुलना को सबसे ज़्यादा, 50 प्रतिशत वज़न देता है।",
+  "मंदी में वैल्यू 755, तेजी में 890, और वेटेड फेयर वैल्यू 813 रुपये।",
+  "यानी भाव फेयर वैल्यू से 18 प्रतिशत ऊपर है। सेफ्टी बफर भाव 567 रुपये है।",
+  "2000 सिमुलेशन में से 8 प्रतिशत में वैल्यू भाव से ऊपर। भाव 40.3 प्रतिशत सालाना ग्रोथ मान रहा है।",
+  "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।"
+ ],
+ "youtube": {
+  "title": "AU Small Finance Bank की फेयर वैल्यू कितनी? | Stocks FairScope #AUBANK #FairValue #shorts",
+  "description": "#AUBANK #AUSmallFinanceBank #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\nशेयर की सही कीमत जानें! 📊\nआज का शेयर: AU Small Finance Bank (NSE: AUBANK)\n15 दिसंबर 2026 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹957\n• फेयर वैल्यू (अनुमान): ₹813\n• सेफ्टी बफर भाव: ₹567\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं। फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है। निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।\n\nPhoto credits (Wikimedia Commons):\nAubank.jpg - Mohancy - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Aubank.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "AUBANK",
+   "AU Small Finance Bank"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Aubank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Aubank.jpg - Mohancy - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Aubank.jpg",
+   "file": "company/p1.jpg"
+  }
+ ]
+}
