@@ -1,0 +1,202 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "AUBANK",
+ "company": "AU Small Finance Bank",
+ "date": "2026-12-15",
+ "numbers": {
+  "price": 956.7000122070312,
+  "fair_value": 812.8903088924326,
+  "margin_price": 566.5220152742645,
+  "upside_pct": -15.031849219155024,
+  "confidence": 72,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "AU Small",
+   "name2": "Finance Bank",
+   "size": 100,
+   "sub": "NSE: AUBANK • Financial Services",
+   "date": "Data as of 15 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹957"
+    ],
+    [
+     "Market cap",
+     "₹77,789 Cr"
+    ],
+    [
+     "P/E ratio",
+     "228.0×"
+    ],
+    [
+     "ROE",
+     "22%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹4,918 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "Peer multiples",
+     "value": "₹1,209",
+     "weight": 0.5,
+     "why": "Weight 50% • compared with similar companies"
+    },
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹306",
+     "weight": 0.35,
+     "why": "Weight 35% • future cash flows, WACC 13.0%"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹615",
+     "weight": 0.15,
+     "why": "Weight 15% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹755",
+     "h": 0.848
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹804",
+     "h": 0.903
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹890",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 813.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹957",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹813",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-15%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (30%)",
+     "₹567",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "72/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 956.7000122070312,
+   "p10": 688.175207963388,
+   "p50": 805.1413721592955,
+   "p90": 944.940264043088,
+   "labels": [
+    "₹688",
+    "₹805",
+    "₹945"
+   ],
+   "priceLabel": "Price ₹957",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "8%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 40.3% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello! Today's stock on Stocks FairScope is AU Small Finance Bank.",
+  "Price 957 rupees, market cap 77789 crore rupees, P E ratio 228, R O E 22 percent.",
+  "FairScope uses 3 valuation methods, and gives peer comparison the most weight, 50 percent.",
+  "Bear case value 755, bull case 890, and the weighted fair value is 813 rupees.",
+  "So the price is 18 percent above fair value. The safety-buffer price is 567 rupees.",
+  "Out of 2000 simulations, 8 percent put the value above the price. Today's price implies 40.3 percent yearly growth.",
+  "This is for education only, not investment advice. For a detailed PDF report on your stock, message me."
+ ],
+ "youtube": {
+  "title": "AU Small Finance Bank: what is its fair value? | Stocks FairScope #AUBANK #FairValue #shorts",
+  "description": "#AUBANK #AUSmallFinanceBank #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: AU Small Finance Bank (NSE: AUBANK)\nData as of 15 December 2026\n\n• Price: ₹957\n• Fair value (estimate): ₹813\n• Safety-buffer price: ₹567\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nAubank.jpg - Mohancy - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Aubank.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "AUBANK",
+   "AU Small Finance Bank"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Aubank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Aubank.jpg - Mohancy - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Aubank.jpg",
+   "file": "company/p1.jpg"
+  }
+ ]
+}
