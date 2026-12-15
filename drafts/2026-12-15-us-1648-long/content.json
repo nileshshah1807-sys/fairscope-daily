@@ -1,0 +1,396 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "BAC",
+ "company": "Bank of America",
+ "date": "2026-12-15",
+ "numbers": {
+  "price": 44.2599983215332,
+  "fair_value": 42.91946188163698,
+  "margin_price": 33.72825945487088,
+  "upside_pct": -3.0287765267357325,
+  "confidence": 81,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "Bank of",
+   "name2": "America",
+   "size": 150,
+   "sub": "US: BAC • Financials",
+   "date": "Data as of 15 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$44.26"
+    ],
+    [
+     "Market cap",
+     "$305.4B"
+    ],
+    [
+     "P/E ratio",
+     "10.6×"
+    ],
+    [
+     "ROE",
+     "11%"
+    ]
+   ],
+   "note": "",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "Peer multiples",
+     "value": "$37.53",
+     "weight": 0.5,
+     "why": "Weight 50% • compared with similar companies"
+    },
+    {
+     "name": "DCF (cash flow)",
+     "value": "$44.71",
+     "weight": 0.35,
+     "why": "Weight 35% • future cash flows, WACC 9.8%"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$44.42",
+     "weight": 0.15,
+     "why": "Weight 15% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$35.88",
+     "h": 0.669
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$41.08",
+     "h": 0.766
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$53.64",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 42.92,
+   "decimals": 2,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$44.26",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$42.92",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-3%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (21%)",
+     "$33.73",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "81/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 44.2599983215332,
+   "p10": 35.97102141407303,
+   "p50": 41.68401695462537,
+   "p90": 49.81301159037611,
+   "labels": [
+    "$35.97",
+    "$41.68",
+    "$49.81"
+   ],
+   "priceLabel": "Price $44.26",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "32%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 7.9% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a registered financial adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello and welcome to Stocks FairScope. Today we take a detailed look at Bank of America, listed on the US as BAC. First, let's understand the business, and then we'll work out its fair value.",
+  "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans.",
+  "Bank of America is in the Financial Services sector, in the Financials industry. It is headquartered in Charlotte, United States, and employs about 210,000 people. Its market capitalisation is about 305.4 billion dollars.",
+  "Over the last 4 years, revenue moved from 95.0 billion dollars to 113.1 billion dollars, a compound growth of about 6.0 percent a year. Net profit moved from 27.5 billion dollars to 30.5 billion dollars.",
+  "The share trades at 44.26 dollars, between a 52 week low of 44.20 and a high of 65.23. The P E ratio is 10.6, and price to book is 1.1. Return on equity is 11 percent, with an operating margin of 35 percent and a net margin of 28 percent. Total debt is 759.2 billion dollars, against cash of 820.7 billion dollars.",
+  "Now, the fair value. FairScope uses 3 valuation methods. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 37.53 dollars, with a weight of 50 percent. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 9.8 percent. It gives 44.71 dollars, with a weight of 35 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 44.42 dollars, with a weight of 15 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 35.88 dollars. The base case gives 41.08, and the bull case 53.64. Weighting all three, the fair value comes to about 42.92 dollars.",
+  "So the market price is about 3 percent above our fair value estimate. The safety-buffer price, which includes a margin of safety, is 33.73 dollars. The confidence score of this valuation is 81 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 41.68 dollars, with most results between 35.97 and 49.81. In 32% of the runs, value came out above today's price. And a reverse D C F shows that today's price implies about 7.9 percent yearly growth.",
+  "To sum up: Bank of America trades at 44.26 dollars, against a fair value estimate of about 42.92 dollars, and a safety-buffer price of 33.73 dollars. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a registered financial adviser before investing. For a detailed PDF report on your stock, message me. And if you found this useful, like and subscribe to Stocks FairScope."
+ ],
+ "youtube": {
+  "title": "Bank of America fair value: business, financials & valuation explained #BAC #FairValue #StockMarket",
+  "description": "#BAC #BankofAmerica #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: Bank of America (BAC)\nData as of 15 December 2026\n\n• Price: $44.26\n• Fair value (estimate): $42.92\n• Safety-buffer price: $33.73\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a registered financial adviser before investing.\n\nPhoto credits (Wikimedia Commons):\n69 State Street plaques, Albany, New York.jpg - Kenneth C. Zirkel - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:69_State_Street_plaques,_Albany,_New_York.jpg\nBank of America, Loop 410, San Antonio, TX IMG 7852.JPG - Billy Hathorn - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bank_of_America,_Loop_410,_San_Antonio,_TX_IMG_7852.JPG\nBank of America - Near Northeast.JPG - AgnosticPreachersKid - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bank_of_America_-_Near_Northeast.JPG\nBank of America LA Pride 2011.jpg - Danlev / Dan Leveille - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bank_of_America_LA_Pride_2011.jpg\nBank of America Stadium.jpg - Photo by Capt. Wayne Capps, USAFR - Public domain - https://commons.wikimedia.org/wiki/File:Bank_of_America_Stadium.jpg\nBank of America footprint 2026-02.png - BrendanM127 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_America_footprint_2026-02.png\nPorter Ranch Bank of America.jpg - Coolcaesar at en.wikipedia - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Porter_Ranch_Bank_of_America.jpg\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "BAC",
+   "Bank of America"
+  ]
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does Bank of America do?",
+   "text": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Financial Services"
+    ],
+    [
+     "Industry",
+     "Financials"
+    ],
+    [
+     "Headquarters",
+     "Charlotte, United States"
+    ],
+    [
+     "Employees",
+     "210,000"
+    ],
+    [
+     "Market cap",
+     "$305.4B"
+    ],
+    [
+     "US",
+     "BAC"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2022",
+     "rev": "$95.0B",
+     "net": "$27.5B",
+     "hr": 0.84,
+     "hn": 0.243
+    },
+    {
+     "year": "2023",
+     "rev": "$102.8B",
+     "net": "$26.3B",
+     "hr": 0.909,
+     "hn": 0.233
+    },
+    {
+     "year": "2024",
+     "rev": "$105.9B",
+     "net": "$27.0B",
+     "hr": 0.936,
+     "hn": 0.238
+    },
+    {
+     "year": "2025",
+     "rev": "$113.1B",
+     "net": "$30.5B",
+     "hr": 1.0,
+     "hn": 0.27
+    }
+   ],
+   "note": "Revenue growth: 6.0% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "$44.26"
+    ],
+    [
+     "P/E ratio",
+     "10.6×"
+    ],
+    [
+     "Price / book",
+     "1.1×"
+    ],
+    [
+     "ROE",
+     "11%"
+    ],
+    [
+     "Operating margin",
+     "35%"
+    ],
+    [
+     "Net margin",
+     "28%"
+    ],
+    [
+     "Total debt",
+     "$759.2B"
+    ],
+    [
+     "Cash",
+     "$820.7B"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "$44.26"
+    ],
+    [
+     "Fair value",
+     "$42.92"
+    ],
+    [
+     "Upside",
+     "-3%"
+    ],
+    [
+     "Safety-buffer price",
+     "$33.73"
+    ]
+   ],
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/69_State_Street_plaques%2C_Albany%2C_New_York.jpg/1920px-69_State_Street_plaques%2C_Albany%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "69 State Street plaques, Albany, New York.jpg - Kenneth C. Zirkel - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:69_State_Street_plaques,_Albany,_New_York.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bank_of_America%2C_Loop_410%2C_San_Antonio%2C_TX_IMG_7852.JPG/1920px-Bank_of_America%2C_Loop_410%2C_San_Antonio%2C_TX_IMG_7852.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of America, Loop 410, San Antonio, TX IMG 7852.JPG - Billy Hathorn - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bank_of_America,_Loop_410,_San_Antonio,_TX_IMG_7852.JPG",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bank_of_America_-_Near_Northeast.JPG/1920px-Bank_of_America_-_Near_Northeast.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of America - Near Northeast.JPG - AgnosticPreachersKid - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bank_of_America_-_Near_Northeast.JPG",
+   "file": "company/p3.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bank_of_America_LA_Pride_2011.jpg/1920px-Bank_of_America_LA_Pride_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of America LA Pride 2011.jpg - Danlev / Dan Leveille - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bank_of_America_LA_Pride_2011.jpg",
+   "file": "company/p4.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bank_of_America_Stadium.jpg/1920px-Bank_of_America_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of America Stadium.jpg - Photo by Capt. Wayne Capps, USAFR - Public domain - https://commons.wikimedia.org/wiki/File:Bank_of_America_Stadium.jpg",
+   "file": "company/p5.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bank_of_America_footprint_2026-02.png/1920px-Bank_of_America_footprint_2026-02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of America footprint 2026-02.png - BrendanM127 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_America_footprint_2026-02.png",
+   "file": "company/p6.png"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Porter_Ranch_Bank_of_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Porter Ranch Bank of America.jpg - Coolcaesar at en.wikipedia - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Porter_Ranch_Bank_of_America.jpg",
+   "file": "company/p7.jpg"
+  }
+ ]
+}
