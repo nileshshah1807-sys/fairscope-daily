@@ -1,0 +1,366 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "AUBANK",
+ "company": "AU Small Finance Bank",
+ "date": "2026-12-15",
+ "numbers": {
+  "price": 956.7000122070312,
+  "fair_value": 812.8903088924326,
+  "margin_price": 566.5220152742645,
+  "upside_pct": -15.031849219155024,
+  "confidence": 72,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Stock of the day • Fair value",
+   "name1": "AU Small",
+   "name2": "Finance Bank",
+   "size": 100,
+   "sub": "NSE: AUBANK • Financial Services",
+   "date": "Data as of 15 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹957"
+    ],
+    [
+     "Market cap",
+     "₹77,789 Cr"
+    ],
+    [
+     "P/E ratio",
+     "228.0×"
+    ],
+    [
+     "ROE",
+     "22%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹4,918 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "Peer multiples",
+     "value": "₹1,209",
+     "weight": 0.5,
+     "why": "Weight 50% • compared with similar companies"
+    },
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹306",
+     "weight": 0.35,
+     "why": "Weight 35% • future cash flows, WACC 13.0%"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹615",
+     "weight": 0.15,
+     "why": "Weight 15% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹755",
+     "h": 0.848
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹804",
+     "h": 0.903
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹890",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 813.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹957",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹813",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-15%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (30%)",
+     "₹567",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "72/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 956.7000122070312,
+   "p10": 688.175207963388,
+   "p50": 805.1413721592955,
+   "p90": 944.940264043088,
+   "labels": [
+    "₹688",
+    "₹805",
+    "₹945"
+   ],
+   "priceLabel": "Price ₹957",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "8%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 40.3% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Want a detailed PDF fair-value report on your stock?",
+   "cta2": "Message me 📩"
+  }
+ },
+ "narration": [
+  "Hello and welcome to Stocks FairScope. Today we take a detailed look at AU Small Finance Bank, listed on the NSE as AUBANK. First, let's understand the business, and then we'll work out its fair value.",
+  "AU Small Finance Bank Limited provides various banking and financial services in India. The company operates through Treasury, Retail Banking, Wholesale Banking, and Other Banking Operations segments. It offers savings, NRI, corporate salary, senior citizen, women and family, minor, current, premium banking, special offerings, RERA and escrow, collection, share capital and dividend, EXIM, institution current, government banking, Forex, SNRR, and grouping of business and personal accounts; and fixed, recurring, FCNR, and green fixed deposits.",
+  "AU Small Finance Bank is in the Financial Services sector. It is headquartered in Mumbai, India, and employs about 59,207 people. Its market capitalisation is about 77789 crore rupees.",
+  "Over the last 4 years, revenue moved from 5460 crore rupees to 12097 crore rupees, a compound growth of about 30.4 percent a year. Net profit moved from 1428 crore rupees to 2641 crore rupees.",
+  "The share trades at 957 rupees, between a 52 week low of 832 and a high of 1145. The P E ratio is 228.0, and price to book is 3.3. Return on equity is 22 percent, with an operating margin of 35 percent and a net margin of 26 percent. Total debt is 14239 crore rupees, against cash of 10865 crore rupees.",
+  "Now, the fair value. FairScope uses 3 valuation methods. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 1,209 rupees, with a weight of 50 percent. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 13.0 percent. It gives 306 rupees, with a weight of 35 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 615 rupees, with a weight of 15 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 755 rupees. The base case gives 804, and the bull case 890. Weighting all three, the fair value comes to about 813 rupees.",
+  "So the market price is about 18 percent above our fair value estimate. The safety-buffer price, which includes a margin of safety, is 567 rupees. The confidence score of this valuation is 72 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 805 rupees, with most results between 688 and 945. In 8% of the runs, value came out above today's price. And a reverse D C F shows that today's price implies about 40.3 percent yearly growth.",
+  "To sum up: AU Small Finance Bank trades at 957 rupees, against a fair value estimate of about 813 rupees, and a safety-buffer price of 567 rupees. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a SEBI registered adviser before investing. For a detailed PDF report on your stock, message me. And if you found this useful, like and subscribe to Stocks FairScope."
+ ],
+ "youtube": {
+  "title": "AU Small Finance Bank fair value: business, financials & valuation #AUBANK #FairValue #StockMarket",
+  "description": "#AUBANK #AUSmallFinanceBank #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\nWhat is a stock really worth? 📊\nToday's stock: AU Small Finance Bank (NSE: AUBANK)\nData as of 15 December 2026\n\n• Price: ₹957\n• Fair value (estimate): ₹813\n• Safety-buffer price: ₹567\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nAubank.jpg - Mohancy - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Aubank.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "AUBANK",
+   "AU Small Finance Bank"
+  ]
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does AU Small Finance Bank do?",
+   "text": "AU Small Finance Bank Limited provides various banking and financial services in India. The company operates through Treasury, Retail Banking, Wholesale Banking, and Other Banking Operations segments. It offers savings, NRI, corporate salary, senior citizen, women and family, minor, current, premium banking, special offerings, RERA and escrow, collection, share capital and dividend, EXIM, institution current, government banking, Forex, SNRR, and grouping of business and personal accounts; and fixed, recurring, FCNR, and green fixed deposits."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Financial Services"
+    ],
+    [
+     "Industry",
+     "Financial Services"
+    ],
+    [
+     "Headquarters",
+     "Mumbai, India"
+    ],
+    [
+     "Employees",
+     "59,207"
+    ],
+    [
+     "Market cap",
+     "₹77,789 Cr"
+    ],
+    [
+     "NSE",
+     "AUBANK"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2023",
+     "rev": "₹5,460 Cr",
+     "net": "₹1,428 Cr",
+     "hr": 0.451,
+     "hn": 0.118
+    },
+    {
+     "year": "2024",
+     "rev": "₹6,856 Cr",
+     "net": "₹1,535 Cr",
+     "hr": 0.567,
+     "hn": 0.127
+    },
+    {
+     "year": "2025",
+     "rev": "₹10,542 Cr",
+     "net": "₹2,106 Cr",
+     "hr": 0.871,
+     "hn": 0.174
+    },
+    {
+     "year": "2026",
+     "rev": "₹12,097 Cr",
+     "net": "₹2,641 Cr",
+     "hr": 1.0,
+     "hn": 0.218
+    }
+   ],
+   "note": "Revenue growth: 30.4% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "₹957"
+    ],
+    [
+     "P/E ratio",
+     "228.0×"
+    ],
+    [
+     "Price / book",
+     "3.3×"
+    ],
+    [
+     "ROE",
+     "22%"
+    ],
+    [
+     "Operating margin",
+     "35%"
+    ],
+    [
+     "Net margin",
+     "26%"
+    ],
+    [
+     "Total debt",
+     "₹14,239 Cr"
+    ],
+    [
+     "Cash",
+     "₹10,865 Cr"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "₹957"
+    ],
+    [
+     "Fair value",
+     "₹813"
+    ],
+    [
+     "Upside",
+     "-15%"
+    ],
+    [
+     "Safety-buffer price",
+     "₹567"
+    ]
+   ],
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Aubank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Aubank.jpg - Mohancy - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Aubank.jpg",
+   "file": "company/p1.jpg"
+  }
+ ]
+}
