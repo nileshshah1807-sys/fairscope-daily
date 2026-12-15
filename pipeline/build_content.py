@@ -4,7 +4,7 @@
 
 APP_DIR must point at a checkout of the stocks-fairscope app (its engine does the valuation).
 Writes drafts/<ID>-<lang>/content.json for each language in config (env ID; env LANGS=gu,hi limits them)
-and prints each draft folder name. Without SYMBOL a random stock from the market's list is used (skipping ones in pipeline/history.csv).
+and prints each draft folder name. Without SYMBOL the stock moving most on high volume today is used (skipping ones made in the last 30 days).
 """
 import csv
 import json
@@ -90,9 +90,22 @@ def load_list(market: str) -> list[dict]:
         return list(csv.DictReader(f))
 
 
-def used_symbols() -> set[str]:
+def used_symbols(days: int = 30) -> set[str]:
+    """Stocks made in the last `days` days (a stock in the news again later may come back)."""
     p = ROOT / "pipeline" / "history.csv"
-    return {line.split(",")[1] for line in p.read_text(encoding="utf-8").splitlines()[1:] if line} if p.exists() else set()
+    cutoff = (datetime.now(IST) - timedelta(days=days)).strftime("%Y-%m-%d")
+    rows = [line.split(",") for line in p.read_text(encoding="utf-8").splitlines()[1:] if line] if p.exists() else []
+    return {r[1] for r in rows if r[0] >= cutoff}
+
+
+def trending(market: str, pool: list[dict]) -> list[dict]:
+    """Pool ordered by how much it is in the news: last day's price move x volume against its 1-month average."""
+    import yfinance as yf
+    yahoo = {(r["symbol"] + ".NS" if market == "india" else r["symbol"].replace(".", "-")): r for r in pool}
+    df = yf.download(list(yahoo), period="1mo", progress=False, auto_adjust=True, threads=True)
+    close, vol = df["Close"].ffill(), df["Volume"]
+    score = ((close.iloc[-1] / close.iloc[-2] - 1).abs() * (vol.iloc[-1] / vol.iloc[:-1].mean())).dropna()
+    return [yahoo[s] for s in score.sort_values(ascending=False).index]
 
 
 def acceptable(r) -> str:
@@ -117,7 +130,13 @@ def value(market: str, symbol: str | None):
     else:
         used = used_symbols()
         pool = [r for r in rows if r["symbol"] not in used] or rows
-        candidates = random.sample(pool, min(8, len(pool)))  # near the end of the list fewer than 8 are left
+        try:
+            hot = trending(market, pool)[:8]  # stocks people are searching for today
+            print("trending: " + ", ".join(r["symbol"] for r in hot), file=sys.stderr)
+        except Exception as exc:  # no price data: fall back to random picks
+            print(f"trending failed: {exc}", file=sys.stderr)
+            hot = []
+        candidates = hot + random.sample(pool, min(8, len(pool)))  # random ones only if no trending stock passes the checks
     engine_market = "NSE" if market == "india" else "US"
     for row in candidates:
         try:
@@ -192,6 +211,15 @@ def build(market: str, row: dict, r, lang: str) -> dict:
 
     U, P = f.unit(), f.spoken
     over = (price / fv - 1) * 100
+    above = case == "above_fv"
+    # hook: a question with the number, shown and spoken in the first 2 seconds (same numbers as the verdict)
+    hook = t(f"ભાવ ફેર વેલ્યુથી {over:.0f}% વધુ?" if above else f"ફેર વેલ્યુ ભાવથી {up:.0f}% વધુ?",
+             f"Price {over:.0f}% above fair value?" if above else f"Fair value {up:.0f}% above price?",
+             f"भाव फेयर वैल्यू से {over:.0f}% ज़्यादा?" if above else f"फेयर वैल्यू भाव से {up:.0f}% ज़्यादा?")
+    hook_sp = t(f"શું {name}નો ભાવ ફેર વેલ્યુથી {over:.0f} ટકા વધુ છે? ચાલો જોઈએ." if above else f"શું {name}ની ફેર વેલ્યુ ભાવથી {up:.0f} ટકા વધુ છે? ચાલો જોઈએ.",
+                f"Is {name} trading {over:.0f} percent above its fair value? Let's find out." if above else f"Is the fair value of {name} {up:.0f} percent above its price? Let's find out.",
+                f"क्या {name} का भाव फेयर वैल्यू से {over:.0f} प्रतिशत ज़्यादा है? आइए देखें।" if above else f"क्या {name} की फेयर वैल्यू भाव से {up:.0f} प्रतिशत ज़्यादा है? आइए देखें।")
+    ask = t("હવે કયા શેરની ફેર વેલ્યુ જોઈએ? કોમેન્ટમાં લખો.", "Which stock should I value next? Tell me in the comments.", "अगले किस शेयर की फेयर वैल्यू देखें? कमेंट में बताएं।")
     if lang == "gu":
         verdict_line = {
             "below_buffer": f"એટલે ફેર વેલ્યુ ભાવથી {up:.0f} ટકા ઉપર, અને ભાવ સેફ્ટી બફર ભાવ {P(mp)} રૂપિયાથી પણ નીચે છે.",
@@ -201,13 +229,13 @@ def build(market: str, row: dict, r, lang: str) -> dict:
         stats_sp = [f"માર્કેટ કેપ {mcap_sp}" if mcap_sp else "", f"P/E {d.trailing_pe:.0f}" if d.trailing_pe else "",
                     f"ROE {d.return_on_equity * 100:.0f} ટકા" if d.return_on_equity is not None else ""]
         narration = [
-            f"નમસ્તે! સ્ટોક્સ ફેરસ્કોપમાં આજનો શેર, {name}.",
+            hook_sp,
             ", ".join([f"ભાવ {P(price)} રૂપિયા"] + [x for x in stats_sp if x]) + ".",
             f"ફેરસ્કોપ {len(items)} પદ્ધતિથી વેલ્યુ કાઢે છે, અને {methods[0][3]}ને સૌથી વધુ, {methods[0][1] / wsum * 100:.0f} ટકા વજન આપે છે.",
             f"મંદીમાં વેલ્યુ {P(sv[0])}, તેજીમાં {P(sv[2])}, અને વેઇટેડ ફેર વેલ્યુ {P(fv)} રૂપિયા.",
             verdict_line,
             f"{n} સિમ્યુલેશનમાંથી {prob} ટકામાં વેલ્યુ ભાવથી ઉપર." + (f" ભાવ {rdcf * 100:.1f} ટકા વાર્ષિક ગ્રોથ માની રહ્યો છે." if rdcf is not None else ""),
-            "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. વિગતવાર પીડીએફ રિપોર્ટ માટે, મને મેસેજ કરો.",
+            "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. " + ask,
         ]
     elif lang == "hi":
         verdict_line = {
@@ -218,13 +246,13 @@ def build(market: str, row: dict, r, lang: str) -> dict:
         stats_sp = [f"मार्केट कैप {mcap_sp}" if mcap_sp else "", f"P/E {d.trailing_pe:.0f}" if d.trailing_pe else "",
                     f"ROE {d.return_on_equity * 100:.0f} प्रतिशत" if d.return_on_equity is not None else ""]
         narration = [
-            f"नमस्ते! स्टॉक्स फेयरस्कोप में आज का शेयर, {name}।",
+            hook_sp,
             ", ".join([f"भाव {P(price)} रुपये"] + [x for x in stats_sp if x]) + "।",
             f"फेयरस्कोप {len(items)} तरीकों से वैल्यू निकालता है, और {methods[0][3]} को सबसे ज़्यादा, {methods[0][1] / wsum * 100:.0f} प्रतिशत वज़न देता है।",
             f"मंदी में वैल्यू {P(sv[0])}, तेजी में {P(sv[2])}, और वेटेड फेयर वैल्यू {P(fv)} रुपये।",
             verdict_line,
             f"{n} सिमुलेशन में से {prob} प्रतिशत में वैल्यू भाव से ऊपर।" + (f" भाव {rdcf * 100:.1f} प्रतिशत सालाना ग्रोथ मान रहा है।" if rdcf is not None else ""),
-            "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। विस्तृत पीडीएफ रिपोर्ट के लिए, मुझे मैसेज करें।",
+            "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। " + ask,
         ]
     else:
         verdict_line = {
@@ -235,13 +263,13 @@ def build(market: str, row: dict, r, lang: str) -> dict:
         stats_sp = [f"market cap {mcap_sp}" if mcap_sp else "", f"P E ratio {d.trailing_pe:.0f}" if d.trailing_pe else "",
                     f"R O E {d.return_on_equity * 100:.0f} percent" if d.return_on_equity is not None else ""]
         narration = [
-            f"Hello! Today's stock on Stocks FairScope is {name}.",
+            hook_sp,
             ", ".join([f"Price {P(price)} {U}"] + [x for x in stats_sp if x]) + ".",
             f"FairScope uses {len(items)} valuation methods, and gives {methods[0][3]} the most weight, {methods[0][1] / wsum * 100:.0f} percent.",
             f"Bear case value {P(sv[0])}, bull case {P(sv[2])}, and the weighted fair value is {P(fv)} {U}.",
             verdict_line,
             f"Out of {n} simulations, {prob} percent put the value above the price." + (f" Today's price implies {rdcf * 100:.1f} percent yearly growth." if rdcf is not None else ""),
-            "This is for education only, not investment advice. For a detailed PDF report on your stock, message me.",
+            "This is for education only, not investment advice. " + ask,
         ]
 
     date_txt = t(f"{today.day} {GU_MONTHS[today.month - 1]} {today.year}ના ડેટા મુજબ", f"Data as of {today.day} {today:%B %Y}",
@@ -265,8 +293,7 @@ def build(market: str, row: dict, r, lang: str) -> dict:
     name_tag = "#" + re.sub(r"[^0-9A-Za-z]", "", name)  # #CocaCola: people search the name more than the ticker
     if name_tag.lower() != tag.lower() and len(name_tag) > 1:
         tag += " " + name_tag
-    title = yt_title(t(f"{name} ની ફેર વેલ્યુ કેટલી? | Stocks FairScope", f"{name}: what is its fair value? | Stocks FairScope",
-                       f"{name} की फेयर वैल्यू कितनी? | Stocks FairScope"), f"{tag.split()[0]} #FairValue #shorts")
+    title = yt_title(f"{name}: {hook} | Stocks FairScope", f"{tag.split()[0]} #FairValue #shorts")
     # disclaimer: card lines + bold last line, and the description's ⚠️ line (SEBI only means something in India)
     gu_disc = ["ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી.",
                "ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે.",
@@ -296,7 +323,7 @@ def build(market: str, row: dict, r, lang: str) -> dict:
                 "⚠️ " + " ".join(en_disc) + "\n\n"
                 f"{tag} #StockMarket #FairValue {'#IndianStocks #NSE' if f.india else '#USStocks'} #Investing #StocksFairScope")
     body, hashtags = desc.rsplit("\n\n", 1)
-    desc = hashtags + "\n\n" + body + "\n\n" + credits  # hashtags on top, where viewers see them
+    desc = hashtags + "\n\n💬 " + ask + " 👇\n\n" + body + "\n\n" + credits  # hashtags on top, where viewers see them
 
     return {
         "market": market, "lang": lang, "theme": cfg["theme"], "voice": cfg["voices"][lang],
@@ -304,7 +331,7 @@ def build(market: str, row: dict, r, lang: str) -> dict:
         "symbol": ticker, "company": name, "date": today.strftime("%Y-%m-%d"),
         "numbers": {"price": price, "fair_value": fv, "margin_price": mp, "upside_pct": up, "confidence": r.confidence_score, "case": case},
         "scenes": {
-            "title": {"pill": t("આજનો શેર • ફેર વેલ્યુ વિશ્લેષણ", "Stock of the day • Fair value", "आज का शेयर • फेयर वैल्यू विश्लेषण"),
+            "title": {"pill": hook,
                       "name1": name1, "name2": name2, "size": size, "sub": f"{exch}: {ticker} • {industry}", "date": date_txt},
             "snapshot": {"heading": t(["કંપનીની ", "ઝલક"], ["Company ", "snapshot"], ["कंपनी की ", "झलक"]), "stats": stats, "note": fcf_note, "chips": []},
             "methods": {"pill": t("મૂલ્યાંકન", "Valuation", "मूल्यांकन"),
@@ -330,9 +357,8 @@ def build(market: str, row: dict, r, lang: str) -> dict:
             "closing": {"title": t("ડિસ્ક્લેમર", "Disclaimer", "डिस्क्लेमर"),
                         "lines": t(gu_disc[:2], en_disc[:2], hi_disc[:2]),
                         "bold": t(gu_disc[2], en_disc[2], hi_disc[2]),
-                        "cta1": t("તમારા શેરની ફેર વેલ્યુનો વિગતવાર PDF રિપોર્ટ જોઈએ છે?", "Want a detailed PDF fair-value report on your stock?",
-                                  "अपने शेयर की फेयर वैल्यू की विस्तृत PDF रिपोर्ट चाहिए?"),
-                        "cta2": t("મને મેસેજ કરો 📩", "Message me 📩", "मुझे मैसेज करें 📩")},
+                        "cta1": t("હવે કયા શેરની ફેર વેલ્યુ જોઈએ?", "Which stock should I value next?", "अगले किस शेयर की फेयर वैल्यू देखें?"),
+                        "cta2": t("કોમેન્ટમાં લખો 👇", "Comment below 👇", "कमेंट में बताएं 👇")},
         },
         "narration": narration,
         "youtube": {"title": title, "description": desc, "tags": ["Stocks FairScope", "fair value", "stock market", ticker, name]},

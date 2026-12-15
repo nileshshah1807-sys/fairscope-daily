@@ -112,7 +112,7 @@ def build_long(market: str, row: dict, r) -> dict:
     ]
     lo52, hi52 = d.fifty_two_week_low, d.fifty_two_week_high
     narration = [
-        f"Hello and welcome to Stocks FairScope. Today we take a detailed look at {name}, listed on the {exch} as {ticker}. "
+        c["narration"][0] + f" Welcome to Stocks FairScope. Today we take a detailed look at {name}, listed on the {exch} as {ticker}. "
         "First, let's understand the business, and then we'll work out its fair value.",
         about,
         (f"{name} is in the {sector} sector, in the {industry} industry." if industry.lower() != sector.lower() else f"{name} is in the {sector} sector.")
@@ -139,7 +139,7 @@ def build_long(market: str, row: dict, r) -> dict:
         "Remember, fair value is a range, not a single exact number.",
         "This video is for education only. It is not investment advice or a buy or sell recommendation. "
         "Fair values are model estimates from public data and can be wrong, so please consult a registered financial adviser before investing. "
-        "For a detailed PDF report on your stock, message me. And if you found this useful, like and subscribe to Stocks FairScope.",
+        "Which stock should I value next? Tell me in the comments. And if you found this useful, like and subscribe to Stocks FairScope.",
     ]
     if market == "india":
         narration[-1] = narration[-1].replace("a registered financial adviser", "a SEBI registered adviser")
@@ -147,7 +147,7 @@ def build_long(market: str, row: dict, r) -> dict:
     c["slides"] = slides
     c["narration"] = narration
     c["target_seconds"] = None  # natural length
-    c["youtube"]["title"] = yt_title(f"{name} fair value: business, financials & valuation explained", f"#{re.sub('[^0-9A-Za-z]', '', ticker)} #FairValue #StockMarket")
+    c["youtube"]["title"] = yt_title(f"{name}: {sc['title']['pill']} Business & valuation explained", f"#{re.sub('[^0-9A-Za-z]', '', ticker)} #FairValue #StockMarket")
     return c
 
 
