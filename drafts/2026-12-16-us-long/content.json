@@ -1,0 +1,360 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "HUBB",
+ "company": "Hubbell Incorporated",
+ "date": "2026-12-16",
+ "numbers": {
+  "price": 411.9200134277344,
+  "fair_value": 341.77147899175253,
+  "margin_price": 241.72026320157227,
+  "upside_pct": -17.02964948273591,
+  "confidence": 73,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Price 21% above fair value?",
+   "name1": "Hubbell",
+   "name2": "Incorporated",
+   "size": 100,
+   "sub": "US: HUBB • Industrials",
+   "date": "Data as of 16 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$412"
+    ],
+    [
+     "Market cap",
+     "$21.8B"
+    ],
+    [
+     "P/E ratio",
+     "24.2×"
+    ],
+    [
+     "ROE",
+     "23%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $780M / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$302",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 7.8%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$459",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$116",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$217",
+     "h": 0.412
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$312",
+     "h": 0.592
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$527",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 342.0,
+   "decimals": 0,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$412",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$342",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-17%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (29%)",
+     "$242",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "73/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 411.9200134277344,
+   "p10": 218.62735643552176,
+   "p50": 314.8675107117686,
+   "p90": 449.1745901656532,
+   "labels": [
+    "$219",
+    "$315",
+    "$449"
+   ],
+   "priceLabel": "Price $412",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "16%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 11.9% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a registered financial adviser before investing.",
+   "cta1": "Which stock should I value next?",
+   "cta2": "Comment below 👇"
+  }
+ },
+ "narration": [
+  "Is Hubbell Incorporated trading 21 percent above its fair value? Let's find out. Welcome to Stocks FairScope. Today we take a detailed look at Hubbell Incorporated, listed on the US as HUBB. First, let's understand the business, and then we'll work out its fair value.",
+  "Hubbell Incorporated, together with its subsidiaries, manufactures and sells electrical and utility solutions in the United States and internationally. It operates through two segments, Electrical Solutions and Utility Solutions.",
+  "Hubbell Incorporated is in the Industrials sector. It is headquartered in Shelton, United States, and employs about 19,600 people. Its market capitalisation is about 21.8 billion dollars.",
+  "Over the last 4 years, revenue moved from 4.9 billion dollars to 5.8 billion dollars, a compound growth of about 5.7 percent a year. Net profit moved from 546 million dollars to 887 million dollars.",
+  "The share trades at 412 dollars, between a 52 week low of 402 and a high of 565. The P E ratio is 24.2, and price to book is 5.3. Return on equity is 23 percent, with an operating margin of 20 percent and a net margin of 14 percent. Total debt is 5.3 billion dollars, against cash of 355 million dollars.",
+  "Now, the fair value. FairScope uses 3 valuation methods. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 7.8 percent. It gives 302 dollars, with a weight of 50 percent. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 459 dollars, with a weight of 30 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 116 dollars, with a weight of 20 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 217 dollars. The base case gives 312, and the bull case 527. Weighting all three, the fair value comes to about 342 dollars.",
+  "So the market price is about 21 percent above our fair value estimate. The safety-buffer price, which includes a margin of safety, is 242 dollars. The confidence score of this valuation is 73 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 315 dollars, with most results between 219 and 449. In 16% of the runs, value came out above today's price. And a reverse D C F shows that today's price implies about 11.9 percent yearly growth.",
+  "To sum up: Hubbell Incorporated trades at 412 dollars, against a fair value estimate of about 342 dollars, and a safety-buffer price of 242 dollars. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a registered financial adviser before investing. Which stock should I value next? Tell me in the comments. And if you found this useful, like and subscribe to Stocks FairScope."
+ ],
+ "youtube": {
+  "title": "Hubbell Incorporated: Price 21% above fair value? Business #HUBB #FairValue #StockMarket",
+  "description": "#HUBB #HubbellIncorporated #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\n💬 Which stock should I value next? Tell me in the comments. 👇\n\nWhat is a stock really worth? 📊\nToday's stock: Hubbell Incorporated (HUBB)\nData as of 16 December 2026\n\n• Price: $412\n• Fair value (estimate): $342\n• Safety-buffer price: $242\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a registered financial adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "HUBB",
+   "Hubbell Incorporated"
+  ]
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does Hubbell Incorporated do?",
+   "text": "Hubbell Incorporated, together with its subsidiaries, manufactures and sells electrical and utility solutions in the United States and internationally. It operates through two segments, Electrical Solutions and Utility Solutions."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Industrials"
+    ],
+    [
+     "Industry",
+     "Industrials"
+    ],
+    [
+     "Headquarters",
+     "Shelton, United States"
+    ],
+    [
+     "Employees",
+     "19,600"
+    ],
+    [
+     "Market cap",
+     "$21.8B"
+    ],
+    [
+     "US",
+     "HUBB"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2022",
+     "rev": "$4.9B",
+     "net": "$546M",
+     "hr": 0.847,
+     "hn": 0.093
+    },
+    {
+     "year": "2023",
+     "rev": "$5.4B",
+     "net": "$751M",
+     "hr": 0.919,
+     "hn": 0.129
+    },
+    {
+     "year": "2024",
+     "rev": "$5.6B",
+     "net": "$779M",
+     "hr": 0.963,
+     "hn": 0.133
+    },
+    {
+     "year": "2025",
+     "rev": "$5.8B",
+     "net": "$887M",
+     "hr": 1.0,
+     "hn": 0.152
+    }
+   ],
+   "note": "Revenue growth: 5.7% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "$412"
+    ],
+    [
+     "P/E ratio",
+     "24.2×"
+    ],
+    [
+     "Price / book",
+     "5.3×"
+    ],
+    [
+     "ROE",
+     "23%"
+    ],
+    [
+     "Operating margin",
+     "20%"
+    ],
+    [
+     "Net margin",
+     "14%"
+    ],
+    [
+     "Total debt",
+     "$5.3B"
+    ],
+    [
+     "Cash",
+     "$355M"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "$412"
+    ],
+    [
+     "Fair value",
+     "$342"
+    ],
+    [
+     "Upside",
+     "-17%"
+    ],
+    [
+     "Safety-buffer price",
+     "$242"
+    ]
+   ],
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": []
+}
