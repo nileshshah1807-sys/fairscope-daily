@@ -103,7 +103,8 @@ def trending(market: str, pool: list[dict]) -> list[dict]:
     import yfinance as yf
     yahoo = {(r["symbol"] + ".NS" if market == "india" else r["symbol"].replace(".", "-")): r for r in pool}
     df = yf.download(list(yahoo), period="1mo", progress=False, auto_adjust=True, threads=True)
-    close, vol = df["Close"].ffill(), df["Volume"]
+    full = df["Close"].notna().mean(axis=1) > 0.5  # Yahoo sometimes returns a last day with almost no prices: drop it
+    close, vol = df["Close"][full].ffill(), df["Volume"][full]
     score = ((close.iloc[-1] / close.iloc[-2] - 1).abs() * (vol.iloc[-1] / vol.iloc[:-1].mean())).dropna()
     return [yahoo[s] for s in score.sort_values(ascending=False).index]
 
