@@ -1,0 +1,233 @@
+{
+ "market": "india",
+ "lang": "gu",
+ "theme": "vibrant",
+ "voice": "gu-IN-DhwaniNeural",
+ "digits": "gu",
+ "locale": "en-IN",
+ "symbol": "MAHABANK",
+ "company": "Bank of Maharashtra",
+ "date": "2026-12-16",
+ "numbers": {
+  "price": 95.0,
+  "fair_value": 111.32890004994039,
+  "margin_price": 74.984296064406,
+  "upside_pct": 17.188315842042524,
+  "confidence": 68,
+  "case": "below_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "ફેર વેલ્યુ ભાવથી 17% વધુ?",
+   "name1": "Bank of",
+   "name2": "Maharashtra",
+   "size": 124,
+   "sub": "NSE: MAHABANK • Financial Services",
+   "date": "16 ડિસેમ્બર 2026ના ડેટા મુજબ"
+  },
+  "snapshot": {
+   "heading": [
+    "કંપનીની ",
+    "ઝલક"
+   ],
+   "stats": [
+    [
+     "બજાર ભાવ",
+     "₹95.0"
+    ],
+    [
+     "માર્કેટ કેપ",
+     "₹72,731 Cr"
+    ],
+    [
+     "P/E રેશિયો",
+     "9.1×"
+    ],
+    [
+     "ROE",
+     "23%"
+    ]
+   ],
+   "note": "💰 સરેરાશ ફ્રી કેશ ફ્લો આશરે ₹2,720 Cr / વર્ષ",
+   "chips": []
+  },
+  "methods": {
+   "pill": "મૂલ્યાંકન",
+   "heading": [
+    "3 પદ્ધતિઓ",
+    " + વજન"
+   ],
+   "items": [
+    {
+     "name": "પીઅર મલ્ટિપલ",
+     "value": "₹162",
+     "weight": 0.5,
+     "why": "વજન 50% • સમાન કંપનીઓ સાથે સરખામણી"
+    },
+    {
+     "name": "DCF (કેશ ફ્લો)",
+     "value": "₹45.4",
+     "weight": 0.35,
+     "why": "વજન 35% • ભવિષ્યના કેશ ફ્લો, WACC 14.4%"
+    },
+    {
+     "name": "અર્નિંગ પાવર",
+     "value": "₹89.7",
+     "weight": 0.15,
+     "why": "વજન 15% • ગ્રોથ વગરની વેલ્યુ"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "ત્રણ ",
+    "દૃશ્યો"
+   ],
+   "cases": [
+    {
+     "name": "🐻 મંદી",
+     "value": "₹104",
+     "h": 0.859
+    },
+    {
+     "name": "⚖️ સામાન્ય",
+     "value": "₹110",
+     "h": 0.913
+    },
+    {
+     "name": "🐂 તેજી",
+     "value": "₹121",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "વેઇટેડ ફેર વેલ્યુ",
+   "fv": 111.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "પરિણામ",
+   "box": [
+    "ભાવ ફેર વેલ્યુથી નીચે ✓",
+    "પણ સેફ્ટી બફર ભાવ હજી નથી ⚠️"
+   ],
+   "rows": [
+    [
+     "બજાર ભાવ",
+     "₹95.0",
+     "orange"
+    ],
+    [
+     "ફેર વેલ્યુ",
+     "₹111",
+     "teal"
+    ],
+    [
+     "અપસાઇડ",
+     "+17%",
+     "num2"
+    ],
+    [
+     "સેફ્ટી બફર ભાવ (33%)",
+     "₹75.0",
+     "coral"
+    ],
+    [
+     "કોન્ફિડન્સ",
+     "68/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " સિમ્યુલેશન"
+   ],
+   "price": 95.0,
+   "p10": 96.07125820964428,
+   "p50": 111.77664659584543,
+   "p90": 130.9808780719069,
+   "labels": [
+    "₹96.1",
+    "₹112",
+    "₹131"
+   ],
+   "priceLabel": "ભાવ ₹95.0",
+   "axis": "નીચું 10% • મધ્યમ • ઊંચું 10%",
+   "prob": "92%",
+   "note": [
+    " સિમ્યુલેશનમાં વેલ્યુ ભાવથી ઉપર",
+    "ભાવ 32.8% વાર્ષિક ગ્રોથ માની રહ્યો છે"
+   ]
+  },
+  "closing": {
+   "title": "ડિસ્ક્લેમર",
+   "lines": [
+    "ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી.",
+    "ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે."
+   ],
+   "bold": "રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.",
+   "cta1": "હવે કયા શેરની ફેર વેલ્યુ જોઈએ?",
+   "cta2": "કોમેન્ટમાં લખો 👇"
+  }
+ },
+ "narration": [
+  "શું Bank of Maharashtraની ફેર વેલ્યુ ભાવથી 17 ટકા વધુ છે? ચાલો જોઈએ.",
+  "ભાવ 95.0 રૂપિયા, માર્કેટ કેપ 72731 કરોડ રૂપિયા, P/E 9, ROE 23 ટકા.",
+  "ફેરસ્કોપ 3 પદ્ધતિથી વેલ્યુ કાઢે છે, અને પીઅર સરખામણીને સૌથી વધુ, 50 ટકા વજન આપે છે.",
+  "મંદીમાં વેલ્યુ 104, તેજીમાં 121, અને વેઇટેડ ફેર વેલ્યુ 111 રૂપિયા.",
+  "એટલે ફેર વેલ્યુ ભાવથી 17 ટકા ઉપર. પણ સેફ્ટી બફર ભાવ, 75.0 રૂપિયા, હજી નથી આવ્યો.",
+  "2000 સિમ્યુલેશનમાંથી 92 ટકામાં વેલ્યુ ભાવથી ઉપર. ભાવ 32.8 ટકા વાર્ષિક ગ્રોથ માની રહ્યો છે.",
+  "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. હવે કયા શેરની ફેર વેલ્યુ જોઈએ? કોમેન્ટમાં લખો."
+ ],
+ "youtube": {
+  "title": "Bank of Maharashtra: ફેર વેલ્યુ ભાવથી 17% વધુ? | Stocks FairScope #MAHABANK #FairValue #shorts",
+  "description": "#MAHABANK #BankofMaharashtra #StockMarket #FairValue #ShareMarketGujarati #Investing #NSE #StocksFairScope\n\n💬 હવે કયા શેરની ફેર વેલ્યુ જોઈએ? કોમેન્ટમાં લખો. 👇\n\nશેરની સાચી કિંમત જાણો! 📊\nઆજનો શેર: Bank of Maharashtra (NSE: MAHABANK)\n16 ડિસેમ્બર 2026ના ડેટા મુજબ\n\n• બજાર ભાવ: ₹95.0\n• ફેર વેલ્યુ (અંદાજ): ₹111\n• સેફ્ટી બફર ભાવ: ₹75.0\n\nતમારા શેરનો વિગતવાર PDF રિપોર્ટ જોઈએ છે? મને મેસેજ કરો 📩\n\n⚠️ ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી. ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે. રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.\n\nPhoto credits (Wikimedia Commons):\nBank of Maharashtra , Bajirao Road.jpg - Rohanpawar1812 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_,_Bajirao_Road.jpg\nBank of Maharashtra vintage building Pune.jpg - Ganesh Dhamodkar - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_vintage_building_Pune.jpg\nBank of maharashtra swargate.JPG - Intelligent2 - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bank_of_maharashtra_swargate.JPG\nBank of Maharashtra, Bajirao Road, Pune.jpg - DesiBoy101 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra,_Bajirao_Road,_Pune.jpg\nBank of maharashtra.JPG - Sahilsheth15 - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bank_of_maharashtra.JPG\nBank of Maharashtra Pune Main branch with the ongoing metro pillar construction.jpg - DesiBoy101 - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_Pune_Main_branch_with_the_ongoing_metro_pillar_construction.jpg\nBank of Maharashtra Pune Main branch.jpg - DesiBoy101 - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_Pune_Main_branch.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "MAHABANK",
+   "Bank of Maharashtra"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Bank_of_Maharashtra_%2C_Bajirao_Road.jpg/1920px-Bank_of_Maharashtra_%2C_Bajirao_Road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of Maharashtra , Bajirao Road.jpg - Rohanpawar1812 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_,_Bajirao_Road.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Bank_of_Maharashtra_vintage_building_Pune.jpg/1920px-Bank_of_Maharashtra_vintage_building_Pune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of Maharashtra vintage building Pune.jpg - Ganesh Dhamodkar - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_vintage_building_Pune.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bank_of_maharashtra_swargate.JPG/1920px-Bank_of_maharashtra_swargate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of maharashtra swargate.JPG - Intelligent2 - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bank_of_maharashtra_swargate.JPG",
+   "file": "company/p3.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Bank_of_Maharashtra%2C_Bajirao_Road%2C_Pune.jpg/1920px-Bank_of_Maharashtra%2C_Bajirao_Road%2C_Pune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of Maharashtra, Bajirao Road, Pune.jpg - DesiBoy101 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra,_Bajirao_Road,_Pune.jpg",
+   "file": "company/p4.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bank_of_maharashtra.JPG/1920px-Bank_of_maharashtra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of maharashtra.JPG - Sahilsheth15 - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bank_of_maharashtra.JPG",
+   "file": "company/p5.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bank_of_Maharashtra_Pune_Main_branch_with_the_ongoing_metro_pillar_construction.jpg/1920px-Bank_of_Maharashtra_Pune_Main_branch_with_the_ongoing_metro_pillar_construction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of Maharashtra Pune Main branch with the ongoing metro pillar construction.jpg - DesiBoy101 - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_Pune_Main_branch_with_the_ongoing_metro_pillar_construction.jpg",
+   "file": "company/p6.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bank_of_Maharashtra_Pune_Main_branch.jpg/1920px-Bank_of_Maharashtra_Pune_Main_branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bank of Maharashtra Pune Main branch.jpg - DesiBoy101 - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_Pune_Main_branch.jpg",
+   "file": "company/p7.jpg"
+  }
+ ]
+}
