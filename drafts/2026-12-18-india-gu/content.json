@@ -1,0 +1,217 @@
+{
+ "market": "india",
+ "lang": "gu",
+ "theme": "vibrant",
+ "voice": "gu-IN-DhwaniNeural",
+ "digits": "gu",
+ "locale": "en-IN",
+ "symbol": "UNIONBANK",
+ "company": "Union Bank of India",
+ "date": "2026-12-18",
+ "numbers": {
+  "price": 195.64999389648438,
+  "fair_value": 312.38328781082333,
+  "margin_price": 215.5925275568236,
+  "upside_pct": 59.66434835469552,
+  "confidence": 65,
+  "case": "below_buffer"
+ },
+ "scenes": {
+  "title": {
+   "pill": "ફેર વેલ્યુ ભાવથી 60% વધુ?",
+   "name1": "Union Bank",
+   "name2": "of India",
+   "size": 124,
+   "sub": "NSE: UNIONBANK • Financial Services",
+   "date": "18 ડિસેમ્બર 2026ના ડેટા મુજબ"
+  },
+  "snapshot": {
+   "heading": [
+    "કંપનીની ",
+    "ઝલક"
+   ],
+   "stats": [
+    [
+     "બજાર ભાવ",
+     "₹196"
+    ],
+    [
+     "માર્કેટ કેપ",
+     "₹1.52 લાખ Cr"
+    ],
+    [
+     "P/E રેશિયો",
+     "6.9×"
+    ],
+    [
+     "ROE",
+     "16%"
+    ]
+   ],
+   "note": "",
+   "chips": []
+  },
+  "methods": {
+   "pill": "મૂલ્યાંકન",
+   "heading": [
+    "3 પદ્ધતિઓ",
+    " + વજન"
+   ],
+   "items": [
+    {
+     "name": "પીઅર મલ્ટિપલ",
+     "value": "₹448",
+     "weight": 0.5,
+     "why": "વજન 50% • સમાન કંપનીઓ સાથે સરખામણી"
+    },
+    {
+     "name": "DCF (કેશ ફ્લો)",
+     "value": "₹147",
+     "weight": 0.35,
+     "why": "વજન 35% • ભવિષ્યના કેશ ફ્લો, WACC 13.5%"
+    },
+    {
+     "name": "અર્નિંગ પાવર",
+     "value": "₹236",
+     "weight": 0.15,
+     "why": "વજન 15% • ગ્રોથ વગરની વેલ્યુ"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "ત્રણ ",
+    "દૃશ્યો"
+   ],
+   "cases": [
+    {
+     "name": "🐻 મંદી",
+     "value": "₹292",
+     "h": 0.867
+    },
+    {
+     "name": "⚖️ સામાન્ય",
+     "value": "₹311",
+     "h": 0.924
+    },
+    {
+     "name": "🐂 તેજી",
+     "value": "₹336",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "વેઇટેડ ફેર વેલ્યુ",
+   "fv": 312.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "પરિણામ",
+   "box": [
+    "ભાવ સેફ્ટી બફર ભાવથી પણ નીચે ✓"
+   ],
+   "rows": [
+    [
+     "બજાર ભાવ",
+     "₹196",
+     "orange"
+    ],
+    [
+     "ફેર વેલ્યુ",
+     "₹312",
+     "teal"
+    ],
+    [
+     "અપસાઇડ",
+     "+60%",
+     "num2"
+    ],
+    [
+     "સેફ્ટી બફર ભાવ (31%)",
+     "₹216",
+     "coral"
+    ],
+    [
+     "કોન્ફિડન્સ",
+     "65/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " સિમ્યુલેશન"
+   ],
+   "price": 195.64999389648438,
+   "p10": 266.75967688875505,
+   "p50": 313.54713359533827,
+   "p90": 380.35835385808855,
+   "labels": [
+    "₹267",
+    "₹314",
+    "₹380"
+   ],
+   "priceLabel": "ભાવ ₹196",
+   "axis": "નીચું 10% • મધ્યમ • ઊંચું 10%",
+   "prob": "100%",
+   "note": [
+    " સિમ્યુલેશનમાં વેલ્યુ ભાવથી ઉપર",
+    "ભાવ 23.9% વાર્ષિક ગ્રોથ માની રહ્યો છે"
+   ]
+  },
+  "closing": {
+   "title": "ડિસ્ક્લેમર",
+   "lines": [
+    "ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી.",
+    "ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે."
+   ],
+   "bold": "રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.",
+   "cta1": "હવે કયા શેરની ફેર વેલ્યુ જોઈએ?",
+   "cta2": "કોમેન્ટમાં લખો 👇"
+  }
+ },
+ "narration": [
+  "શું Union Bank of Indiaની ફેર વેલ્યુ ભાવથી 60 ટકા વધુ છે? ચાલો જોઈએ.",
+  "ભાવ 196 રૂપિયા, માર્કેટ કેપ 1.52 લાખ કરોડ રૂપિયા, P/E 7, ROE 16 ટકા.",
+  "ફેરસ્કોપ 3 પદ્ધતિથી વેલ્યુ કાઢે છે, અને પીઅર સરખામણીને સૌથી વધુ, 50 ટકા વજન આપે છે.",
+  "મંદીમાં વેલ્યુ 292, તેજીમાં 336, અને વેઇટેડ ફેર વેલ્યુ 312 રૂપિયા.",
+  "એટલે ફેર વેલ્યુ ભાવથી 60 ટકા ઉપર, અને ભાવ સેફ્ટી બફર ભાવ 216 રૂપિયાથી પણ નીચે છે.",
+  "2000 સિમ્યુલેશનમાંથી 100 ટકામાં વેલ્યુ ભાવથી ઉપર. ભાવ 23.9 ટકા વાર્ષિક ગ્રોથ માની રહ્યો છે.",
+  "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. હવે કયા શેરની ફેર વેલ્યુ જોઈએ? કોમેન્ટમાં લખો."
+ ],
+ "youtube": {
+  "title": "Union Bank of India: ફેર વેલ્યુ ભાવથી 60% વધુ? | Stocks FairScope #UNIONBANK #FairValue #shorts",
+  "description": "#UNIONBANK #UnionBankofIndia #StockMarket #FairValue #ShareMarketGujarati #Investing #NSE #StocksFairScope\n\n💬 હવે કયા શેરની ફેર વેલ્યુ જોઈએ? કોમેન્ટમાં લખો. 👇\n\nશેરની સાચી કિંમત જાણો! 📊\nઆજનો શેર: Union Bank of India (NSE: UNIONBANK)\n18 ડિસેમ્બર 2026ના ડેટા મુજબ\n\n• બજાર ભાવ: ₹196\n• ફેર વેલ્યુ (અંદાજ): ₹312\n• સેફ્ટી બફર ભાવ: ₹216\n\nતમારા શેરનો વિગતવાર PDF રિપોર્ટ જોઈએ છે? મને મેસેજ કરો 📩\n\n⚠️ ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી. ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે. રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.\n\nPhoto credits (Wikimedia Commons):\nUnion Bank of India, ex-Andhra Bank, Udaynagar, Nagpur..jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Union_Bank_of_India,_ex-Andhra_Bank,_Udaynagar,_Nagpur..jpg\nBharchhan, Odisha, India - panoramio.jpg - Deepak das - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Bharchhan,_Odisha,_India_-_panoramio.jpg\nAndhra union bank.png - Barsha kanungo - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Andhra_union_bank.png\nCorporation Bank Chandrapur before merger.jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Corporation_Bank_Chandrapur_before_merger.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "UNIONBANK",
+   "Union Bank of India"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Union_Bank_of_India%2C_ex-Andhra_Bank%2C_Udaynagar%2C_Nagpur..jpg/1920px-Union_Bank_of_India%2C_ex-Andhra_Bank%2C_Udaynagar%2C_Nagpur..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Union Bank of India, ex-Andhra Bank, Udaynagar, Nagpur..jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Union_Bank_of_India,_ex-Andhra_Bank,_Udaynagar,_Nagpur..jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Bharchhan%2C_Odisha%2C_India_-_panoramio.jpg/1920px-Bharchhan%2C_Odisha%2C_India_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bharchhan, Odisha, India - panoramio.jpg - Deepak das - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Bharchhan,_Odisha,_India_-_panoramio.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Andhra_union_bank.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Andhra union bank.png - Barsha kanungo - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Andhra_union_bank.png",
+   "file": "company/p3.png"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Corporation_Bank_Chandrapur_before_merger.jpg/1920px-Corporation_Bank_Chandrapur_before_merger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Corporation Bank Chandrapur before merger.jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Corporation_Bank_Chandrapur_before_merger.jpg",
+   "file": "company/p4.jpg"
+  }
+ ]
+}
