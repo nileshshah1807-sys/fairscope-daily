@@ -1,0 +1,386 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "JUBLFOOD",
+ "company": "Jubilant FoodWorks",
+ "date": "2026-12-17",
+ "numbers": {
+  "price": 429.29998779296875,
+  "fair_value": 200.68059873639098,
+  "margin_price": 125.4540428672067,
+  "upside_pct": -53.253993840510006,
+  "confidence": 59,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Price 114% above fair value?",
+   "name1": "Jubilant",
+   "name2": "FoodWorks",
+   "size": 124,
+   "sub": "NSE: JUBLFOOD • Consumer Services",
+   "date": "Data as of 17 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹429"
+    ],
+    [
+     "Market cap",
+     "₹27,779 Cr"
+    ],
+    [
+     "P/E ratio",
+     "71.9×"
+    ],
+    [
+     "ROE",
+     "21%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹578 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹111",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 12.0%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹442",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹33.3",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹160",
+     "h": 0.632
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹195",
+     "h": 0.771
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹253",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 201.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹429",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹201",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-53%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (37%)",
+     "₹125",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "59/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 429.29998779296875,
+   "p10": 117.56769459881978,
+   "p50": 191.99999162335195,
+   "p90": 342.3582008171438,
+   "labels": [
+    "₹118",
+    "₹192",
+    "₹342"
+   ],
+   "priceLabel": "Price ₹429",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "4%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 32.6% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Which stock should I value next?",
+   "cta2": "Comment below 👇"
+  }
+ },
+ "narration": [
+  "Is Jubilant FoodWorks trading 114 percent above its fair value? Let's find out. Welcome to Stocks FairScope. Today we take a detailed look at Jubilant FoodWorks, listed on the NSE as JUBLFOOD. First, let's understand the business, and then we'll work out its fair value.",
+  "Jubilant FoodWorks Limited, together with its subsidiaries, engages in food service business in India, Turkey, Bangladesh, Sri Lanka, Azerbaijan, and Georgia. The company operates quick service restaurants under the Domino's, Dunkin', Popeyes, Hong's Kitchen, and COFFY brands. It also engages in wholesale and retail sale of food items. The company was formerly known as Domino's Pizza India Ltd. and changed its name to Jubilant FoodWorks Limited in September 2009. Jubilant FoodWorks Limited was incorporated in 1995 and is based in Noida, India.",
+  "Jubilant FoodWorks is in the Consumer Cyclical sector, in the Consumer Services industry. It is headquartered in Noida, India, and employs about 11,504 people. Its market capitalisation is about 27779 crore rupees.",
+  "Over the last 4 years, revenue moved from 5138 crore rupees to 8924 crore rupees, a compound growth of about 20.2 percent a year. Net profit moved from 353 crore rupees to 428 crore rupees.",
+  "The share trades at 429 rupees, between a 52 week low of 397 and a high of 577. The P E ratio is 71.9, and price to book is 11.4. Return on equity is 21 percent, with an operating margin of 10 percent and a net margin of 4 percent. Total debt is 4850 crore rupees, against cash of 240 crore rupees.",
+  "Now, the fair value. FairScope uses 3 valuation methods. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 12.0 percent. It gives 111 rupees, with a weight of 50 percent. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 442 rupees, with a weight of 30 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 33.3 rupees, with a weight of 20 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 160 rupees. The base case gives 195, and the bull case 253. Weighting all three, the fair value comes to about 201 rupees.",
+  "So the market price is about 114 percent above our fair value estimate. The safety-buffer price, which includes a margin of safety, is 125 rupees. The confidence score of this valuation is 59 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 192 rupees, with most results between 118 and 342. In 4% of the runs, value came out above today's price. And a reverse D C F shows that today's price implies about 32.6 percent yearly growth.",
+  "To sum up: Jubilant FoodWorks trades at 429 rupees, against a fair value estimate of about 201 rupees, and a safety-buffer price of 125 rupees. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a SEBI registered adviser before investing. Which stock should I value next? Tell me in the comments. And if you found this useful, like and subscribe to Stocks FairScope."
+ ],
+ "youtube": {
+  "title": "Jubilant FoodWorks: Price 114% above fair value? Business #JUBLFOOD #FairValue #StockMarket",
+  "description": "#JUBLFOOD #JubilantFoodWorks #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\n💬 Which stock should I value next? Tell me in the comments. 👇\n\nWhat is a stock really worth? 📊\nToday's stock: Jubilant FoodWorks (NSE: JUBLFOOD)\nData as of 17 December 2026\n\n• Price: ₹429\n• Fair value (estimate): ₹201\n• Safety-buffer price: ₹125\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nDelhi Dominos Delivery (289011309).jpg - Tracy Hunter from Spokane, USA - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Delhi_Dominos_Delivery_(289011309).jpg\nDomino's delivery motorcycles in Noida.jpg - subbu arumugam from chicago, united states - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Domino%27s_delivery_motorcycles_in_Noida.jpg\nDominos Pizza in Goa.jpg - Adrian Sulc - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dominos_Pizza_in_Goa.jpg\nNew Market Fast Food.JPG - Robin Banerji - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:New_Market_Fast_Food.JPG\nWww.thinkrefrigeration.com - panoramio.jpg - mustak786 - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Www.thinkrefrigeration.com_-_panoramio.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "JUBLFOOD",
+   "Jubilant FoodWorks"
+  ]
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does Jubilant FoodWorks do?",
+   "text": "Jubilant FoodWorks Limited, together with its subsidiaries, engages in food service business in India, Turkey, Bangladesh, Sri Lanka, Azerbaijan, and Georgia. The company operates quick service restaurants under the Domino's, Dunkin', Popeyes, Hong's Kitchen, and COFFY brands. It also engages in wholesale and retail sale of food items. The company was formerly known as Domino's Pizza India Ltd. and changed its name to Jubilant FoodWorks Limited in September 2009. Jubilant FoodWorks Limited was incorporated in 1995 and is based in Noida, India."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Consumer Cyclical"
+    ],
+    [
+     "Industry",
+     "Consumer Services"
+    ],
+    [
+     "Headquarters",
+     "Noida, India"
+    ],
+    [
+     "Employees",
+     "11,504"
+    ],
+    [
+     "Market cap",
+     "₹27,779 Cr"
+    ],
+    [
+     "NSE",
+     "JUBLFOOD"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2023",
+     "rev": "₹5,138 Cr",
+     "net": "₹353 Cr",
+     "hr": 0.576,
+     "hn": 0.04
+    },
+    {
+     "year": "2024",
+     "rev": "₹5,588 Cr",
+     "net": "₹399 Cr",
+     "hr": 0.626,
+     "hn": 0.045
+    },
+    {
+     "year": "2025",
+     "rev": "₹7,669 Cr",
+     "net": "₹211 Cr",
+     "hr": 0.859,
+     "hn": 0.024
+    },
+    {
+     "year": "2026",
+     "rev": "₹8,924 Cr",
+     "net": "₹428 Cr",
+     "hr": 1.0,
+     "hn": 0.048
+    }
+   ],
+   "note": "Revenue growth: 20.2% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "₹429"
+    ],
+    [
+     "P/E ratio",
+     "71.9×"
+    ],
+    [
+     "Price / book",
+     "11.4×"
+    ],
+    [
+     "ROE",
+     "21%"
+    ],
+    [
+     "Operating margin",
+     "10%"
+    ],
+    [
+     "Net margin",
+     "4%"
+    ],
+    [
+     "Total debt",
+     "₹4,850 Cr"
+    ],
+    [
+     "Cash",
+     "₹240 Cr"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "₹429"
+    ],
+    [
+     "Fair value",
+     "₹201"
+    ],
+    [
+     "Upside",
+     "-53%"
+    ],
+    [
+     "Safety-buffer price",
+     "₹125"
+    ]
+   ],
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Delhi_Dominos_Delivery_%28289011309%29.jpg/1920px-Delhi_Dominos_Delivery_%28289011309%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Delhi Dominos Delivery (289011309).jpg - Tracy Hunter from Spokane, USA - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Delhi_Dominos_Delivery_(289011309).jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Domino%27s_delivery_motorcycles_in_Noida.jpg/1920px-Domino%27s_delivery_motorcycles_in_Noida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Domino's delivery motorcycles in Noida.jpg - subbu arumugam from chicago, united states - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Domino%27s_delivery_motorcycles_in_Noida.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Dominos_Pizza_in_Goa.jpg/1920px-Dominos_Pizza_in_Goa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Dominos Pizza in Goa.jpg - Adrian Sulc - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dominos_Pizza_in_Goa.jpg",
+   "file": "company/p3.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/New_Market_Fast_Food.JPG/1920px-New_Market_Fast_Food.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "New Market Fast Food.JPG - Robin Banerji - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:New_Market_Fast_Food.JPG",
+   "file": "company/p4.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Www.thinkrefrigeration.com_-_panoramio.jpg/1920px-Www.thinkrefrigeration.com_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Www.thinkrefrigeration.com - panoramio.jpg - mustak786 - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Www.thinkrefrigeration.com_-_panoramio.jpg",
+   "file": "company/p5.jpg"
+  }
+ ]
+}
