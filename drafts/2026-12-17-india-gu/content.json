@@ -1,0 +1,222 @@
+{
+ "market": "india",
+ "lang": "gu",
+ "theme": "vibrant",
+ "voice": "gu-IN-DhwaniNeural",
+ "digits": "gu",
+ "locale": "en-IN",
+ "symbol": "JUBLFOOD",
+ "company": "Jubilant FoodWorks",
+ "date": "2026-12-17",
+ "numbers": {
+  "price": 429.29998779296875,
+  "fair_value": 200.68059873639098,
+  "margin_price": 125.4540428672067,
+  "upside_pct": -53.253993840510006,
+  "confidence": 59,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "ભાવ ફેર વેલ્યુથી 114% વધુ?",
+   "name1": "Jubilant",
+   "name2": "FoodWorks",
+   "size": 124,
+   "sub": "NSE: JUBLFOOD • Consumer Services",
+   "date": "17 ડિસેમ્બર 2026ના ડેટા મુજબ"
+  },
+  "snapshot": {
+   "heading": [
+    "કંપનીની ",
+    "ઝલક"
+   ],
+   "stats": [
+    [
+     "બજાર ભાવ",
+     "₹429"
+    ],
+    [
+     "માર્કેટ કેપ",
+     "₹27,779 Cr"
+    ],
+    [
+     "P/E રેશિયો",
+     "71.9×"
+    ],
+    [
+     "ROE",
+     "21%"
+    ]
+   ],
+   "note": "💰 સરેરાશ ફ્રી કેશ ફ્લો આશરે ₹578 Cr / વર્ષ",
+   "chips": []
+  },
+  "methods": {
+   "pill": "મૂલ્યાંકન",
+   "heading": [
+    "3 પદ્ધતિઓ",
+    " + વજન"
+   ],
+   "items": [
+    {
+     "name": "DCF (કેશ ફ્લો)",
+     "value": "₹111",
+     "weight": 0.5,
+     "why": "વજન 50% • ભવિષ્યના કેશ ફ્લો, WACC 12.0%"
+    },
+    {
+     "name": "પીઅર મલ્ટિપલ",
+     "value": "₹442",
+     "weight": 0.3,
+     "why": "વજન 30% • સમાન કંપનીઓ સાથે સરખામણી"
+    },
+    {
+     "name": "અર્નિંગ પાવર",
+     "value": "₹33.3",
+     "weight": 0.2,
+     "why": "વજન 20% • ગ્રોથ વગરની વેલ્યુ"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "ત્રણ ",
+    "દૃશ્યો"
+   ],
+   "cases": [
+    {
+     "name": "🐻 મંદી",
+     "value": "₹160",
+     "h": 0.632
+    },
+    {
+     "name": "⚖️ સામાન્ય",
+     "value": "₹195",
+     "h": 0.771
+    },
+    {
+     "name": "🐂 તેજી",
+     "value": "₹253",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "વેઇટેડ ફેર વેલ્યુ",
+   "fv": 201.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "પરિણામ",
+   "box": [
+    "ભાવ ફેર વેલ્યુથી ઉપર છે ⚠️"
+   ],
+   "rows": [
+    [
+     "બજાર ભાવ",
+     "₹429",
+     "orange"
+    ],
+    [
+     "ફેર વેલ્યુ",
+     "₹201",
+     "teal"
+    ],
+    [
+     "અપસાઇડ",
+     "-53%",
+     "num2"
+    ],
+    [
+     "સેફ્ટી બફર ભાવ (37%)",
+     "₹125",
+     "coral"
+    ],
+    [
+     "કોન્ફિડન્સ",
+     "59/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " સિમ્યુલેશન"
+   ],
+   "price": 429.29998779296875,
+   "p10": 117.56769459881978,
+   "p50": 191.99999162335195,
+   "p90": 342.3582008171438,
+   "labels": [
+    "₹118",
+    "₹192",
+    "₹342"
+   ],
+   "priceLabel": "ભાવ ₹429",
+   "axis": "નીચું 10% • મધ્યમ • ઊંચું 10%",
+   "prob": "4%",
+   "note": [
+    " સિમ્યુલેશનમાં વેલ્યુ ભાવથી ઉપર",
+    "ભાવ 32.6% વાર્ષિક ગ્રોથ માની રહ્યો છે"
+   ]
+  },
+  "closing": {
+   "title": "ડિસ્ક્લેમર",
+   "lines": [
+    "ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી.",
+    "ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે."
+   ],
+   "bold": "રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.",
+   "cta1": "હવે કયા શેરની ફેર વેલ્યુ જોઈએ?",
+   "cta2": "કોમેન્ટમાં લખો 👇"
+  }
+ },
+ "narration": [
+  "શું Jubilant FoodWorksનો ભાવ ફેર વેલ્યુથી 114 ટકા વધુ છે? ચાલો જોઈએ.",
+  "ભાવ 429 રૂપિયા, માર્કેટ કેપ 27779 કરોડ રૂપિયા, P/E 72, ROE 21 ટકા.",
+  "ફેરસ્કોપ 3 પદ્ધતિથી વેલ્યુ કાઢે છે, અને ડીસીએફને સૌથી વધુ, 50 ટકા વજન આપે છે.",
+  "મંદીમાં વેલ્યુ 160, તેજીમાં 253, અને વેઇટેડ ફેર વેલ્યુ 201 રૂપિયા.",
+  "એટલે ભાવ ફેર વેલ્યુથી 114 ટકા ઉપર છે. સેફ્ટી બફર ભાવ 125 રૂપિયા છે.",
+  "2000 સિમ્યુલેશનમાંથી 4 ટકામાં વેલ્યુ ભાવથી ઉપર. ભાવ 32.6 ટકા વાર્ષિક ગ્રોથ માની રહ્યો છે.",
+  "આ ફક્ત શૈક્ષણિક હેતુ માટે છે, રોકાણની સલાહ નથી. હવે કયા શેરની ફેર વેલ્યુ જોઈએ? કોમેન્ટમાં લખો."
+ ],
+ "youtube": {
+  "title": "Jubilant FoodWorks: ભાવ ફેર વેલ્યુથી 114% વધુ? | Stocks FairScope #JUBLFOOD #FairValue #shorts",
+  "description": "#JUBLFOOD #JubilantFoodWorks #StockMarket #FairValue #ShareMarketGujarati #Investing #NSE #StocksFairScope\n\n💬 હવે કયા શેરની ફેર વેલ્યુ જોઈએ? કોમેન્ટમાં લખો. 👇\n\nશેરની સાચી કિંમત જાણો! 📊\nઆજનો શેર: Jubilant FoodWorks (NSE: JUBLFOOD)\n17 ડિસેમ્બર 2026ના ડેટા મુજબ\n\n• બજાર ભાવ: ₹429\n• ફેર વેલ્યુ (અંદાજ): ₹201\n• સેફ્ટી બફર ભાવ: ₹125\n\nતમારા શેરનો વિગતવાર PDF રિપોર્ટ જોઈએ છે? મને મેસેજ કરો 📩\n\n⚠️ ફક્ત શૈક્ષણિક હેતુ માટે. રોકાણની સલાહ કે ખરીદ/વેચાણની ભલામણ નથી. ફેર વેલ્યુ જાહેર ડેટા પરથી મોડેલનો અંદાજ છે અને ખોટો પણ હોઈ શકે. રોકાણ પહેલાં SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.\n\nPhoto credits (Wikimedia Commons):\nDelhi Dominos Delivery (289011309).jpg - Tracy Hunter from Spokane, USA - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Delhi_Dominos_Delivery_(289011309).jpg\nDomino's delivery motorcycles in Noida.jpg - subbu arumugam from chicago, united states - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Domino%27s_delivery_motorcycles_in_Noida.jpg\nDominos Pizza in Goa.jpg - Adrian Sulc - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dominos_Pizza_in_Goa.jpg\nNew Market Fast Food.JPG - Robin Banerji - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:New_Market_Fast_Food.JPG\nWww.thinkrefrigeration.com - panoramio.jpg - mustak786 - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Www.thinkrefrigeration.com_-_panoramio.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "JUBLFOOD",
+   "Jubilant FoodWorks"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Delhi_Dominos_Delivery_%28289011309%29.jpg/1920px-Delhi_Dominos_Delivery_%28289011309%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Delhi Dominos Delivery (289011309).jpg - Tracy Hunter from Spokane, USA - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Delhi_Dominos_Delivery_(289011309).jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Domino%27s_delivery_motorcycles_in_Noida.jpg/1920px-Domino%27s_delivery_motorcycles_in_Noida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Domino's delivery motorcycles in Noida.jpg - subbu arumugam from chicago, united states - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Domino%27s_delivery_motorcycles_in_Noida.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Dominos_Pizza_in_Goa.jpg/1920px-Dominos_Pizza_in_Goa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Dominos Pizza in Goa.jpg - Adrian Sulc - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dominos_Pizza_in_Goa.jpg",
+   "file": "company/p3.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/New_Market_Fast_Food.JPG/1920px-New_Market_Fast_Food.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "New Market Fast Food.JPG - Robin Banerji - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:New_Market_Fast_Food.JPG",
+   "file": "company/p4.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Www.thinkrefrigeration.com_-_panoramio.jpg/1920px-Www.thinkrefrigeration.com_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Www.thinkrefrigeration.com - panoramio.jpg - mustak786 - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Www.thinkrefrigeration.com_-_panoramio.jpg",
+   "file": "company/p5.jpg"
+  }
+ ]
+}
