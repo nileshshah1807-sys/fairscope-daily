@@ -1,0 +1,396 @@
+{
+ "market": "us",
+ "lang": "en",
+ "theme": "liberty",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-US",
+ "symbol": "ORCL",
+ "company": "Oracle",
+ "date": "2026-12-17",
+ "numbers": {
+  "price": 108.31999969482422,
+  "fair_value": 85.01151576910458,
+  "margin_price": 52.29235831529008,
+  "upside_pct": -21.51817207476726,
+  "confidence": 64,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Price 27% above fair value?",
+   "name1": "Oracle",
+   "name2": "",
+   "size": 150,
+   "sub": "US: ORCL • Information Technology",
+   "date": "Data as of 17 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "$108"
+    ],
+    [
+     "Market cap",
+     "$350.5B"
+    ],
+    [
+     "P/E ratio",
+     "17.5×"
+    ],
+    [
+     "ROE",
+     "32%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ $345M / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "$22.79",
+     "weight": 0.55,
+     "why": "Weight 55% • future cash flows, WACC 10.4%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "$146",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "$18.58",
+     "weight": 0.1,
+     "why": "Weight 10% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "$116",
+     "h": 1.0
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "$65.54",
+     "h": 0.567
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "$93.44",
+     "h": 0.809
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 85.01,
+   "decimals": 2,
+   "prefix": "$"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "$108",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "$85.01",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-22%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (38%)",
+     "$52.29",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "64/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 108.31999969482422,
+   "p10": 51.361968522018934,
+   "p50": 72.66957022019129,
+   "p90": 105.5702170261795,
+   "labels": [
+    "$51.36",
+    "$72.67",
+    "$106"
+   ],
+   "priceLabel": "Price $108",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "9%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 24.5% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a registered financial adviser before investing.",
+   "cta1": "Which stock should I value next?",
+   "cta2": "Comment below 👇"
+  }
+ },
+ "narration": [
+  "Is Oracle trading 27 percent above its fair value? Let's find out. Welcome to Stocks FairScope. Today we take a detailed look at Oracle, listed on the US as ORCL. First, let's understand the business, and then we'll work out its fair value.",
+  "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing.",
+  "Oracle is in the Technology sector, in the Information Technology industry. It is headquartered in Austin, United States, and employs about 141,000 people. Its market capitalisation is about 350.5 billion dollars.",
+  "Over the last 4 years, revenue moved from 50.0 billion dollars to 67.4 billion dollars, a compound growth of about 10.5 percent a year. Net profit moved from 8.5 billion dollars to 17.1 billion dollars.",
+  "The share trades at 108 dollars, between a 52 week low of 92.27 and a high of 250. The P E ratio is 17.5, and price to book is 4.2. Return on equity is 32 percent, with an operating margin of 35 percent and a net margin of 23 percent. Total debt is 172.6 billion dollars, against cash of 34.7 billion dollars.",
+  "Now, the fair value. FairScope uses 3 valuation methods. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 10.4 percent. It gives 22.79 dollars, with a weight of 55 percent. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 146 dollars, with a weight of 35 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 18.58 dollars, with a weight of 10 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 116 dollars. The base case gives 65.54, and the bull case 93.44. Weighting all three, the fair value comes to about 85.01 dollars.",
+  "So the market price is about 27 percent above our fair value estimate. The safety-buffer price, which includes a margin of safety, is 52.29 dollars. The confidence score of this valuation is 64 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 72.67 dollars, with most results between 51.36 and 106. In 9% of the runs, value came out above today's price. And a reverse D C F shows that today's price implies about 24.5 percent yearly growth.",
+  "To sum up: Oracle trades at 108 dollars, against a fair value estimate of about 85.01 dollars, and a safety-buffer price of 52.29 dollars. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a registered financial adviser before investing. Which stock should I value next? Tell me in the comments. And if you found this useful, like and subscribe to Stocks FairScope."
+ ],
+ "youtube": {
+  "title": "Oracle: Price 27% above fair value? Business & valuation explained #ORCL #FairValue #StockMarket",
+  "description": "#ORCL #Oracle #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\n💬 Which stock should I value next? Tell me in the comments. 👇\n\nWhat is a stock really worth? 📊\nToday's stock: Oracle (ORCL)\nData as of 17 December 2026\n\n• Price: $108\n• Fair value (estimate): $85.01\n• Safety-buffer price: $52.29\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a registered financial adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nGerman Sailing Grand Prix 2006 Oracle-2.jpg - VollwertBIT - CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:German_Sailing_Grand_Prix_2006_Oracle-2.jpg\nLarry Ellison on stage.jpg - Oracle Corporate Communications - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Larry_Ellison_on_stage.jpg\nOracleMarkham.JPG - Raysonho @ Open Grid Scheduler / Grid Engine - CC0 - https://commons.wikimedia.org/wiki/File:OracleMarkham.JPG\nOracle Campus in Austin 2018.jpg - DronePhotographer - CC0 - https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg\nOracle Conference Center, Oracle HQ.JPG - BrokenSphere - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Oracle_Conference_Center,_Oracle_HQ.JPG\nOracle Fountain (6532480).jpg - Peter Kaminski from San Francisco, California, USA - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Oracle_Fountain_(6532480).jpg\nOracle HQ3.jpg - moppet65535 - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Oracle_HQ3.jpg\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "ORCL",
+   "Oracle"
+  ]
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does Oracle do?",
+   "text": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Technology"
+    ],
+    [
+     "Industry",
+     "Information Technology"
+    ],
+    [
+     "Headquarters",
+     "Austin, United States"
+    ],
+    [
+     "Employees",
+     "141,000"
+    ],
+    [
+     "Market cap",
+     "$350.5B"
+    ],
+    [
+     "US",
+     "ORCL"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2023",
+     "rev": "$50.0B",
+     "net": "$8.5B",
+     "hr": 0.742,
+     "hn": 0.126
+    },
+    {
+     "year": "2024",
+     "rev": "$53.0B",
+     "net": "$10.5B",
+     "hr": 0.786,
+     "hn": 0.155
+    },
+    {
+     "year": "2025",
+     "rev": "$57.4B",
+     "net": "$12.4B",
+     "hr": 0.852,
+     "hn": 0.185
+    },
+    {
+     "year": "2026",
+     "rev": "$67.4B",
+     "net": "$17.1B",
+     "hr": 1.0,
+     "hn": 0.254
+    }
+   ],
+   "note": "Revenue growth: 10.5% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "$108"
+    ],
+    [
+     "P/E ratio",
+     "17.5×"
+    ],
+    [
+     "Price / book",
+     "4.2×"
+    ],
+    [
+     "ROE",
+     "32%"
+    ],
+    [
+     "Operating margin",
+     "35%"
+    ],
+    [
+     "Net margin",
+     "23%"
+    ],
+    [
+     "Total debt",
+     "$172.6B"
+    ],
+    [
+     "Cash",
+     "$34.7B"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "$108"
+    ],
+    [
+     "Fair value",
+     "$85.01"
+    ],
+    [
+     "Upside",
+     "-22%"
+    ],
+    [
+     "Safety-buffer price",
+     "$52.29"
+    ]
+   ],
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/German_Sailing_Grand_Prix_2006_Oracle-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "German Sailing Grand Prix 2006 Oracle-2.jpg - VollwertBIT - CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:German_Sailing_Grand_Prix_2006_Oracle-2.jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Larry_Ellison_on_stage.jpg/1920px-Larry_Ellison_on_stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Larry Ellison on stage.jpg - Oracle Corporate Communications - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Larry_Ellison_on_stage.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/OracleMarkham.JPG/1920px-OracleMarkham.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "OracleMarkham.JPG - Raysonho @ Open Grid Scheduler / Grid Engine - CC0 - https://commons.wikimedia.org/wiki/File:OracleMarkham.JPG",
+   "file": "company/p3.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Oracle_Campus_in_Austin_2018.jpg/1920px-Oracle_Campus_in_Austin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Oracle Campus in Austin 2018.jpg - DronePhotographer - CC0 - https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg",
+   "file": "company/p4.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Oracle_Conference_Center%2C_Oracle_HQ.JPG/1920px-Oracle_Conference_Center%2C_Oracle_HQ.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Oracle Conference Center, Oracle HQ.JPG - BrokenSphere - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Oracle_Conference_Center,_Oracle_HQ.JPG",
+   "file": "company/p5.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Oracle_Fountain_%286532480%29.jpg/1920px-Oracle_Fountain_%286532480%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Oracle Fountain (6532480).jpg - Peter Kaminski from San Francisco, California, USA - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Oracle_Fountain_(6532480).jpg",
+   "file": "company/p6.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Oracle_HQ3.jpg/1920px-Oracle_HQ3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Oracle HQ3.jpg - moppet65535 - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Oracle_HQ3.jpg",
+   "file": "company/p7.jpg"
+  }
+ ]
+}
