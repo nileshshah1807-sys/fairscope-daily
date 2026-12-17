@@ -1,0 +1,217 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "vibrant",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "UNIONBANK",
+ "company": "Union Bank of India",
+ "date": "2026-12-18",
+ "numbers": {
+  "price": 195.64999389648438,
+  "fair_value": 312.38328781082333,
+  "margin_price": 215.5925275568236,
+  "upside_pct": 59.66434835469552,
+  "confidence": 65,
+  "case": "below_buffer"
+ },
+ "scenes": {
+  "title": {
+   "pill": "फेयर वैल्यू भाव से 60% ज़्यादा?",
+   "name1": "Union Bank",
+   "name2": "of India",
+   "size": 124,
+   "sub": "NSE: UNIONBANK • Financial Services",
+   "date": "18 दिसंबर 2026 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹196"
+    ],
+    [
+     "मार्केट कैप",
+     "₹1.52 लाख Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "6.9×"
+    ],
+    [
+     "ROE",
+     "16%"
+    ]
+   ],
+   "note": "",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹448",
+     "weight": 0.5,
+     "why": "वज़न 50% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹147",
+     "weight": 0.35,
+     "why": "वज़न 35% • भविष्य के कैश फ्लो, WACC 13.5%"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹236",
+     "weight": 0.15,
+     "why": "वज़न 15% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹292",
+     "h": 0.867
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹311",
+     "h": 0.924
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹336",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 312.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव सेफ्टी बफर भाव से भी नीचे ✓"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹196",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹312",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "+60%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (31%)",
+     "₹216",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "65/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 195.64999389648438,
+   "p10": 266.75967688875505,
+   "p50": 313.54713359533827,
+   "p90": 380.35835385808855,
+   "labels": [
+    "₹267",
+    "₹314",
+    "₹380"
+   ],
+   "priceLabel": "भाव ₹196",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "100%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव 23.9% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+    "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।"
+   ],
+   "bold": "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।",
+   "cta1": "अगले किस शेयर की फेयर वैल्यू देखें?",
+   "cta2": "कमेंट में बताएं 👇"
+  }
+ },
+ "narration": [
+  "क्या Union Bank of India की फेयर वैल्यू भाव से 60 प्रतिशत ज़्यादा है? आइए देखें।",
+  "भाव 196 रुपये, मार्केट कैप 1.52 लाख करोड़ रुपये, P/E 7, ROE 16 प्रतिशत।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और पीयर तुलना को सबसे ज़्यादा, 50 प्रतिशत वज़न देता है।",
+  "मंदी में वैल्यू 292, तेजी में 336, और वेटेड फेयर वैल्यू 312 रुपये।",
+  "यानी फेयर वैल्यू भाव से 60 प्रतिशत ऊपर, और भाव सेफ्टी बफर भाव 216 रुपये से भी नीचे है।",
+  "2000 सिमुलेशन में से 100 प्रतिशत में वैल्यू भाव से ऊपर। भाव 23.9 प्रतिशत सालाना ग्रोथ मान रहा है।",
+  "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। अगले किस शेयर की फेयर वैल्यू देखें? कमेंट में बताएं।"
+ ],
+ "youtube": {
+  "title": "Union Bank of India: फेयर वैल्यू भाव से 60% ज़्यादा? | Stocks #UNIONBANK #FairValue #shorts",
+  "description": "#UNIONBANK #UnionBankofIndia #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\n💬 अगले किस शेयर की फेयर वैल्यू देखें? कमेंट में बताएं। 👇\n\nशेयर की सही कीमत जानें! 📊\nआज का शेयर: Union Bank of India (NSE: UNIONBANK)\n18 दिसंबर 2026 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹196\n• फेयर वैल्यू (अनुमान): ₹312\n• सेफ्टी बफर भाव: ₹216\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं। फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है। निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।\n\nPhoto credits (Wikimedia Commons):\nUnion Bank of India, ex-Andhra Bank, Udaynagar, Nagpur..jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Union_Bank_of_India,_ex-Andhra_Bank,_Udaynagar,_Nagpur..jpg\nBharchhan, Odisha, India - panoramio.jpg - Deepak das - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Bharchhan,_Odisha,_India_-_panoramio.jpg\nAndhra union bank.png - Barsha kanungo - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Andhra_union_bank.png\nCorporation Bank Chandrapur before merger.jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Corporation_Bank_Chandrapur_before_merger.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "UNIONBANK",
+   "Union Bank of India"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Union_Bank_of_India%2C_ex-Andhra_Bank%2C_Udaynagar%2C_Nagpur..jpg/1920px-Union_Bank_of_India%2C_ex-Andhra_Bank%2C_Udaynagar%2C_Nagpur..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Union Bank of India, ex-Andhra Bank, Udaynagar, Nagpur..jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Union_Bank_of_India,_ex-Andhra_Bank,_Udaynagar,_Nagpur..jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Bharchhan%2C_Odisha%2C_India_-_panoramio.jpg/1920px-Bharchhan%2C_Odisha%2C_India_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bharchhan, Odisha, India - panoramio.jpg - Deepak das - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Bharchhan,_Odisha,_India_-_panoramio.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Andhra_union_bank.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Andhra union bank.png - Barsha kanungo - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Andhra_union_bank.png",
+   "file": "company/p3.png"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Corporation_Bank_Chandrapur_before_merger.jpg/1920px-Corporation_Bank_Chandrapur_before_merger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Corporation Bank Chandrapur before merger.jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Corporation_Bank_Chandrapur_before_merger.jpg",
+   "file": "company/p4.jpg"
+  }
+ ]
+}
