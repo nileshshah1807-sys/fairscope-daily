@@ -1,0 +1,217 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "UNIONBANK",
+ "company": "Union Bank of India",
+ "date": "2026-12-18",
+ "numbers": {
+  "price": 195.64999389648438,
+  "fair_value": 312.38328781082333,
+  "margin_price": 215.5925275568236,
+  "upside_pct": 59.66434835469552,
+  "confidence": 65,
+  "case": "below_buffer"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Fair value 60% above price?",
+   "name1": "Union Bank",
+   "name2": "of India",
+   "size": 124,
+   "sub": "NSE: UNIONBANK • Financial Services",
+   "date": "Data as of 18 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹196"
+    ],
+    [
+     "Market cap",
+     "₹1.52 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "6.9×"
+    ],
+    [
+     "ROE",
+     "16%"
+    ]
+   ],
+   "note": "",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "Peer multiples",
+     "value": "₹448",
+     "weight": 0.5,
+     "why": "Weight 50% • compared with similar companies"
+    },
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹147",
+     "weight": 0.35,
+     "why": "Weight 35% • future cash flows, WACC 13.5%"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹236",
+     "weight": 0.15,
+     "why": "Weight 15% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹292",
+     "h": 0.867
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹311",
+     "h": 0.924
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹336",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 312.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is below even the safety-buffer price ✓"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹196",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹312",
+     "teal"
+    ],
+    [
+     "Upside",
+     "+60%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (31%)",
+     "₹216",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "65/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 195.64999389648438,
+   "p10": 266.75967688875505,
+   "p50": 313.54713359533827,
+   "p90": 380.35835385808855,
+   "labels": [
+    "₹267",
+    "₹314",
+    "₹380"
+   ],
+   "priceLabel": "Price ₹196",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "100%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 23.9% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Which stock should I value next?",
+   "cta2": "Comment below 👇"
+  }
+ },
+ "narration": [
+  "Is the fair value of Union Bank of India 60 percent above its price? Let's find out.",
+  "Price 196 rupees, market cap 1.52 lakh crore rupees, P E ratio 7, R O E 16 percent.",
+  "FairScope uses 3 valuation methods, and gives peer comparison the most weight, 50 percent.",
+  "Bear case value 292, bull case 336, and the weighted fair value is 312 rupees.",
+  "So fair value is 60 percent above the price, and the price is even below the safety-buffer price of 216 rupees.",
+  "Out of 2000 simulations, 100 percent put the value above the price. Today's price implies 23.9 percent yearly growth.",
+  "This is for education only, not investment advice. Which stock should I value next? Tell me in the comments."
+ ],
+ "youtube": {
+  "title": "Union Bank of India: Fair value 60% above price? | Stocks FairScope #UNIONBANK #FairValue #shorts",
+  "description": "#UNIONBANK #UnionBankofIndia #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\n💬 Which stock should I value next? Tell me in the comments. 👇\n\nWhat is a stock really worth? 📊\nToday's stock: Union Bank of India (NSE: UNIONBANK)\nData as of 18 December 2026\n\n• Price: ₹196\n• Fair value (estimate): ₹312\n• Safety-buffer price: ₹216\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nUnion Bank of India, ex-Andhra Bank, Udaynagar, Nagpur..jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Union_Bank_of_India,_ex-Andhra_Bank,_Udaynagar,_Nagpur..jpg\nBharchhan, Odisha, India - panoramio.jpg - Deepak das - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Bharchhan,_Odisha,_India_-_panoramio.jpg\nAndhra union bank.png - Barsha kanungo - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Andhra_union_bank.png\nCorporation Bank Chandrapur before merger.jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Corporation_Bank_Chandrapur_before_merger.jpg\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "UNIONBANK",
+   "Union Bank of India"
+  ]
+ },
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Union_Bank_of_India%2C_ex-Andhra_Bank%2C_Udaynagar%2C_Nagpur..jpg/1920px-Union_Bank_of_India%2C_ex-Andhra_Bank%2C_Udaynagar%2C_Nagpur..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Union Bank of India, ex-Andhra Bank, Udaynagar, Nagpur..jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Union_Bank_of_India,_ex-Andhra_Bank,_Udaynagar,_Nagpur..jpg",
+   "file": "company/p1.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Bharchhan%2C_Odisha%2C_India_-_panoramio.jpg/1920px-Bharchhan%2C_Odisha%2C_India_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bharchhan, Odisha, India - panoramio.jpg - Deepak das - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Bharchhan,_Odisha,_India_-_panoramio.jpg",
+   "file": "company/p2.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Andhra_union_bank.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Andhra union bank.png - Barsha kanungo - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Andhra_union_bank.png",
+   "file": "company/p3.png"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Corporation_Bank_Chandrapur_before_merger.jpg/1920px-Corporation_Bank_Chandrapur_before_merger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Corporation Bank Chandrapur before merger.jpg - Ganesh Dhamodkar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Corporation_Bank_Chandrapur_before_merger.jpg",
+   "file": "company/p4.jpg"
+  }
+ ]
+}
