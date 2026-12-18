@@ -1,0 +1,196 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "vibrant",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "ZYDUSLIFE",
+ "company": "Zydus Lifesciences",
+ "date": "2026-12-19",
+ "numbers": {
+  "price": 1333.5,
+  "fair_value": 1321.8572902521719,
+  "margin_price": 927.4328673633038,
+  "upside_pct": -0.8730940943253218,
+  "confidence": 66,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Price 1% above fair value?",
+   "name1": "Zydus",
+   "name2": "Lifesciences",
+   "size": 100,
+   "sub": "NSE: ZYDUSLIFE • Healthcare",
+   "date": "Data as of 19 December 2026"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹1,334"
+    ],
+    [
+     "Market cap",
+     "₹1.34 lakh Cr"
+    ],
+    [
+     "P/E ratio",
+     "29.5×"
+    ],
+    [
+     "ROE",
+     "21%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹2,921 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹1,178",
+     "weight": 0.5,
+     "why": "Weight 50% • future cash flows, WACC 9.1%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹1,641",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹436",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹879",
+     "h": 0.424
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹1,169",
+     "h": 0.564
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹2,072",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 1322.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹1,334",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹1,322",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-1%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (30%)",
+     "₹927",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "66/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 1333.5,
+   "p10": 810.9699297122145,
+   "p50": 1181.2895592936998,
+   "p90": 1887.0821731326332,
+   "labels": [
+    "₹811",
+    "₹1,181",
+    "₹1,887"
+   ],
+   "priceLabel": "Price ₹1,334",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "37%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 18.9% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Which stock should I value next?",
+   "cta2": "Comment below 👇"
+  }
+ },
+ "narration": [
+  "Is Zydus Lifesciences trading 1 percent above its fair value? Let's find out.",
+  "Price 1334 rupees, market cap 1.34 lakh crore rupees, P E ratio 30, R O E 21 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 50 percent.",
+  "Bear case value 879, bull case 2072, and the weighted fair value is 1322 rupees.",
+  "So the price is 1 percent above fair value. The safety-buffer price is 927 rupees.",
+  "Out of 2000 simulations, 37 percent put the value above the price. Today's price implies 18.9 percent yearly growth.",
+  "This is for education only, not investment advice. Which stock should I value next? Tell me in the comments."
+ ],
+ "youtube": {
+  "title": "Zydus Lifesciences: Price 1% above fair value? | Stocks FairScope #ZYDUSLIFE #FairValue #shorts",
+  "description": "#ZYDUSLIFE #ZydusLifesciences #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\n💬 Which stock should I value next? Tell me in the comments. 👇\n\nWhat is a stock really worth? 📊\nToday's stock: Zydus Lifesciences (NSE: ZYDUSLIFE)\nData as of 19 December 2026\n\n• Price: ₹1,334\n• Fair value (estimate): ₹1,322\n• Safety-buffer price: ₹927\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "ZYDUSLIFE",
+   "Zydus Lifesciences"
+  ]
+ },
+ "photos": []
+}

@@ -1,0 +1,196 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "vibrant",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "ZYDUSLIFE",
+ "company": "Zydus Lifesciences",
+ "date": "2026-12-19",
+ "numbers": {
+  "price": 1333.5,
+  "fair_value": 1321.8572902521719,
+  "margin_price": 927.4328673633038,
+  "upside_pct": -0.8730940943253218,
+  "confidence": 66,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "भाव फेयर वैल्यू से 1% ज़्यादा?",
+   "name1": "Zydus",
+   "name2": "Lifesciences",
+   "size": 100,
+   "sub": "NSE: ZYDUSLIFE • Healthcare",
+   "date": "19 दिसंबर 2026 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹1,334"
+    ],
+    [
+     "मार्केट कैप",
+     "₹1.34 लाख Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "29.5×"
+    ],
+    [
+     "ROE",
+     "21%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹2,921 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹1,178",
+     "weight": 0.5,
+     "why": "वज़न 50% • भविष्य के कैश फ्लो, WACC 9.1%"
+    },
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹1,641",
+     "weight": 0.3,
+     "why": "वज़न 30% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹436",
+     "weight": 0.2,
+     "why": "वज़न 20% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹879",
+     "h": 0.424
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹1,169",
+     "h": 0.564
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹2,072",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 1322.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव फेयर वैल्यू से ऊपर है ⚠️"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹1,334",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹1,322",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "-1%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (30%)",
+     "₹927",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "66/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 1333.5,
+   "p10": 810.9699297122145,
+   "p50": 1181.2895592936998,
+   "p90": 1887.0821731326332,
+   "labels": [
+    "₹811",
+    "₹1,181",
+    "₹1,887"
+   ],
+   "priceLabel": "भाव ₹1,334",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "37%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव 18.9% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+    "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।"
+   ],
+   "bold": "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।",
+   "cta1": "अगले किस शेयर की फेयर वैल्यू देखें?",
+   "cta2": "कमेंट में बताएं 👇"
+  }
+ },
+ "narration": [
+  "क्या Zydus Lifesciences का भाव फेयर वैल्यू से 1 प्रतिशत ज़्यादा है? आइए देखें।",
+  "भाव 1334 रुपये, मार्केट कैप 1.34 लाख करोड़ रुपये, P/E 30, ROE 21 प्रतिशत।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और डीसीएफ को सबसे ज़्यादा, 50 प्रतिशत वज़न देता है।",
+  "मंदी में वैल्यू 879, तेजी में 2072, और वेटेड फेयर वैल्यू 1322 रुपये।",
+  "यानी भाव फेयर वैल्यू से 1 प्रतिशत ऊपर है। सेफ्टी बफर भाव 927 रुपये है।",
+  "2000 सिमुलेशन में से 37 प्रतिशत में वैल्यू भाव से ऊपर। भाव 18.9 प्रतिशत सालाना ग्रोथ मान रहा है।",
+  "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। अगले किस शेयर की फेयर वैल्यू देखें? कमेंट में बताएं।"
+ ],
+ "youtube": {
+  "title": "Zydus Lifesciences: भाव फेयर वैल्यू से 1% ज़्यादा? | Stocks FairScope #ZYDUSLIFE #FairValue #shorts",
+  "description": "#ZYDUSLIFE #ZydusLifesciences #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\n💬 अगले किस शेयर की फेयर वैल्यू देखें? कमेंट में बताएं। 👇\n\nशेयर की सही कीमत जानें! 📊\nआज का शेयर: Zydus Lifesciences (NSE: ZYDUSLIFE)\n19 दिसंबर 2026 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹1,334\n• फेयर वैल्यू (अनुमान): ₹1,322\n• सेफ्टी बफर भाव: ₹927\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं। फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है। निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nMumbai Skyline at Night.jpg - Cididity Hat - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "ZYDUSLIFE",
+   "Zydus Lifesciences"
+  ]
+ },
+ "photos": []
+}
