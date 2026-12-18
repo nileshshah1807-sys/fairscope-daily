@@ -1,8 +1,9 @@
 name: Daily stock videos
 
 on:
-  schedule:
-    - cron: "47 19 * * *" # 1:17 AM IST (GitHub often starts timed runs hours late, so start early; odd minute = less busy)
+  # Daily timer off 19-31 Dec 2026: a Claude cloud task makes the videos instead. Restore to re-enable:
+  # schedule:
+  #   - cron: "47 19 * * *" # 1:17 AM IST
   workflow_dispatch:
     inputs:
       market: { description: "india, us or both", default: "both" }
