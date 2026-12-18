@@ -1,14 +1,8 @@
-import { loadFont as loadPoppins } from "@remotion/google-fonts/Poppins";
-import { loadFont as loadGujarati } from "@remotion/google-fonts/NotoSansGujarati";
-import { loadFont as loadDevanagari } from "@remotion/google-fonts/NotoSansDevanagari";
+import "./fonts";
 import content from "./content.json";
 
-const poppins = loadPoppins("normal", { weights: ["400", "600", "700", "800", "900"], subsets: ["latin"] });
-const gujarati = loadGujarati("normal", { weights: ["400", "600", "700", "800", "900"], subsets: ["gujarati"] });
-const devanagari = loadDevanagari("normal", { weights: ["400", "600", "700", "800", "900"], subsets: ["devanagari"] });
-
 // Poppins for Latin letters and digits; Gujarati / Hindi glyphs fall through to Noto Sans.
-export const FONT = `${poppins.fontFamily}, ${gujarati.fontFamily}, ${devanagari.fontFamily}, sans-serif`;
+export const FONT = `Poppins, "Noto Sans Gujarati", "Noto Sans Devanagari", sans-serif`;
 
 /** "#RRGGBB" + alpha -> rgba() */
 export const a = (hex: string, alpha: number) =>
