@@ -103,8 +103,12 @@ export const DailyVideo: React.FC = () => {
             <ScenePhoto src={(content as { photos?: { file: string }[] }).photos?.[i]?.file ?? `bg/${content.market}/scene${i + 1}.jpg`} frames={Math.round(scene.duration * fps) + 12} />
           </Sequence>
         ))}
-        <div style={{ position: "absolute", top: 72, left: 0, right: 0, textAlign: "center", fontWeight: 700, letterSpacing: 6, fontSize: 28, color: C.dim, textShadow: `0 2px 12px ${a(C.bgBottom, 0.7)}` }}>
-          DR. NILESH SHAH • <span style={{ color: C.capHigh }}>STOCKS FAIRSCOPE</span>
+        {/* brand badge under the scene cards (they end 470px up), above the Shorts/Reels title strip */}
+        <div style={{ position: "absolute", bottom: 392, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 14, padding: "10px 30px 10px 12px", borderRadius: 60, background: a(C.bgBottom, 0.55), border: `2px solid ${a(C.teal, 0.5)}`, boxShadow: `0 8px 28px ${a(C.bgBottom, 0.45)}`, fontWeight: 800, letterSpacing: 4, fontSize: 30, color: C.ink }}>
+            <Img src={staticFile("logo_fairscope.png")} style={{ width: 52, height: 52, borderRadius: 14 }} />
+            DR. NILESH SHAH • <span style={{ color: C.capHigh }}>STOCKS FAIRSCOPE</span>
+          </div>
         </div>
         {SCENES.map((scene, i) => {
           const Scene = SCENE_COMPONENTS[i];
