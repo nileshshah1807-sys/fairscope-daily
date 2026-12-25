@@ -5,25 +5,25 @@
  "voice": "en-IN-NeerjaNeural",
  "digits": "",
  "locale": "en-US",
- "symbol": "MCO",
- "company": "Moody's",
- "date": "2026-12-04",
+ "symbol": "TPR",
+ "company": "Tapestry",
+ "date": "2026-12-26",
  "numbers": {
-  "price": 484.2699890136719,
-  "fair_value": 184.75367390191582,
-  "margin_price": 127.74396881218179,
-  "upside_pct": -61.84903502316765,
-  "confidence": 70,
-  "case": "above_fv"
+  "price": 129.8699951171875,
+  "fair_value": 131.6418005308912,
+  "margin_price": 97.64172006926455,
+  "upside_pct": 1.3642915841376002,
+  "confidence": 80,
+  "case": "below_fv"
  },
  "scenes": {
   "title": {
-   "pill": "Stock of the day • Fair value",
-   "name1": "Moody's",
+   "pill": "Fair value 1% above price?",
+   "name1": "Tapestry",
    "name2": "",
    "size": 150,
-   "sub": "US: MCO • Financials",
-   "date": "Data as of 04 December 2026"
+   "sub": "US: TPR • Consumer Discretionary",
+   "date": "Data as of 26 December 2026"
   },
   "snapshot": {
    "heading": [
@@ -33,22 +33,22 @@
    "stats": [
     [
      "Price",
-     "$484"
+     "$130"
     ],
     [
      "Market cap",
-     "$83.5B"
+     "$25.5B"
     ],
     [
      "P/E ratio",
-     "29.4×"
+     "16.7×"
     ],
     [
      "ROE",
-     "77%"
+     "434%"
     ]
    ],
-   "note": "💰 Normalised free cash flow ≈ $2.3B / year",
+   "note": "💰 Normalised free cash flow ≈ $1.2B / year",
    "chips": []
   },
   "methods": {
@@ -59,22 +59,22 @@
    ],
    "items": [
     {
-     "name": "Peer multiples",
-     "value": "$245",
+     "name": "DCF (cash flow)",
+     "value": "$140",
      "weight": 0.5,
-     "why": "Weight 50% • compared with similar companies"
+     "why": "Weight 50% • future cash flows, WACC 9.6%"
     },
     {
-     "name": "DCF (cash flow)",
-     "value": "$134",
-     "weight": 0.35,
-     "why": "Weight 35% • future cash flows, WACC 10.5%"
+     "name": "Peer multiples",
+     "value": "$144",
+     "weight": 0.3,
+     "why": "Weight 30% • compared with similar companies"
     },
     {
      "name": "Earnings power",
-     "value": "$75.81",
-     "weight": 0.15,
-     "why": "Weight 15% • value with no growth"
+     "value": "$42.31",
+     "weight": 0.2,
+     "why": "Weight 20% • value with no growth"
     }
    ]
   },
@@ -86,54 +86,55 @@
    "cases": [
     {
      "name": "🐻 Bear",
-     "value": "$162",
-     "h": 0.753
+     "value": "$86.22",
+     "h": 0.438
     },
     {
      "name": "⚖️ Base",
-     "value": "$181",
-     "h": 0.837
+     "value": "$122",
+     "h": 0.618
     },
     {
      "name": "🐂 Bull",
-     "value": "$216",
+     "value": "$197",
      "h": 1.0
     }
    ],
    "fvLabel": "Weighted fair value",
-   "fv": 185.0,
+   "fv": 132.0,
    "decimals": 0,
    "prefix": "$"
   },
   "verdict": {
    "heading": "The verdict",
    "box": [
-    "Price is above the estimated fair value ⚠️"
+    "Price is below fair value ✓",
+    "but not yet at the safety-buffer price ⚠️"
    ],
    "rows": [
     [
      "Price",
-     "$484",
+     "$130",
      "orange"
     ],
     [
      "Fair value",
-     "$185",
+     "$132",
      "teal"
     ],
     [
      "Upside",
-     "-62%",
+     "+1%",
      "num2"
     ],
     [
-     "Safety-buffer price (31%)",
-     "$128",
+     "Safety-buffer price (26%)",
+     "$97.64",
      "coral"
     ],
     [
      "Confidence",
-     "70/100",
+     "80/100",
      "num2"
     ]
    ]
@@ -144,52 +145,218 @@
     "2,000",
     " simulations"
    ],
-   "price": 484.2699890136719,
-   "p10": 155.93868207104802,
-   "p50": 181.6939050048129,
-   "p90": 212.94550895345282,
+   "price": 129.8699951171875,
+   "p10": 56.87807709308295,
+   "p50": 114.53864837050692,
+   "p90": 238.12924734314527,
    "labels": [
-    "$156",
-    "$182",
-    "$213"
+    "$56.88",
+    "$115",
+    "$238"
    ],
-   "priceLabel": "Price $484",
+   "priceLabel": "Price $130",
    "axis": "Low 10% • Middle • High 10%",
-   "prob": "0%",
+   "prob": "42%",
    "note": [
     " of simulations put value above the price",
-    "Today's price implies 38.0% yearly growth"
+    "Today's price implies 11.8% yearly growth"
    ]
   },
   "closing": {
    "title": "Disclaimer",
    "lines": [
-    "This is not investment advice.",
-    "Consult your financial advisor before investing."
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
    ],
-   "bold": "For educational purposes only.",
-   "cta1": "Want a detailed PDF fair-value report on your stock?",
-   "cta2": "Message me 📩"
+   "bold": "Consult a registered financial adviser before investing.",
+   "cta1": "Which stock should I value next?",
+   "cta2": "Comment below 👇"
   }
  },
  "narration": [
-  "Hello! Today's stock on Stocks FairScope is Moody's.",
-  "The price today is 484 dollars, and the market cap is about 83.5 billion dollars.",
-  "FairScope values it with 3 methods, and gives peer comparison the most weight.",
-  "Combining bear, base and bull scenarios, the fair value comes to about 185 dollars.",
-  "So today's price is about 162 percent above the fair value. The safety-buffer price is 128 dollars.",
-  "Out of 2000 simulations, 0 percent put the value above today's price.",
-  "This is not investment advice. For a detailed PDF report on your stock, message me."
+  "Is the fair value of Tapestry 1 percent above its price? Let's find out. Welcome to Stocks FairScope. Today we take a detailed look at Tapestry, listed on the US as TPR. First, let's understand the business, and then we'll work out its fair value.",
+  "Tapestry, Inc. provides accessories and lifestyle brand products in North America, Greater China, rest of Asia, and internationally. The company operates in two segments, Coach and Kate Spade.",
+  "Tapestry is in the Consumer Cyclical sector, in the Consumer Discretionary industry. It is headquartered in New York, United States, and employs about 12,600 people. Its market capitalisation is about 25.5 billion dollars.",
+  "Over the last 4 years, revenue moved from 6.7 billion dollars to 8.0 billion dollars, a compound growth of about 6.3 percent a year. Net profit moved from 936 million dollars to 1.5 billion dollars.",
+  "The share trades at 130 dollars, between a 52 week low of 109 and a high of 165. The P E ratio is 16.7, and price to book is 74.7. Return on equity is 434 percent, with an operating margin of 24 percent and a net margin of 20 percent. Total debt is 4.3 billion dollars, against cash of 782 million dollars.",
+  "Now, the fair value. FairScope uses 3 valuation methods. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 9.6 percent. It gives 140 dollars, with a weight of 50 percent. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 144 dollars, with a weight of 30 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 42.31 dollars, with a weight of 20 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 86.22 dollars. The base case gives 122, and the bull case 197. Weighting all three, the fair value comes to about 132 dollars.",
+  "So fair value is about 1 percent above the market price. But the safety-buffer price, 97.64 dollars, has not come yet. The safety buffer is a margin of safety, a discount to fair value that protects against errors in the estimates. The confidence score of this valuation is 80 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 115 dollars, with most results between 56.88 and 238. In 42% of the runs, value came out above today's price. And a reverse D C F shows that today's price implies about 11.8 percent yearly growth.",
+  "To sum up: Tapestry trades at 130 dollars, against a fair value estimate of about 132 dollars, and a safety-buffer price of 97.64 dollars. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a registered financial adviser before investing. Which stock should I value next? Tell me in the comments. And if you found this useful, like and subscribe to Stocks FairScope."
  ],
  "youtube": {
-  "title": "Moody's: what is its fair value? | Stocks FairScope #shorts",
-  "description": "What is a stock really worth? 📊\nToday's stock: Moody's (MCO)\nData as of 04 December 2026\n\n• Price: $484\n• Fair value (estimate): $185\n• Safety-buffer price: $128\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ Not investment advice. For educational purposes only. Consult your financial advisor before investing.\n\n#MCO #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\nPhoto credits (Wikimedia Commons):\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
+  "title": "Tapestry: Fair value 1% above price? Business & valuation explained #TPR #FairValue #StockMarket",
+  "description": "#TPR #Tapestry #StockMarket #FairValue #USStocks #Investing #StocksFairScope\n\n💬 Which stock should I value next? Tell me in the comments. 👇\n\nWhat is a stock really worth? 📊\nToday's stock: Tapestry (TPR)\nData as of 26 December 2026\n\n• Price: $130\n• Fair value (estimate): $132\n• Safety-buffer price: $97.64\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a registered financial adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nNew York Stock Exchange August 2017 02.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\nLower Manhattan from Governors Island with a fishing boat (46294p).jpg - Rhododendrites - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg\nWall Street Sign April 2022.jpg - Kidfly182 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg\nManhattan from Weehawken, NJ.jpg - Dmitry Avdeev - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg\nFederal Hall August 2017 01.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Federal_Hall_August_2017_01.jpg\nLower Manhattan from Jersey City November 2014 panorama 3.jpg - King of Hearts - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg\nNew York Stock Exchange August 2017 04.jpg - Arild Vågen - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_04.jpg",
   "tags": [
    "Stocks FairScope",
    "fair value",
    "stock market",
-   "MCO",
-   "Moody's"
+   "TPR",
+   "Tapestry"
   ]
- }
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does Tapestry do?",
+   "text": "Tapestry, Inc. provides accessories and lifestyle brand products in North America, Greater China, rest of Asia, and internationally. The company operates in two segments, Coach and Kate Spade."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Consumer Cyclical"
+    ],
+    [
+     "Industry",
+     "Consumer Discretionary"
+    ],
+    [
+     "Headquarters",
+     "New York, United States"
+    ],
+    [
+     "Employees",
+     "12,600"
+    ],
+    [
+     "Market cap",
+     "$25.5B"
+    ],
+    [
+     "US",
+     "TPR"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2023",
+     "rev": "$6.7B",
+     "net": "$936M",
+     "hr": 0.832,
+     "hn": 0.117
+    },
+    {
+     "year": "2024",
+     "rev": "$6.7B",
+     "net": "$816M",
+     "hr": 0.833,
+     "hn": 0.102
+    },
+    {
+     "year": "2025",
+     "rev": "$7.0B",
+     "net": "$183M",
+     "hr": 0.876,
+     "hn": 0.023
+    },
+    {
+     "year": "2026",
+     "rev": "$8.0B",
+     "net": "$1.5B",
+     "hr": 1.0,
+     "hn": 0.191
+    }
+   ],
+   "note": "Revenue growth: 6.3% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "$130"
+    ],
+    [
+     "P/E ratio",
+     "16.7×"
+    ],
+    [
+     "Price / book",
+     "74.7×"
+    ],
+    [
+     "ROE",
+     "434%"
+    ],
+    [
+     "Operating margin",
+     "24%"
+    ],
+    [
+     "Net margin",
+     "20%"
+    ],
+    [
+     "Total debt",
+     "$4.3B"
+    ],
+    [
+     "Cash",
+     "$782M"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "$130"
+    ],
+    [
+     "Fair value",
+     "$132"
+    ],
+    [
+     "Upside",
+     "+1%"
+    ],
+    [
+     "Safety-buffer price",
+     "$97.64"
+    ]
+   ],
+   "box": [
+    "Price is below fair value ✓",
+    "but not yet at the safety-buffer price ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": []
 }
