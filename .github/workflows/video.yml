@@ -119,7 +119,7 @@ jobs:
             TAG="draft-$D"
             gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Draft $D" --notes "Review video for $D (not public)." --prerelease
             for a in $(gh release view "$TAG" --json assets -q '.assets[].name'); do gh release delete-asset "$TAG" "$a" -y; done
-            gh release upload "$TAG" "out/$FILE" $(ls "out/${FILE%.mp4}.jpg" 2>/dev/null)  # long videos also have a cover
+            gh release upload "$TAG" "out/$FILE" $(ls "out/${FILE%.mp4}.jpg" 2>/dev/null)  # the cover
             URL="https://github.com/${{ github.repository }}/releases/download/$TAG/$FILE"
             python pipeline/gh.py body "$D" "$URL" > /tmp/body.md
             if [ -z "$ISSUE" ]; then

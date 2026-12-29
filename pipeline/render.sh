@@ -15,8 +15,8 @@ FF="$("$PY" -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')"
 "$FF" -y -loglevel error -i "$RAW" -vf "scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709" \
   -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv \
   -c:a copy -movflags +faststart "$2"
-if [ "$COMP" = Long ]; then  # YouTube cover next to the video: <name>.jpg
-  JPG="$(cd "$(dirname "$2")" && pwd)/$(basename "${2%.mp4}").jpg"
-  (cd "$ROOT/video" && npx remotion still Cover "$JPG" --image-format=jpeg --jpeg-quality=90 --log=error)
-fi
+# YouTube cover next to the video: <name>.jpg. The video still goes out if this fails.
+COVER=ShortCover; [ "$COMP" = Long ] && COVER=Cover
+JPG="$(cd "$(dirname "$2")" && pwd)/$(basename "${2%.mp4}").jpg"
+(cd "$ROOT/video" && npx remotion still $COVER "$JPG" --image-format=jpeg --jpeg-quality=90 --log=error) || echo "no cover for $2" >&2
 echo "rendered $2"

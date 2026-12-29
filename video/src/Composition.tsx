@@ -66,7 +66,7 @@ const SceneShell: React.FC<{ seconds: number; children: React.ReactNode }> = ({ 
 
 const SCENE_COMPONENTS = [TitleScene, SnapshotScene, MethodsScene, ScenariosScene, VerdictScene, RangeScene, ClosingScene];
 const SCENE_NAMES = ["Title", "Snapshot", "Methods", "Scenarios", "Verdict", "Simulations", "Disclaimer"];
-const DIGITS: Record<string, string> = { gu: "૦૧૨૩૪૫૬૭૮૯", hi: "०१२३४५६७८९" };
+export const DIGITS: Record<string, string> = { gu: "૦૧૨૩૪૫૬૭૮૯", hi: "०१२३४५६७८९" };
 
 /** Gujarati/Hindi video: rewrites every on-screen digit to the script's own digits, including counters and captions, whenever the text changes. */
 const useNativeDigits = (digits?: string) => {
