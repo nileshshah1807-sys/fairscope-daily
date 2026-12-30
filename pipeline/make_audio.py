@@ -93,8 +93,15 @@ for (clip, words, lead, _), scene in zip(clips, scenes):
     captions.append(scene_captions)
 
 # duck the beat under the voice (as voice.py does)
-gate = np.convolve((np.abs(voice) > .005).astype(float), np.ones(int(.3 * SR)), "same") > 0
-duck = 1 - .65 * np.convolve(gate.astype(float), np.ones(int(.15 * SR)) / int(.15 * SR), "same")
+def moving_sum(x: np.ndarray, n: int) -> np.ndarray:
+    """np.convolve(x, np.ones(n), "same") for whole numbers, by running total: instant instead of minutes per video."""
+    total = np.concatenate([[0], np.cumsum(x, dtype=np.int64)])
+    end = np.arange(len(x)) + (n - 1) // 2 + 1
+    return total[np.minimum(end, len(x))] - total[np.maximum(end - n, 0)]
+
+
+gate = moving_sum(np.abs(voice) > .005, int(.3 * SR)) > 0
+duck = 1 - .65 * moving_sum(gate, int(.15 * SR)) / int(.15 * SR)
 mix = music * duck[:, None] * .855 + voice[:, None] * .9
 mix = np.clip(mix / max(1.0, np.abs(mix).max() / .95), -1, 1)
 (VIDEO / "public").mkdir(exist_ok=True)

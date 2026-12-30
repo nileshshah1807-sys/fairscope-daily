@@ -11,7 +11,7 @@ import { Card, Count, Grad, Grow, Pill, Pop, Rise } from "./ui";
 const content = contentJson as any;
 const S = content.scenes;
 const FPS = 30;
-const COLOR: Record<string, string> = { orange: C.orange, teal: C.teal, num2: C.num2, coral: C.coral };
+const COLOR: Record<string, string> = { orange: C.orangeText, teal: C.tealText, num2: C.num2, coral: C.coralText };
 
 const Stage: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <AbsoluteFill style={{ padding: "150px 130px 120px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center", color: C.ink }}>
@@ -84,9 +84,9 @@ const Trend: React.FC<{ s: any }> = ({ s }) => (
         {s.bars.map((b: any, i: number) => (
           <div key={b.year} style={{ display: "flex", flexDirection: "column", alignItems: "center", flex: 1, height: "100%", justifyContent: "flex-end" }}>
             <div style={{ display: "flex", gap: 14, alignItems: "flex-end", height: "100%" }}>
-              {[[b.hr, b.rev, C.teal], [b.hn, b.net, C.coral]].map(([h, v, col], j) => (
+              {[[b.hr, b.rev, C.teal, C.tealText], [b.hn, b.net, C.coral, C.coralText]].map(([h, v, col, text], j) => (
                 <div key={j} style={{ display: "flex", flexDirection: "column", justifyContent: "flex-end", alignItems: "center", height: "100%", width: 110 }}>
-                  <Rise delay={1 + i * 0.2} style={{ fontSize: 24, fontWeight: 800, color: col as string, marginBottom: 8, whiteSpace: "nowrap" }}>{v as string}</Rise>
+                  <Rise delay={1 + i * 0.2} style={{ fontSize: 24, fontWeight: 800, color: text as string, marginBottom: 8, whiteSpace: "nowrap" }}>{v as string}</Rise>
                   <Grow delay={0.5 + i * 0.2} style={{ width: "100%", height: Math.max(6, 340 * (h as number)), borderRadius: "16px 16px 6px 6px", background: `linear-gradient(${col},${a(col as string, 0.55)})` }} />
                 </div>
               ))}
@@ -96,7 +96,7 @@ const Trend: React.FC<{ s: any }> = ({ s }) => (
         ))}
       </div>
       <div style={{ display: "flex", gap: 40, justifyContent: "center", fontSize: 30, fontWeight: 700, marginTop: 14 }}>
-        <span style={{ color: C.teal }}>■ Revenue</span><span style={{ color: C.coral }}>■ Net profit</span>
+        <span style={{ color: C.tealText }}>■ Revenue</span><span style={{ color: C.coralText }}>■ Net profit</span>
         {s.note ? <span>• {s.note}</span> : null}
       </div>
     </Card>
@@ -126,7 +126,7 @@ const Methods = () => (
 );
 
 const CASE = [`linear-gradient(${C.coralLight},${C.coral})`, `linear-gradient(${C.yellow},${C.orange})`, `linear-gradient(${C.tealLight},${C.teal})`];
-const CASE_TEXT = [C.coral, C.orange, C.teal];
+const CASE_TEXT = [C.coralText, C.orangeText, C.tealText];
 const Scenarios = () => (
   <Stage>
     <H>{S.scenarios.heading[0]}<Grad>{S.scenarios.heading[1]}</Grad></H>
@@ -182,6 +182,8 @@ const Range = () => {
   const lo = Math.min(r.price, r.p10) * 0.9, hi = Math.max(r.price, r.p90) * 1.1;
   const x = (v: number) => 60 + ((v - lo) / (hi - lo)) * 1380;
   const peak = x(r.p50);
+  // keeps the outer numbers from being cut off at the chart edge (21 = widest digit)
+  const inside = (px: number, label: string, anchor: string) => anchor === "end" ? Math.max(px, label.length * 21) : anchor === "start" ? Math.min(px, 1500 - label.length * 21) : px;
   return (
     <Stage>
       <H>{r.heading[0]}<Grad>{r.heading[1]}</Grad>{r.heading[2]}</H>
@@ -193,11 +195,11 @@ const Range = () => {
             {([[x(r.p10), r.labels[0], C.coral, "end"], [x(r.p50), r.labels[1], C.orange, "middle"], [x(r.p90), r.labels[2], C.teal, "start"]] as const).map(([px, label, color, anchor], i) => (
               <g key={label}>
                 <line x1={px} y1={60} x2={px} y2={340} stroke={color} strokeWidth={3} strokeDasharray="8 8" />
-                <text x={px} y={i === 1 ? 392 : 372} fill={C.ink} fontSize={32} fontWeight={800} textAnchor={anchor}>{label}</text>
+                <text x={inside(px, label, anchor)} y={i === 1 ? 392 : 372} fill={C.ink} fontSize={32} fontWeight={800} textAnchor={anchor}>{label}</text>
               </g>
             ))}
             <line x1={x(r.price)} y1={40} x2={x(r.price)} y2={340} stroke={C.ink} strokeWidth={5} />
-            <text x={x(r.price)} y={32} fill={C.ink} fontSize={34} fontWeight={800} textAnchor="middle">{r.priceLabel}</text>
+            <text x={Math.min(Math.max(x(r.price), 180), 1320)} y={32} fill={C.ink} fontSize={34} fontWeight={800} textAnchor="middle">{r.priceLabel}</text>
           </svg>
           <div style={{ fontSize: 30, fontWeight: 700 }}>{r.axis}</div>
         </Card>

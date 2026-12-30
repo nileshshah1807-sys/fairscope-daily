@@ -40,6 +40,13 @@ const THEMES = {
     ink: "#0B2E1F", num: "#A87F00", num2: "#008F45",
     card: "rgba(255,255,255,.92)", note: "linear-gradient(135deg,#FFF1C2,#D7F5E1)", blob: 0.2, veil: 0.8,
   },
+  sky: { // Morning sky: light blue, navy text, orange (no white text)
+    bgTop: "#F4FAFF", paper: "#E2F0FF", bgBottom: "#BBD9FF",
+    teal: "#12A876", tealLight: "#5FD3AB", orange: "#FF7A1A", coral: "#F4637A", coralLight: "#F9A3B1", yellow: "#FFB800",
+    tealText: "#08714E", orangeText: "#B84A00", coralText: "#B81D3C", // darker, to read on the light background
+    ink: "#0B1F4B", num: "#1D4ED8", num2: "#08714E", onAccent: "#0B1F4B", capText: "#0B1F4B", capHigh: "#1D4ED8",
+    card: "rgba(240,248,255,.90)", note: "linear-gradient(135deg,#FFE0B8,#C9E4FF)", blob: 0.2, veil: 0.8,
+  },
 };
 
 export type ThemeName = keyof typeof THEMES;
@@ -47,7 +54,7 @@ const chosen = (content as { theme?: string }).theme;
 export const THEME_NAME: ThemeName = chosen && chosen in THEMES ? (chosen as ThemeName) : "sunny";
 const T = THEMES[THEME_NAME];
 
-export const C = { onAccent: "#FFFFFF", capText: "#FFFFFF", capHigh: T.orange, ...T, dim: a(T.ink, 0.72), line: a(T.ink, 0.14) };
+export const C = { onAccent: "#FFFFFF", capText: "#FFFFFF", capHigh: T.orange, tealText: T.teal, orangeText: T.orange, coralText: T.coral, ...T, dim: a(T.ink, 0.72), line: a(T.ink, 0.14) };
 export const CARD: React.CSSProperties = {
   background: T.card,
   border: `2px solid ${a(T.orange, 0.3)}`,

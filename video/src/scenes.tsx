@@ -15,7 +15,7 @@ const Stage: React.FC<{ children: React.ReactNode }> = ({ children }) => (
 );
 const sub: React.CSSProperties = { fontSize: 44, color: C.dim, marginTop: 26, lineHeight: 1.4 };
 const note: React.CSSProperties = { marginTop: 40, padding: "28px 34px", fontSize: 44, lineHeight: 1.45, width: "100%" };
-const COLOR: Record<string, string> = { orange: C.orange, teal: C.teal, num2: C.num2, coral: C.coral };
+const COLOR: Record<string, string> = { orange: C.orangeText, teal: C.tealText, num2: C.num2, coral: C.coralText };
 
 export const TitleScene = () => (
   <Stage>
@@ -90,9 +90,9 @@ export const MethodsScene = () => (
 );
 
 const CASE_STYLE = [
-  { color: `linear-gradient(${C.coralLight},${C.coral})`, text: C.coral },
-  { color: `linear-gradient(${C.yellow},${C.orange})`, text: C.orange },
-  { color: `linear-gradient(${C.tealLight},${C.teal})`, text: C.teal },
+  { color: `linear-gradient(${C.coralLight},${C.coral})`, text: C.coralText },
+  { color: `linear-gradient(${C.yellow},${C.orange})`, text: C.orangeText },
+  { color: `linear-gradient(${C.tealLight},${C.teal})`, text: C.tealText },
 ];
 
 export const ScenariosScene = () => (
@@ -147,6 +147,8 @@ export const RangeScene = () => {
   const lo = Math.min(r.price, r.p10) * 0.9, hi = Math.max(r.price, r.p90) * 1.1;
   const x = (v: number) => 40 + ((v - lo) / (hi - lo)) * 820;
   const peak = x(r.p50);
+  // keeps the outer numbers from being cut off at the chart edge (20 = widest digit)
+  const inside = (px: number, label: string, anchor: string) => anchor === "end" ? Math.max(px, label.length * 20) : anchor === "start" ? Math.min(px, 900 - label.length * 20) : px;
   return (
     <Stage>
       <Heading>{r.heading[0]}<Grad>{r.heading[1]}</Grad>{r.heading[2]}</Heading>
@@ -169,7 +171,7 @@ export const RangeScene = () => {
               <g key={label}>
                 <line x1={px} y1={60} x2={px} y2={330} stroke={color} strokeWidth={3} strokeDasharray="8 8" />
                 {/* outer labels lean away from the middle one; the middle one drops a line so close values don't overlap */}
-                <text x={px} y={i === 1 ? 372 : 352} fill={C.ink} fontSize={30} fontWeight={800} textAnchor={anchor}>{label}</text>
+                <text x={inside(px, label, anchor)} y={i === 1 ? 372 : 352} fill={C.ink} fontSize={30} fontWeight={800} textAnchor={anchor}>{label}</text>
               </g>
             ))}
             <line x1={x(r.price)} y1={40} x2={x(r.price)} y2={330} stroke={C.ink} strokeWidth={5} />

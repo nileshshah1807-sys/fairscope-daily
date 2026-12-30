@@ -10,7 +10,7 @@ Each gets a **review issue** with a download link. Nothing goes to YouTube until
 | `stock TCS` | Remakes it for that stock |
 | `change OLD => NEW` | Replaces text everywhere (screen, voice, YouTube text) |
 | `title New title` | Changes the YouTube title |
-| `theme sunny` | Changes the colours (vibrant, sunny, money, liberty) |
+| `theme sunny` | Changes the colours (sky, vibrant, sunny, money, liberty) |
 
 Make an extra video any time: **Actions → Daily stock videos → Run workflow** (choose market, optionally a symbol).
 

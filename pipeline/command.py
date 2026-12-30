@@ -9,14 +9,14 @@ Comment words (first word of a line, any case):
     stock SYMBOL           make the video again for this stock
     change OLD => NEW      replace text everywhere (on screen, narration, YouTube text)
     title NEW TITLE        change the YouTube title
-    theme NAME             change the colours (vibrant, sunny, money, liberty)
+    theme NAME             change the colours (sky, vibrant, sunny, money, liberty)
 """
 import json
 import os
 import sys
 from pathlib import Path
 
-THEMES = {"vibrant", "sunny", "money", "liberty"}
+THEMES = {"sky", "vibrant", "sunny", "money", "liberty"}
 
 
 def lines() -> list[tuple[str, str]]:

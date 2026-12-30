@@ -78,7 +78,7 @@ def body(draft_id: str, url: str) -> str:
 | `stock TCS` | Makes this video again for that stock (this language only) |
 | `change OLD => NEW` | Replaces text everywhere (screen, voice, YouTube text). One per line, several lines allowed |
 | `title New title here` | Changes the YouTube title |
-| `theme sunny` | Changes the colours (vibrant, sunny, money, liberty) |
+| `theme sunny` | Changes the colours (sky, vibrant, sunny, money, liberty) |
 
 A new version takes about 10–15 minutes; you'll get a reply here with the new download link.
 
