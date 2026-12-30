@@ -24,13 +24,15 @@ export const TitleScene = () => (
     </Pop>
     <Pill delay={0.4}>{S.title.pill}</Pill>
     <Rise delay={0.6}>
-      <h1 style={{ margin: 0, fontSize: S.title.size, fontWeight: 900, lineHeight: 1.08 }}>
-        {S.title.name1}
-        {S.title.name2 ? <><br /><Grad>{S.title.name2}</Grad></> : null}
-      </h1>
+      <Card style={{ padding: "34px 44px" }}>
+        <h1 style={{ margin: 0, fontSize: S.title.size, fontWeight: 900, lineHeight: 1.08 }}>
+          {S.title.name1}
+          {S.title.name2 ? <><br /><Grad>{S.title.name2}</Grad></> : null}
+        </h1>
+        <Rise delay={1.0} style={sub}>{S.title.sub}</Rise>
+        <Rise delay={1.4} style={{ ...sub, fontSize: 32 }}>{S.title.date}</Rise>
+      </Card>
     </Rise>
-    <Rise delay={1.0} style={sub}>{S.title.sub}</Rise>
-    <Rise delay={1.4} style={{ ...sub, fontSize: 32 }}>{S.title.date}</Rise>
   </Stage>
 );
 
@@ -98,7 +100,7 @@ const CASE_STYLE = [
 export const ScenariosScene = () => (
   <Stage>
     <Heading>{S.scenarios.heading[0]}<Grad>{S.scenarios.heading[1]}</Grad></Heading>
-    <div style={{ display: "flex", gap: 30, alignItems: "flex-end", height: 470, width: "100%", marginTop: 30 }}>
+    <Card style={{ display: "flex", gap: 30, alignItems: "flex-end", height: 510, width: "100%", marginTop: 30, padding: "20px 30px" }}>
       {S.scenarios.cases.map((c, i) => (
         <div key={c.name} style={{ flex: 1, height: "100%", display: "flex", flexDirection: "column", justifyContent: "flex-end" }}>
           <Rise delay={1.1 + i * 0.2} style={{ fontSize: c.value.length > 7 ? 38 : 48, fontWeight: 900, color: CASE_STYLE[i].text, marginBottom: 12 }}>{c.value}</Rise>
@@ -106,7 +108,7 @@ export const ScenariosScene = () => (
           <div style={{ fontSize: 38, fontWeight: 700, marginTop: 16 }}>{c.name}</div>
         </div>
       ))}
-    </div>
+    </Card>
     <Rise delay={2} style={{ width: "100%" }}>
       <Card style={{ marginTop: 34, padding: "30px 40px" }}>
         <div style={{ fontSize: 40, color: C.dim, fontWeight: 600 }}>{S.scenarios.fvLabel}</div>

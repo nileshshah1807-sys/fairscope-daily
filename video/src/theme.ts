@@ -45,7 +45,7 @@ const THEMES = {
     teal: "#12A876", tealLight: "#5FD3AB", orange: "#FF7A1A", coral: "#F4637A", coralLight: "#F9A3B1", yellow: "#FFB800",
     tealText: "#08714E", orangeText: "#B84A00", coralText: "#B81D3C", // darker, to read on the light background
     ink: "#0B1F4B", num: "#1D4ED8", num2: "#08714E", onAccent: "#0B1F4B", capText: "#0B1F4B", capHigh: "#1D4ED8",
-    card: "rgba(240,248,255,.90)", note: "linear-gradient(135deg,#FFE0B8,#C9E4FF)", blob: 0.2, veil: 0.8,
+    card: "rgba(240,248,255,.90)", note: "linear-gradient(135deg,#FFE0B8,#C9E4FF)", blob: 0.2, veil: 0, // photos stay clear; text sits on cards
   },
 };
 

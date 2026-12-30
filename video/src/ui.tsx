@@ -66,7 +66,7 @@ export const Card: React.FC<{ style?: React.CSSProperties; children: React.React
 
 export const Heading: React.FC<{ children: React.ReactNode; size?: number }> = ({ children, size = 84 }) => (
   <Rise delay={0.1}>
-    <h2 style={{ margin: 0, fontSize: size, fontWeight: 800, lineHeight: 1.25, textAlign: "center", color: C.ink }}>{children}</h2>
+    <h2 style={{ ...CARD, margin: 0, padding: "10px 26px", fontSize: size, fontWeight: 800, lineHeight: 1.25, textAlign: "center", color: C.ink }}>{children}</h2>
   </Rise>
 );
 

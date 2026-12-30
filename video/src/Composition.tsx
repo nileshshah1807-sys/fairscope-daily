@@ -41,7 +41,7 @@ const Progress = () => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   return (
-    <div style={{ position: "absolute", left: 90, right: 90, bottom: 70, height: 10, borderRadius: 10, background: a(C.ink, 0.1), overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: 90, right: 90, bottom: 70, height: 10, borderRadius: 10, background: a(C.bgTop, 0.75), overflow: "hidden" }}>
       <div style={{ height: "100%", background: `linear-gradient(90deg,${C.teal},${C.yellow},${C.orange},${C.coral})`, transformOrigin: "left", scale: `${frame / durationInFrames} 1` }} />
     </div>
   );
@@ -105,7 +105,7 @@ export const DailyVideo: React.FC = () => {
         ))}
         {/* brand badge under the scene cards (they end 470px up), above the Shorts/Reels title strip */}
         <div style={{ position: "absolute", bottom: 392, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 14, padding: "10px 30px 10px 12px", borderRadius: 60, background: a(C.bgBottom, 0.55), border: `2px solid ${a(C.teal, 0.5)}`, boxShadow: `0 8px 28px ${a(C.bgBottom, 0.45)}`, fontWeight: 800, letterSpacing: 4, fontSize: 30, color: C.ink }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 14, padding: "10px 30px 10px 12px", borderRadius: 60, background: a(C.bgBottom, 0.92), border: `2px solid ${a(C.teal, 0.5)}`, boxShadow: `0 8px 28px ${a(C.bgBottom, 0.45)}`, fontWeight: 800, letterSpacing: 4, fontSize: 30, color: C.ink }}>
             <Img src={staticFile("logo_fairscope.png")} style={{ width: 52, height: 52, borderRadius: 14 }} />
             DR. NILESH SHAH • <span style={{ color: C.capHigh }}>STOCKS FAIRSCOPE</span>
           </div>

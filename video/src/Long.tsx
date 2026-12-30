@@ -3,7 +3,7 @@ import { Audio } from "@remotion/media";
 import { AbsoluteFill, Composition, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { SCENES, TOTAL_SECONDS } from "./generated";
 import contentJson from "./content.json";
-import { C, FONT, a } from "./theme";
+import { C, CARD, FONT, a } from "./theme";
 import { Card, Count, Grad, Grow, Pill, Pop, Rise } from "./ui";
 
 // Long YouTube video, 1920x1080. Words and numbers come from content.json (pipeline/build_long.py).
@@ -19,7 +19,7 @@ const Stage: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   </AbsoluteFill>
 );
 const H: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <Rise delay={0.1}><h2 style={{ margin: "0 0 36px", fontSize: 72, fontWeight: 800, lineHeight: 1.2 }}>{children}</h2></Rise>
+  <Rise delay={0.1}><h2 style={{ ...CARD, margin: "0 0 30px", padding: "6px 44px", fontSize: 72, fontWeight: 800, lineHeight: 1.2 }}>{children}</h2></Rise>
 );
 
 const Stat: React.FC<{ label: string; value: string; i: number }> = ({ label, value, i }) => (
@@ -40,9 +40,13 @@ const Title = () => (
   <Stage>
     <Pop delay={0.1}><Img src={staticFile("logo_fairscope.png")} style={{ width: 170, height: 170, marginBottom: 24, filter: `drop-shadow(0 18px 40px ${a(C.teal, 0.45)})` }} /></Pop>
     <Pill delay={0.4}>Fair value deep dive</Pill>
-    <Rise delay={0.6}><h1 style={{ margin: 0, fontSize: 120, fontWeight: 900, lineHeight: 1.05 }}><Grad>{content.company}</Grad></h1></Rise>
-    <Rise delay={1.0} style={{ fontSize: 44, color: C.dim, marginTop: 24 }}>{S.title.sub}</Rise>
-    <Rise delay={1.3} style={{ fontSize: 32, color: C.dim, marginTop: 14 }}>{S.title.date}</Rise>
+    <Rise delay={0.6}>
+      <Card style={{ padding: "26px 70px" }}>
+        <h1 style={{ margin: 0, fontSize: 120, fontWeight: 900, lineHeight: 1.05 }}><Grad>{content.company}</Grad></h1>
+        <Rise delay={1.0} style={{ fontSize: 44, color: C.dim, marginTop: 24 }}>{S.title.sub}</Rise>
+        <Rise delay={1.3} style={{ fontSize: 32, color: C.dim, marginTop: 14 }}>{S.title.date}</Rise>
+      </Card>
+    </Rise>
   </Stage>
 );
 
@@ -131,7 +135,7 @@ const Scenarios = () => (
   <Stage>
     <H>{S.scenarios.heading[0]}<Grad>{S.scenarios.heading[1]}</Grad></H>
     <div style={{ display: "flex", gap: 60, width: "100%", alignItems: "center" }}>
-      <div style={{ flex: 1.3, display: "flex", gap: 40, alignItems: "flex-end", height: 520 }}>
+      <Card style={{ flex: 1.3, display: "flex", gap: 40, alignItems: "flex-end", height: 560, boxSizing: "border-box", padding: "20px 36px" }}>
         {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
         {S.scenarios.cases.map((c: any, i: number) => (
           <div key={c.name} style={{ flex: 1, height: "100%", display: "flex", flexDirection: "column", justifyContent: "flex-end" }}>
@@ -140,7 +144,7 @@ const Scenarios = () => (
             <div style={{ fontSize: 38, fontWeight: 700, marginTop: 14 }}>{c.name}</div>
           </div>
         ))}
-      </div>
+      </Card>
       <Rise delay={2} style={{ flex: 1 }}>
         <Card style={{ padding: "50px 40px" }}>
           <div style={{ fontSize: 40, color: C.dim, fontWeight: 600 }}>{S.scenarios.fvLabel}</div>
@@ -268,7 +272,7 @@ const Progress = () => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   return (
-    <div style={{ position: "absolute", left: 130, right: 130, bottom: 50, height: 10, borderRadius: 10, background: a(C.ink, 0.1), overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: 130, right: 130, bottom: 50, height: 10, borderRadius: 10, background: a(C.bgTop, 0.75), overflow: "hidden" }}>
       <div style={{ height: "100%", background: `linear-gradient(90deg,${C.teal},${C.yellow},${C.orange},${C.coral})`, transformOrigin: "left", scale: `${frame / durationInFrames} 1` }} />
     </div>
   );
@@ -285,8 +289,10 @@ export const LongVideo: React.FC = () => {
           <Photo src={content.photos?.[i % 7]?.file ?? `bg/${content.market}/scene${(i % 7) + 1}.jpg`} frames={Math.round(scene.duration * fps) + 12} />
         </Sequence>
       ))}
-      <div style={{ position: "absolute", top: 50, left: 0, right: 0, fontWeight: 700, letterSpacing: 6, fontSize: 28, color: C.dim }}>
-        DR. NILESH SHAH • <span style={{ color: C.capHigh }}>STOCKS FAIRSCOPE</span>
+      <div style={{ position: "absolute", top: 36, left: 0, right: 0, fontWeight: 700, letterSpacing: 6, fontSize: 28, color: C.ink }}>
+        <span style={{ display: "inline-block", padding: "8px 34px", borderRadius: 60, background: a(C.bgBottom, 0.92) }}>
+          DR. NILESH SHAH • <span style={{ color: C.capHigh }}>STOCKS FAIRSCOPE</span>
+        </span>
       </div>
       {SCENES.map((scene, i) => {
         const s = slides[i];

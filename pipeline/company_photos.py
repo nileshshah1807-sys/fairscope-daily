@@ -44,7 +44,7 @@ def _free_photos(d):
         ii = pg["imageinfo"][0]
         m = ii.get("extmetadata", {})
         lic = m.get("LicenseShortName", {}).get("value", "")
-        if FREE.match(lic) and ii["width"] >= 900 and ii["width"] >= ii["height"] * 0.9:  # landscape-ish, sharp enough
+        if FREE.match(lic) and ii["width"] >= 900 and ii["height"] >= 1000 and ii["width"] >= ii["height"] * 0.9:  # landscape-ish, sharp enough
             artist = re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", "")).strip()[:60] or "unknown"
             out.append({"title": pg["title"], "url": ii["thumburl"],
                         "credit": f"{pg['title'][5:]} - {artist} - {lic} - {ii['descriptionurl']}"})
@@ -62,11 +62,11 @@ def find(name, n=7):
             imgs = [i["title"] for p in pages.values() for i in p.get("images", []) if re.search(r"\.(jpe?g|png)$", i["title"], re.I)][:40]
             if imgs:
                 out += _free_photos(_api("commons.wikimedia.org", action="query", titles="|".join(imgs), prop="imageinfo",
-                                         iiprop="url|size|extmetadata", iiurlwidth=1920))
+                                         iiprop="url|size|extmetadata", iiurlwidth=3840))
             break
         if len(q) >= 6 and len(out) < n:  # short names (Meta, CRH) match unrelated files
             d = _api("commons.wikimedia.org", action="query", generator="search", gsrnamespace=6, gsrlimit=30,
-                     gsrsearch=f'"{q}" filetype:bitmap', prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=1920)
+                     gsrsearch=f'"{q}" filetype:bitmap', prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=3840)
             seen = {p["title"] for p in out}
             out += [p for p in _free_photos(d) if (" " in q or q.lower() in p["title"].lower()) and p["title"] not in seen]  # one-word names must be in the file name
     except Exception as e:
