@@ -22,6 +22,7 @@ from valuation import value_stock  # noqa: E402
 
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 IST = timezone(timedelta(hours=5, minutes=30))
+MAX_PRICE_TO_FAIR = 3  # a bigger gap more likely means the model does not suit the company than a real finding
 
 HI_MONTHS = "जनवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर अक्टूबर नवंबर दिसंबर".split()
 GU_MONTHS = "જાન્યુઆરી ફેબ્રુઆરી માર્ચ એપ્રિલ મે જૂન જુલાઈ ઑગસ્ટ સપ્ટેમ્બર ઑક્ટોબર નવેમ્બર ડિસેમ્બર".split()
@@ -117,6 +118,8 @@ def acceptable(r) -> str:
         return f"confidence {r.confidence_score}"
     if not r.fair_value or r.fair_value <= 0 or not r.monte_carlo_percentiles:
         return "no fair value / simulations"
+    if r.data.price > MAX_PRICE_TO_FAIR * r.fair_value:
+        return f"price is {r.data.price / r.fair_value:.1f} times fair value"
     base = r.scenarios.get("Base")
     if not base or sum(v is not None for v in (base.dcf, base.graham, base.relative)) < 2:
         return "fewer than 2 methods"
