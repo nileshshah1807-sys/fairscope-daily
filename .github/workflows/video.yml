@@ -1,9 +1,8 @@
 name: Daily stock videos
 
 on:
-  # Daily timer off 19-31 Dec 2026: a Claude cloud task makes the videos instead. Restore to re-enable:
-  # schedule:
-  #   - cron: "47 19 * * *" # 1:17 AM IST
+  schedule:
+    - cron: "47 19 * * *" # 1:17 AM IST
   workflow_dispatch:
     inputs:
       market: { description: "india, us or both", default: "both" }
