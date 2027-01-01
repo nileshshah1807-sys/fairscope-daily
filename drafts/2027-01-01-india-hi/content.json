@@ -1,0 +1,196 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "sky",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "DIXON",
+ "company": "Dixon Technologies (India)",
+ "date": "2027-01-01",
+ "numbers": {
+  "price": 11400.0,
+  "fair_value": 9629.675896475641,
+  "margin_price": 6905.8075025753615,
+  "upside_pct": -15.529158802845256,
+  "confidence": 70,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "भाव फेयर वैल्यू से 18% ज़्यादा?",
+   "name1": "Dixon Technologies",
+   "name2": "(India)",
+   "size": 82,
+   "sub": "NSE: DIXON • Consumer Durables",
+   "date": "1 जनवरी 2027 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹11,400"
+    ],
+    [
+     "मार्केट कैप",
+     "₹71,608 Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "46.2×"
+    ],
+    [
+     "ROE",
+     "25%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹406 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹10,479",
+     "weight": 0.55,
+     "why": "वज़न 55% • भविष्य के कैश फ्लो, WACC 12.7%"
+    },
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹8,852",
+     "weight": 0.35,
+     "why": "वज़न 35% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹1,719",
+     "weight": 0.1,
+     "why": "वज़न 10% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹6,590",
+     "h": 0.475
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹9,034",
+     "h": 0.652
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹13,862",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 9630.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव फेयर वैल्यू से ऊपर है ⚠️"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹11,400",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹9,630",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "-16%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (28%)",
+     "₹6,906",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "70/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 11400.0,
+   "p10": 5674.27279961363,
+   "p50": 9064.62981503578,
+   "p90": 16956.13897530154,
+   "labels": [
+    "₹5,674",
+    "₹9,065",
+    "₹16,956"
+   ],
+   "priceLabel": "भाव ₹11,400",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "32%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    "भाव 17.7% सालाना ग्रोथ मान रहा है"
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+    "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।"
+   ],
+   "bold": "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।",
+   "cta1": "अगले किस शेयर की फेयर वैल्यू देखें?",
+   "cta2": "कमेंट में बताएं 👇"
+  }
+ },
+ "narration": [
+  "क्या Dixon Technologies (India) का भाव फेयर वैल्यू से 18 प्रतिशत ज़्यादा है? आइए देखें।",
+  "भाव 11400 रुपये, मार्केट कैप 71608 करोड़ रुपये, P/E 46, ROE 25 प्रतिशत।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और डीसीएफ को सबसे ज़्यादा, 55 प्रतिशत वज़न देता है।",
+  "मंदी में वैल्यू 6590, तेजी में 13862, और वेटेड फेयर वैल्यू 9630 रुपये।",
+  "यानी भाव फेयर वैल्यू से 18 प्रतिशत ऊपर है। सेफ्टी बफर भाव 6906 रुपये है।",
+  "2000 सिमुलेशन में से 32 प्रतिशत में वैल्यू भाव से ऊपर। भाव 17.7 प्रतिशत सालाना ग्रोथ मान रहा है।",
+  "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। अगले किस शेयर की फेयर वैल्यू देखें? कमेंट में बताएं।"
+ ],
+ "youtube": {
+  "title": "Dixon Technologies (India): भाव फेयर वैल्यू से 18% ज़्यादा? | Stocks #DIXON #FairValue #shorts",
+  "description": "#DIXON #DixonTechnologiesIndia #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\n💬 अगले किस शेयर की फेयर वैल्यू देखें? कमेंट में बताएं। 👇\n\nशेयर की सही कीमत जानें! 📊\nआज का शेयर: Dixon Technologies (India) (NSE: DIXON)\n1 जनवरी 2027 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹11,400\n• फेयर वैल्यू (अनुमान): ₹9,630\n• सेफ्टी बफर भाव: ₹6,906\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं। फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है। निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nBandra Worli sea link - Long exposures! (39513886421).jpg - Rajarshi MITRA from Mumbai, India - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Bandra_Worli_sea_link_-_Long_exposures!_(39513886421).jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "DIXON",
+   "Dixon Technologies (India)"
+  ]
+ },
+ "photos": []
+}
