@@ -1,0 +1,196 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "sky",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "DIXON",
+ "company": "Dixon Technologies (India)",
+ "date": "2027-01-01",
+ "numbers": {
+  "price": 11400.0,
+  "fair_value": 9629.675896475641,
+  "margin_price": 6905.8075025753615,
+  "upside_pct": -15.529158802845256,
+  "confidence": 70,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Price 18% above fair value?",
+   "name1": "Dixon Technologies",
+   "name2": "(India)",
+   "size": 82,
+   "sub": "NSE: DIXON • Consumer Durables",
+   "date": "Data as of 1 January 2027"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹11,400"
+    ],
+    [
+     "Market cap",
+     "₹71,608 Cr"
+    ],
+    [
+     "P/E ratio",
+     "46.2×"
+    ],
+    [
+     "ROE",
+     "25%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹406 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹10,479",
+     "weight": 0.55,
+     "why": "Weight 55% • future cash flows, WACC 12.7%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹8,852",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹1,719",
+     "weight": 0.1,
+     "why": "Weight 10% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹6,590",
+     "h": 0.475
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹9,034",
+     "h": 0.652
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹13,862",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 9630.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹11,400",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹9,630",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-16%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (28%)",
+     "₹6,906",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "70/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 11400.0,
+   "p10": 5674.27279961363,
+   "p50": 9064.62981503578,
+   "p90": 16956.13897530154,
+   "labels": [
+    "₹5,674",
+    "₹9,065",
+    "₹16,956"
+   ],
+   "priceLabel": "Price ₹11,400",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "32%",
+   "note": [
+    " of simulations put value above the price",
+    "Today's price implies 17.7% yearly growth"
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Which stock should I value next?",
+   "cta2": "Comment below 👇"
+  }
+ },
+ "narration": [
+  "Is Dixon Technologies (India) trading 18 percent above its fair value? Let's find out.",
+  "Price 11400 rupees, market cap 71608 crore rupees, P E ratio 46, R O E 25 percent.",
+  "FairScope uses 3 valuation methods, and gives D C F the most weight, 55 percent.",
+  "Bear case value 6590, bull case 13862, and the weighted fair value is 9630 rupees.",
+  "So the price is 18 percent above fair value. The safety-buffer price is 6906 rupees.",
+  "Out of 2000 simulations, 32 percent put the value above the price. Today's price implies 17.7 percent yearly growth.",
+  "This is for education only, not investment advice. Which stock should I value next? Tell me in the comments."
+ ],
+ "youtube": {
+  "title": "Dixon Technologies (India): Price 18% above fair value? | Stocks FairScope #DIXON #FairValue #shorts",
+  "description": "#DIXON #DixonTechnologiesIndia #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\n💬 Which stock should I value next? Tell me in the comments. 👇\n\nWhat is a stock really worth? 📊\nToday's stock: Dixon Technologies (India) (NSE: DIXON)\nData as of 1 January 2027\n\n• Price: ₹11,400\n• Fair value (estimate): ₹9,630\n• Safety-buffer price: ₹6,906\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nBandra Worli sea link - Long exposures! (39513886421).jpg - Rajarshi MITRA from Mumbai, India - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Bandra_Worli_sea_link_-_Long_exposures!_(39513886421).jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "DIXON",
+   "Dixon Technologies (India)"
+  ]
+ },
+ "photos": []
+}
