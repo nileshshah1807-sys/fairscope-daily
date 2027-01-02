@@ -1,0 +1,196 @@
+{
+ "market": "india",
+ "lang": "hi",
+ "theme": "sky",
+ "voice": "hi-IN-SwaraNeural",
+ "digits": "hi",
+ "locale": "en-IN",
+ "symbol": "HINDCOPPER",
+ "company": "Hindustan Copper",
+ "date": "2027-01-02",
+ "numbers": {
+  "price": 372.1000061035156,
+  "fair_value": 146.25298347995337,
+  "margin_price": 93.53440805017941,
+  "upside_pct": -60.69524829858057,
+  "confidence": 72,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "भाव फेयर वैल्यू से 154% ज़्यादा?",
+   "name1": "Hindustan",
+   "name2": "Copper",
+   "size": 124,
+   "sub": "NSE: HINDCOPPER • Metals & Mining",
+   "date": "2 जनवरी 2027 के डेटा के अनुसार"
+  },
+  "snapshot": {
+   "heading": [
+    "कंपनी की ",
+    "झलक"
+   ],
+   "stats": [
+    [
+     "बाज़ार भाव",
+     "₹372"
+    ],
+    [
+     "मार्केट कैप",
+     "₹36,162 Cr"
+    ],
+    [
+     "P/E रेशियो",
+     "23.5×"
+    ],
+    [
+     "ROE",
+     "33%"
+    ]
+   ],
+   "note": "💰 औसत फ्री कैश फ्लो लगभग ₹393 Cr / वर्ष",
+   "chips": []
+  },
+  "methods": {
+   "pill": "मूल्यांकन",
+   "heading": [
+    "3 तरीके",
+    " + वज़न"
+   ],
+   "items": [
+    {
+     "name": "DCF (कैश फ्लो)",
+     "value": "₹48.1",
+     "weight": 0.4,
+     "why": "वज़न 40% • भविष्य के कैश फ्लो, WACC 15.4%"
+    },
+    {
+     "name": "पीयर मल्टीपल",
+     "value": "₹331",
+     "weight": 0.35,
+     "why": "वज़न 35% • मिलती-जुलती कंपनियों से तुलना"
+    },
+    {
+     "name": "अर्निंग पावर",
+     "value": "₹41.7",
+     "weight": 0.25,
+     "why": "वज़न 25% • बिना ग्रोथ की वैल्यू"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "तीन ",
+    "परिदृश्य"
+   ],
+   "cases": [
+    {
+     "name": "🐻 मंदी",
+     "value": "₹140",
+     "h": 0.917
+    },
+    {
+     "name": "⚖️ सामान्य",
+     "value": "₹146",
+     "h": 0.951
+    },
+    {
+     "name": "🐂 तेजी",
+     "value": "₹153",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "वेटेड फेयर वैल्यू",
+   "fv": 146.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "नतीजा",
+   "box": [
+    "भाव फेयर वैल्यू से ऊपर है ⚠️"
+   ],
+   "rows": [
+    [
+     "बाज़ार भाव",
+     "₹372",
+     "orange"
+    ],
+    [
+     "फेयर वैल्यू",
+     "₹146",
+     "teal"
+    ],
+    [
+     "अपसाइड",
+     "-61%",
+     "num2"
+    ],
+    [
+     "सेफ्टी बफर भाव (36%)",
+     "₹93.5",
+     "coral"
+    ],
+    [
+     "कॉन्फिडेंस",
+     "72/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " सिमुलेशन"
+   ],
+   "price": 372.1000061035156,
+   "p10": 87.22715066639884,
+   "p50": 136.18351428919385,
+   "p90": 224.4805625060602,
+   "labels": [
+    "₹87.2",
+    "₹136",
+    "₹224"
+   ],
+   "priceLabel": "भाव ₹372",
+   "axis": "निचला 10% • मध्य • ऊपरी 10%",
+   "prob": "1%",
+   "note": [
+    " सिमुलेशन में वैल्यू भाव से ऊपर",
+    ""
+   ]
+  },
+  "closing": {
+   "title": "डिस्क्लेमर",
+   "lines": [
+    "केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं।",
+    "फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है।"
+   ],
+   "bold": "निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।",
+   "cta1": "अगले किस शेयर की फेयर वैल्यू देखें?",
+   "cta2": "कमेंट में बताएं 👇"
+  }
+ },
+ "narration": [
+  "क्या Hindustan Copper का भाव फेयर वैल्यू से 154 प्रतिशत ज़्यादा है? आइए देखें।",
+  "भाव 372 रुपये, मार्केट कैप 36162 करोड़ रुपये, P/E 24, ROE 33 प्रतिशत।",
+  "फेयरस्कोप 3 तरीकों से वैल्यू निकालता है, और डीसीएफ को सबसे ज़्यादा, 40 प्रतिशत वज़न देता है।",
+  "मंदी में वैल्यू 140, तेजी में 153, और वेटेड फेयर वैल्यू 146 रुपये।",
+  "यानी भाव फेयर वैल्यू से 154 प्रतिशत ऊपर है। सेफ्टी बफर भाव 93.5 रुपये है।",
+  "2000 सिमुलेशन में से 1 प्रतिशत में वैल्यू भाव से ऊपर।",
+  "यह केवल शिक्षा के लिए है, निवेश सलाह नहीं। अगले किस शेयर की फेयर वैल्यू देखें? कमेंट में बताएं।"
+ ],
+ "youtube": {
+  "title": "Hindustan Copper: भाव फेयर वैल्यू से 154% ज़्यादा? | Stocks FairScope #HINDCOPPER #FairValue #shorts",
+  "description": "#HINDCOPPER #HindustanCopper #StockMarket #FairValue #ShareMarketHindi #Investing #NSE #StocksFairScope\n\n💬 अगले किस शेयर की फेयर वैल्यू देखें? कमेंट में बताएं। 👇\n\nशेयर की सही कीमत जानें! 📊\nआज का शेयर: Hindustan Copper (NSE: HINDCOPPER)\n2 जनवरी 2027 के डेटा के अनुसार\n\n• बाज़ार भाव: ₹372\n• फेयर वैल्यू (अनुमान): ₹146\n• सेफ्टी बफर भाव: ₹93.5\n\nअपने शेयर की विस्तृत PDF रिपोर्ट चाहिए? मुझे मैसेज करें 📩\n\n⚠️ केवल शिक्षा के लिए। निवेश सलाह या खरीद/बिक्री की सिफारिश नहीं। फेयर वैल्यू सार्वजनिक डेटा पर आधारित मॉडल का अनुमान है और गलत हो सकता है। निवेश से पहले SEBI-रजिस्टर्ड सलाहकार से सलाह लें।\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nBandra Worli sea link - Long exposures! (39513886421).jpg - Rajarshi MITRA from Mumbai, India - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Bandra_Worli_sea_link_-_Long_exposures!_(39513886421).jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "HINDCOPPER",
+   "Hindustan Copper"
+  ]
+ },
+ "photos": []
+}
