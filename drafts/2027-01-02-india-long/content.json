@@ -1,0 +1,360 @@
+{
+ "market": "india",
+ "lang": "en",
+ "theme": "sky",
+ "voice": "en-IN-NeerjaNeural",
+ "digits": "",
+ "locale": "en-IN",
+ "symbol": "HINDCOPPER",
+ "company": "Hindustan Copper",
+ "date": "2027-01-02",
+ "numbers": {
+  "price": 372.1000061035156,
+  "fair_value": 146.25298347995337,
+  "margin_price": 93.53440805017941,
+  "upside_pct": -60.69524829858057,
+  "confidence": 72,
+  "case": "above_fv"
+ },
+ "scenes": {
+  "title": {
+   "pill": "Price 154% above fair value?",
+   "name1": "Hindustan",
+   "name2": "Copper",
+   "size": 124,
+   "sub": "NSE: HINDCOPPER • Metals & Mining",
+   "date": "Data as of 2 January 2027"
+  },
+  "snapshot": {
+   "heading": [
+    "Company ",
+    "snapshot"
+   ],
+   "stats": [
+    [
+     "Price",
+     "₹372"
+    ],
+    [
+     "Market cap",
+     "₹36,162 Cr"
+    ],
+    [
+     "P/E ratio",
+     "23.5×"
+    ],
+    [
+     "ROE",
+     "33%"
+    ]
+   ],
+   "note": "💰 Normalised free cash flow ≈ ₹393 Cr / year",
+   "chips": []
+  },
+  "methods": {
+   "pill": "Valuation",
+   "heading": [
+    "3 methods",
+    " + weights"
+   ],
+   "items": [
+    {
+     "name": "DCF (cash flow)",
+     "value": "₹48.1",
+     "weight": 0.4,
+     "why": "Weight 40% • future cash flows, WACC 15.4%"
+    },
+    {
+     "name": "Peer multiples",
+     "value": "₹331",
+     "weight": 0.35,
+     "why": "Weight 35% • compared with similar companies"
+    },
+    {
+     "name": "Earnings power",
+     "value": "₹41.7",
+     "weight": 0.25,
+     "why": "Weight 25% • value with no growth"
+    }
+   ]
+  },
+  "scenarios": {
+   "heading": [
+    "Three ",
+    "scenarios"
+   ],
+   "cases": [
+    {
+     "name": "🐻 Bear",
+     "value": "₹140",
+     "h": 0.917
+    },
+    {
+     "name": "⚖️ Base",
+     "value": "₹146",
+     "h": 0.951
+    },
+    {
+     "name": "🐂 Bull",
+     "value": "₹153",
+     "h": 1.0
+    }
+   ],
+   "fvLabel": "Weighted fair value",
+   "fv": 146.0,
+   "decimals": 0,
+   "prefix": "₹"
+  },
+  "verdict": {
+   "heading": "The verdict",
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ],
+   "rows": [
+    [
+     "Price",
+     "₹372",
+     "orange"
+    ],
+    [
+     "Fair value",
+     "₹146",
+     "teal"
+    ],
+    [
+     "Upside",
+     "-61%",
+     "num2"
+    ],
+    [
+     "Safety-buffer price (36%)",
+     "₹93.5",
+     "coral"
+    ],
+    [
+     "Confidence",
+     "72/100",
+     "num2"
+    ]
+   ]
+  },
+  "range": {
+   "heading": [
+    "",
+    "2,000",
+    " simulations"
+   ],
+   "price": 372.1000061035156,
+   "p10": 87.22715066639884,
+   "p50": 136.18351428919385,
+   "p90": 224.4805625060602,
+   "labels": [
+    "₹87.2",
+    "₹136",
+    "₹224"
+   ],
+   "priceLabel": "Price ₹372",
+   "axis": "Low 10% • Middle • High 10%",
+   "prob": "1%",
+   "note": [
+    " of simulations put value above the price",
+    ""
+   ]
+  },
+  "closing": {
+   "title": "Disclaimer",
+   "lines": [
+    "For education only. Not investment advice or a buy/sell recommendation.",
+    "Fair values are model estimates from public data and can be wrong."
+   ],
+   "bold": "Consult a SEBI-registered adviser before investing.",
+   "cta1": "Which stock should I value next?",
+   "cta2": "Comment below 👇"
+  }
+ },
+ "narration": [
+  "Is Hindustan Copper trading 154 percent above its fair value? Let's find out. Welcome to Stocks FairScope. Today we take a detailed look at Hindustan Copper, listed on the NSE as HINDCOPPER. First, let's understand the business, and then we'll work out its fair value.",
+  "Hindustan Copper Limited engages in the exploration, exploitation, mining, and processing of copper ore metal-in-concentrates in India. The company offers continuous cast copper rods, copper cathodes, copper concentrates, copper sulphates, sulphuric acid, reverts, anode slimes, and nickel cathodes. It is also involved in the beneficiation, smelting, and refining of copper ores, as well as conversion/tolling to convert cathode to copper wires. The company's flagship project is the Malanjkhand copper project located in Madhya Pradesh. It exports its products.",
+  "Hindustan Copper is in the Basic Materials sector, in the Metals & Mining industry. It is headquartered in Kolkata, India, and employs about 1,154 people. Its market capitalisation is about 36162 crore rupees.",
+  "Over the last 4 years, revenue moved from 1665 crore rupees to 3064 crore rupees, a compound growth of about 22.5 percent a year. Net profit moved from 295 crore rupees to 919 crore rupees.",
+  "The share trades at 372 rupees, between a 52 week low of 345 and a high of 760. The P E ratio is 23.5, and price to book is 8.5. Return on equity is 33 percent, with an operating margin of 52 percent and a net margin of 37 percent. Total debt is 1 crore rupees, against cash of 1258 crore rupees.",
+  "Now, the fair value. FairScope uses 3 valuation methods. The discounted cash flow method, or D C F, projects future free cash flows and discounts them back to today at a cost of capital of 15.4 percent. It gives 48.1 rupees, with a weight of 40 percent. Peer multiples compare the company's P E and price to book ratios with similar listed companies. It gives 331 rupees, with a weight of 35 percent. The earnings power method values today's normalised earnings, assuming no growth at all. It gives 41.7 rupees, with a weight of 25 percent.",
+  "Next, we run three scenarios. In the bear case, with weaker growth and margins, value is 140 rupees. The base case gives 146, and the bull case 153. Weighting all three, the fair value comes to about 146 rupees.",
+  "So the market price is about 154 percent above our fair value estimate. The safety-buffer price, which includes a margin of safety, is 93.5 rupees. The confidence score of this valuation is 72 out of 100.",
+  "To test the estimate, a Monte Carlo simulation runs 2000 combinations of growth, margins and discount rates. The middle value is 136 rupees, with most results between 87.2 and 224. In 1% of the runs, value came out above today's price.",
+  "To sum up: Hindustan Copper trades at 372 rupees, against a fair value estimate of about 146 rupees, and a safety-buffer price of 93.5 rupees. Remember, fair value is a range, not a single exact number.",
+  "This video is for education only. It is not investment advice or a buy or sell recommendation. Fair values are model estimates from public data and can be wrong, so please consult a SEBI registered adviser before investing. Which stock should I value next? Tell me in the comments. And if you found this useful, like and subscribe to Stocks FairScope."
+ ],
+ "youtube": {
+  "title": "Hindustan Copper: Price 154% above fair value? Business #HINDCOPPER #FairValue #StockMarket",
+  "description": "#HINDCOPPER #HindustanCopper #StockMarket #FairValue #IndianStocks #NSE #Investing #StocksFairScope\n\n💬 Which stock should I value next? Tell me in the comments. 👇\n\nWhat is a stock really worth? 📊\nToday's stock: Hindustan Copper (NSE: HINDCOPPER)\nData as of 2 January 2027\n\n• Price: ₹372\n• Fair value (estimate): ₹146\n• Safety-buffer price: ₹93.5\n\nWant a detailed PDF fair-value report on your stock? Message me 📩\n\n⚠️ For education only. Not investment advice or a buy/sell recommendation. Fair values are model estimates from public data and can be wrong. Consult a SEBI-registered adviser before investing.\n\nPhoto credits (Wikimedia Commons):\nBSE - Bombay Stock Exchange Building.jpg - Niyantha Shekhar - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg\nBandra Worli sea link - Long exposures! (39513886421).jpg - Rajarshi MITRA from Mumbai, India - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Bandra_Worli_sea_link_-_Long_exposures!_(39513886421).jpg\nDalal street.JPG - Rungtaaadi - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Dalal_street.JPG\nMarine Lines Mumbai 2021.jpg - Dr Vikramjit Kakati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg\nNational Stock exchange Mumbai.JPG - Jnpet - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:National_Stock_exchange_Mumbai.JPG\nCoins of the Indian rupee.png - ChiK - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Coins_of_the_Indian_rupee.png\nBandra-Kurla complex Bombay 3239.JPG - Nikhil Kulkarni - Public domain - https://commons.wikimedia.org/wiki/File:Bandra-Kurla_complex_Bombay_3239.JPG",
+  "tags": [
+   "Stocks FairScope",
+   "fair value",
+   "stock market",
+   "HINDCOPPER",
+   "Hindustan Copper"
+  ]
+ },
+ "format": "long",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "about",
+   "pill": "Business profile",
+   "heading": "What does Hindustan Copper do?",
+   "text": "Hindustan Copper Limited engages in the exploration, exploitation, mining, and processing of copper ore metal-in-concentrates in India. The company offers continuous cast copper rods, copper cathodes, copper concentrates, copper sulphates, sulphuric acid, reverts, anode slimes, and nickel cathodes. It is also involved in the beneficiation, smelting, and refining of copper ores, as well as conversion/tolling to convert cathode to copper wires. The company's flagship project is the Malanjkhand copper project located in Madhya Pradesh. It exports its products."
+  },
+  {
+   "type": "facts",
+   "pill": "Company information",
+   "heading": "Key facts",
+   "stats": [
+    [
+     "Sector",
+     "Basic Materials"
+    ],
+    [
+     "Industry",
+     "Metals & Mining"
+    ],
+    [
+     "Headquarters",
+     "Kolkata, India"
+    ],
+    [
+     "Employees",
+     "1,154"
+    ],
+    [
+     "Market cap",
+     "₹36,162 Cr"
+    ],
+    [
+     "NSE",
+     "HINDCOPPER"
+    ]
+   ]
+  },
+  {
+   "type": "trend",
+   "pill": "Business growth",
+   "heading": "Revenue & net profit",
+   "bars": [
+    {
+     "year": "2023",
+     "rev": "₹1,665 Cr",
+     "net": "₹295 Cr",
+     "hr": 0.543,
+     "hn": 0.096
+    },
+    {
+     "year": "2024",
+     "rev": "₹1,705 Cr",
+     "net": "₹295 Cr",
+     "hr": 0.556,
+     "hn": 0.096
+    },
+    {
+     "year": "2025",
+     "rev": "₹2,059 Cr",
+     "net": "₹465 Cr",
+     "hr": 0.672,
+     "hn": 0.152
+    },
+    {
+     "year": "2026",
+     "rev": "₹3,064 Cr",
+     "net": "₹919 Cr",
+     "hr": 1.0,
+     "hn": 0.3
+    }
+   ],
+   "note": "Revenue growth: 22.5% a year"
+  },
+  {
+   "type": "facts",
+   "pill": "Financial health",
+   "heading": "Ratios & balance sheet",
+   "stats": [
+    [
+     "Price",
+     "₹372"
+    ],
+    [
+     "P/E ratio",
+     "23.5×"
+    ],
+    [
+     "Price / book",
+     "8.5×"
+    ],
+    [
+     "ROE",
+     "33%"
+    ],
+    [
+     "Operating margin",
+     "52%"
+    ],
+    [
+     "Net margin",
+     "37%"
+    ],
+    [
+     "Total debt",
+     "₹1 Cr"
+    ],
+    [
+     "Cash",
+     "₹1,258 Cr"
+    ]
+   ]
+  },
+  {
+   "type": "methods"
+  },
+  {
+   "type": "scenarios"
+  },
+  {
+   "type": "verdict"
+  },
+  {
+   "type": "range"
+  },
+  {
+   "type": "summary",
+   "pill": "Summary",
+   "heading": "To sum up",
+   "stats": [
+    [
+     "Market price",
+     "₹372"
+    ],
+    [
+     "Fair value",
+     "₹146"
+    ],
+    [
+     "Upside",
+     "-61%"
+    ],
+    [
+     "Safety-buffer price",
+     "₹93.5"
+    ]
+   ],
+   "box": [
+    "Price is above the estimated fair value ⚠️"
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "target_seconds": null,
+ "photos": []
+}
